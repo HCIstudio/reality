@@ -43,7 +43,7 @@ const searchText = (t: (typeof terms)[number]) =>
               </a>
               <span class="meta">
                 {t.data.definitions.length} {t.data.definitions.length === 1 ? "definition" : "definitions"}
-                {parents.get(t.id)!.length > 0 && <> · builds on {parents.get(t.id)!.map((p) => p.data.abbreviation ?? p.data.term).join(", ")}</>}
+                {parents.get(t.id)!.length > 0 && <>, builds on {parents.get(t.id)!.map((p) => p.data.abbreviation ?? p.data.term).join(", ")}</>}
               </span>
             </li>
           ))}

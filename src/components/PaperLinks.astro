@@ -1,0 +1,59 @@
+---
+import { paper } from "../consts";
+
+const doiUrl = paper.doi ? (paper.doi.startsWith("http") ? paper.doi : `https://doi.org/${paper.doi}`) : null;
+const links = [
+  { label: "PDF", url: paper.pdf },
+  { label: "ACM Digital Library", url: paper.acm },
+  { label: "DOI", url: doiUrl },
+];
+const anyAvailable = links.some((l) => l.url) || paper.bibtex;
+---
+<div class="paper">
+  <p class="venue">
+    {paper.authors.length > 0 && <span class="authors">{paper.authors.map((a) => a.name).join(", ")}</span>}
+    <span>{paper.venueLong.replace("Proceedings of the ", "")}</span>
+  </p>
+  <div class="links">
+    {links.map((l) =>
+      l.url
+        ? <a class="btn btn-secondary" href={l.url}>{l.label}</a>
+        : <span class="btn btn-pending" aria-disabled="true">{l.label}</span>
+    )}
+    {paper.bibtex
+      ? (
+        <details class="bibtex">
+          <summary class="btn btn-secondary">BibTeX</summary>
+          <div class="panel">
+            <pre><code>{paper.bibtex}</code></pre>
+            <button type="button" class="btn btn-secondary copy" data-copy={paper.bibtex}>Copy</button>
+          </div>
+        </details>
+      )
+      : <span class="btn btn-pending" aria-disabled="true">BibTeX</span>}
+  </div>
+  {!anyAvailable && <p class="note">Links will be added when the paper is published.</p>}
+</div>
+
+<style>
+  .paper { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); max-width: 44rem; }
+  .venue { margin: 0 0 1rem; font-size: 0.95rem; color: var(--text-muted); display: flex; flex-direction: column; }
+  .authors { color: var(--text); font-weight: 500; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-start; }
+  .note { margin: 0.75rem 0 0; font-size: 0.8rem; color: var(--text-faint); }
+  .bibtex summary { list-style: none; cursor: pointer; }
+  .bibtex summary::-webkit-details-marker { display: none; }
+  .panel { margin-top: 0.75rem; position: relative; }
+  pre { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; overflow-x: auto; font-size: 0.8rem; margin: 0; }
+  .copy { position: absolute; top: 0.5rem; right: 0.5rem; padding: 0.25rem 0.7rem; font-size: 0.75rem; }
+</style>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>("[data-copy]")) {
+    b.addEventListener("click", async () => {
+      await navigator.clipboard.writeText(b.dataset.copy ?? "");
+      b.textContent = "Copied";
+      setTimeout(() => (b.textContent = "Copy"), 1500);
+    });
+  }
+</script>

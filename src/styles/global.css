@@ -130,6 +130,9 @@ a.card:hover h3 { color: var(--brand-strong); }
 .badge.ready { border-color: var(--brand-line); background: var(--brand-soft); color: var(--brand-strong); }
 
 /* Long-form text (MDX pages) */
+.toc { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.toc a { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 0.3rem 0.8rem; text-decoration: none; color: var(--text-muted); }
+.toc a:hover { border-color: var(--brand-line); color: var(--brand-strong); }
 .article h2 { margin: 3.5rem 0 1rem; scroll-margin-top: 5rem; }
 .article h3 { margin: 2rem 0 0.75rem; scroll-margin-top: 5rem; }
 .article p, .article li { color: #292524; }

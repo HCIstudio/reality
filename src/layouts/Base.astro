@@ -7,7 +7,7 @@ interface Props {
   description: string;
 }
 const { title, description } = Astro.props;
-const fullTitle = title === paper.shortTitle ? title : `${title} · ${paper.shortTitle}`;
+const fullTitle = title === paper.shortTitle ? title : `${title} | ${paper.shortTitle}`;
 const path = Astro.url.pathname;
 const isCurrent = (p: string) => path.startsWith(href(p));
 const canonical = new URL(Astro.url.pathname, Astro.site);

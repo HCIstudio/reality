@@ -62,7 +62,7 @@ const { words, interval = 2200 } = Astro.props;
       toggle.hidden = false;
       toggle.addEventListener("click", () => {
         paused = !paused;
-        toggle.textContent = paused ? "Resume the changing word" : "Pause the changing word";
+        toggle.setAttribute("aria-label", paused ? "Resume the changing word" : "Pause the changing word");
         toggle.setAttribute("aria-pressed", String(paused));
       });
     }

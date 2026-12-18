@@ -20,8 +20,10 @@ export const paper = {
   venue: "CHI 2027",
   venueLong: "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
   authors: [] as { name: string; orcid?: string; affiliation?: string }[],
-  doi: null as string | null,
-  pdf: null as string | null,
+  // Each link appears under the hero as soon as it is set.
+  pdf: null as string | null, // author version
+  acm: null as string | null, // ACM Digital Library page
+  doi: null as string | null, // e.g. "10.1145/..."
   bibtex: null as string | null,
 };
 
