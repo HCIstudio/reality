@@ -53,9 +53,6 @@ const features = [
           <span class="sr-only">What is Reality? Augmented, Virtual, Mixed, Extended, and many more</span>
           <span aria-hidden="true">What is <RotatingWord words={heroWords} /> Reality?</span>
         </h1>
-        <button type="button" class="round toggle" data-rotate-toggle aria-pressed="false" aria-label="Pause the changing word" hidden>
-          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3.5" y="3" width="3" height="10" rx="0.5" /><rect x="9.5" y="3" width="3" height="10" rx="0.5" /></svg>
-        </button>
       </div>
       <p class="lead intro">
         HCI names many of its technologies after ‘reality’, yet rarely says what reality is. We trace where these terms
@@ -66,6 +63,12 @@ const features = [
         <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4" /></svg>
         Explore the {terms.length} terms in the background
       </button>
+      <p class="motion" hidden data-motion-row>
+        <button type="button" role="switch" aria-checked="true" class="switch" data-motion-switch aria-labelledby="motion-label">
+          <span class="knob" aria-hidden="true"></span>
+        </button>
+        <span id="motion-label">Animations</span>
+      </p>
       </div>
     </div>
 
@@ -180,10 +183,17 @@ const features = [
     border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-faint); cursor: pointer;
   }
   .round:hover { color: var(--text); border-color: var(--border-strong); }
-  .panel { position: relative; }
-  .toggle { position: absolute; top: 0.9rem; right: 0.9rem; width: 1.8rem; height: 1.8rem; }
-  .toggle svg { fill: currentColor; }
-  .toggle[aria-pressed="true"] { color: var(--brand-strong); border-color: var(--brand-line); }
+  .motion { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.75rem 0 0; font-size: 0.8rem; color: var(--text-faint); }
+  .switch {
+    position: relative; width: 2rem; height: 1.1rem; padding: 0; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--border-strong); background: var(--subtle); transition: background-color 0.2s;
+  }
+  .switch .knob {
+    position: absolute; top: 50%; left: 0.12rem; width: 0.8rem; height: 0.8rem; border-radius: 50%;
+    background: var(--text-faint); transform: translateY(-50%); transition: left 0.2s, background-color 0.2s;
+  }
+  .switch[aria-checked="true"] { background: var(--brand-button); border-color: var(--brand-button); }
+  .switch[aria-checked="true"] .knob { left: calc(100% - 0.92rem); background: var(--on-brand); }
   .intro { max-width: 36rem; margin: 1rem auto 0; font-size: 1.05rem; }
   .panel :global(.venue) { align-items: center; }
   .panel :global(.links) { justify-content: center; }
@@ -221,6 +231,20 @@ const features = [
 
 <script>
   const hero = document.querySelector<HTMLElement>("[data-hero]")!;
+  // Switch for all animations, stored for later visits.
+  const motionRow = hero.querySelector<HTMLElement>("[data-motion-row]")!;
+  const motionSwitch = hero.querySelector<HTMLButtonElement>("[data-motion-switch]")!;
+  const syncMotion = () =>
+    motionSwitch.setAttribute("aria-checked", String(document.documentElement.dataset.motion !== "off"));
+  motionRow.hidden = false;
+  syncMotion();
+  motionSwitch.addEventListener("click", () => {
+    const next = document.documentElement.dataset.motion === "off" ? "on" : "off";
+    document.documentElement.dataset.motion = next;
+    localStorage.setItem("motion", next);
+    syncMotion();
+  });
+
   const openBtn = hero.querySelector<HTMLButtonElement>("[data-cloud-open]")!;
   const closeBtn = hero.querySelector<HTMLButtonElement>("[data-cloud-close]")!;
   const hint = hero.querySelector<HTMLElement>("[data-cloud-hint]")!;

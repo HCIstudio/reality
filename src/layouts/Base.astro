@@ -37,6 +37,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           (document.documentElement.dataset.theme = localStorage.getItem("theme") || (system.matches ? "dark" : "light"));
         apply();
         system.addEventListener("change", () => { if (!localStorage.getItem("theme")) apply(); });
+        // Animations: the visitor's choice, else off when the system asks for reduced motion.
+        const motion = localStorage.getItem("motion");
+        document.documentElement.dataset.motion =
+          motion || (matchMedia("(prefers-reduced-motion: reduce)").matches ? "off" : "on");
       })();
     </script>
   </head>

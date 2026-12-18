@@ -1,6 +1,6 @@
 ---
 // Hero word that cycles through 'reality' modifiers. Without JavaScript, or
-// with reduced motion, the first word stays. Screen readers get the heading
+// with animations switched off, the current word stays. Screen readers get the heading
 // text from the parent and skip this element.
 interface Props { words: string[]; interval?: number }
 const { words, interval = 2200 } = Astro.props;
@@ -26,10 +26,6 @@ const { words, interval = 2200 } = Astro.props;
   @media (max-width: 40rem) {
     .slot { display: block; width: auto !important; transition: none; }
   }
-  @media (prefers-reduced-motion: reduce) {
-    .slot { transition: none; }
-    .word.enter { animation: none; }
-  }
 </style>
 
 <script>
@@ -37,10 +33,7 @@ const { words, interval = 2200 } = Astro.props;
     const words: string[] = JSON.parse(slot.dataset.words ?? "[]");
     const interval = Number(slot.dataset.interval ?? 2200);
     const word = slot.querySelector<HTMLElement>(".word")!;
-    const toggle = document.querySelector<HTMLButtonElement>("[data-rotate-toggle]");
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let i = 0;
-    let paused = false;
 
     // The slot keeps its natural width at rest. Only while the word changes is
     // its width animated from the old word to the new one, then released again,
@@ -50,11 +43,10 @@ const { words, interval = 2200 } = Astro.props;
     });
 
     const tick = () => {
-      if (paused || document.hidden) return;
+      if (document.documentElement.dataset.motion === "off" || document.hidden) return;
       i = (i + 1) % words.length;
       const from = slot.getBoundingClientRect().width;
       word.textContent = words[i];
-      if (reduced.matches) return;
       const to = word.getBoundingClientRect().width;
       slot.style.width = `${from}px`;
       void slot.offsetWidth; // apply the start width before transitioning
@@ -65,13 +57,5 @@ const { words, interval = 2200 } = Astro.props;
     };
     setInterval(tick, interval);
 
-    if (toggle) {
-      toggle.hidden = false;
-      toggle.addEventListener("click", () => {
-        paused = !paused;
-        toggle.setAttribute("aria-label", paused ? "Resume the changing word" : "Pause the changing word");
-        toggle.setAttribute("aria-pressed", String(paused));
-      });
-    }
   }
 </script>
