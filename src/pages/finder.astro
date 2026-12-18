@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PageHeader from "../components/PageHeader.astro";
+import PageNav from "../components/PageNav.astro";
 import { href } from "../consts";
 ---
 <Base title="Term finder" description="Answer a few questions about a system or an experience to see which ‘reality’ term describes it, and why.">
@@ -23,4 +24,5 @@ import { href } from "../consts";
       </ul>
     </div>
   </div>
+  <PageNav current="finder/" />
 </Base>

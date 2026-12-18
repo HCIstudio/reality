@@ -1,0 +1,113 @@
+---
+// All glossary terms as a slowly drifting word cloud. Positions are computed
+// at build time (seeded, so they stay the same between builds) on a 1200x700
+// reference canvas and scaled with the container width.
+import { loadGlossary } from "../data/glossary";
+import { href } from "../consts";
+
+const W = 1200;
+const H = 700;
+const { terms } = await loadGlossary();
+const max = Math.max(...terms.map((t) => t.data.definitions.length));
+
+// Small deterministic PRNG (mulberry32).
+let seed = 20270101;
+const rand = () => {
+  seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+
+type Box = { x: number; y: number; w: number; h: number };
+const placed: Box[] = [];
+const overlaps = (b: Box) =>
+  placed.some((p) => b.x < p.x + p.w + 14 && b.x + b.w + 14 > p.x && b.y < p.y + p.h + 6 && b.y + b.h + 6 > p.y);
+
+const words = [...terms]
+  .sort((a, b) => b.data.definitions.length - a.data.definitions.length)
+  .map((t, i) => {
+    const n = t.data.definitions.length;
+    const px = 15 + 41 * Math.sqrt((n - 1) / (max - 1)); // font size on the reference canvas
+    const w = t.data.term.length * px * 0.5;
+    const h = px * 1.25;
+    let box: Box = { x: 0, y: 0, w, h };
+    for (let k = 0; k < 2000; k++) {
+      box = { x: rand() * (W - w), y: rand() * (H - h), w, h };
+      if (!overlaps(box)) break;
+    }
+    placed.push(box);
+    return {
+      id: t.id,
+      term: t.data.term,
+      n,
+      left: (box.x / W) * 100,
+      top: (box.y / H) * 100,
+      size: (px / W) * 100, // in cqw
+      color: (i % 6) + 1,
+      dur: 16 + rand() * 18,
+      delay: -rand() * 30,
+      dx: (rand() - 0.5) * 28,
+      dy: (rand() - 0.5) * 20,
+    };
+  });
+---
+<div class="cloud" data-cloud aria-hidden="true">
+  <ul>
+    {words.map((w) => (
+      <li
+        style={`--left:${w.left.toFixed(2)}%;--top:${w.top.toFixed(2)}%;--size:${w.size.toFixed(3)}cqw;--c:var(--c${w.color});--dur:${w.dur.toFixed(1)}s;--delay:${w.delay.toFixed(1)}s;--dx:${w.dx.toFixed(1)}px;--dy:${w.dy.toFixed(1)}px`}
+      >
+        <a href={href(`glossary/${w.id}/`)} tabindex="-1" title={`${w.n} ${w.n === 1 ? "definition" : "definitions"}`}>{w.term}</a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .cloud {
+    position: absolute; inset: 0; overflow: hidden;
+    pointer-events: none;
+  }
+  ul {
+    list-style: none; margin: 0; padding: 0;
+    position: absolute; left: 2%; right: 2%; top: 50%;
+    aspect-ratio: 1200 / 700; transform: translateY(-50%);
+    container-type: inline-size;
+  }
+  li {
+    position: absolute; left: var(--left); top: var(--top);
+    font-family: var(--font-serif); font-size: var(--size); line-height: 1.1; white-space: nowrap;
+    animation: drift var(--dur) ease-in-out var(--delay) infinite alternate;
+  }
+  a {
+    color: var(--c); text-decoration: none;
+    opacity: 0.22; transition: opacity 0.8s ease, filter 0.8s ease;
+    filter: blur(0.4px);
+  }
+  @keyframes drift {
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(var(--dx), calc(var(--dy) * -1)); }
+    100% { transform: translate(calc(var(--dx) * -0.6), var(--dy)); }
+  }
+
+  /* Opened: the cloud becomes the content. */
+  :global(.cloud-open) .cloud { pointer-events: auto; }
+  :global(.cloud-open) a { opacity: 1; filter: none; }
+  :global(.cloud-open) a:hover { text-decoration: underline; text-underline-offset: 0.12em; }
+  :global(.cloud-open) li:hover { animation-play-state: paused; }
+
+  /* Small screens: the reference canvas would be too small to read, so an
+     opened cloud wraps like text instead. */
+  @media (max-width: 47.99rem) {
+    /* In the background, a larger, cropped cloud reads better on a narrow screen. */
+    ul { left: -70%; right: -70%; }
+    :global(.cloud-open) .cloud { overflow-y: auto; padding: 4.5rem 1.25rem 2rem; }
+    :global(.cloud-open) ul { position: static; transform: none; aspect-ratio: auto; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: baseline; }
+    :global(.cloud-open) li { position: static; font-size: max(0.95rem, calc(var(--size) * 2.6)); animation: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    li { animation: none; }
+  }
+</style>

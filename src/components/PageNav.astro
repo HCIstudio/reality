@@ -1,0 +1,35 @@
+---
+// Links to the previous and next page in the reading order (see `sequence` in consts.ts).
+import { href, sequence } from "../consts";
+interface Props { current: string }
+const i = sequence.findIndex((s) => s.path === Astro.props.current);
+const prev = i > 0 ? sequence[i - 1] : null;
+const next = i >= 0 && i < sequence.length - 1 ? sequence[i + 1] : null;
+---
+<nav class="pagenav prose" aria-label="Continue reading">
+  {prev ? (
+    <a class="card prev" href={href(prev.path)}>
+      <span class="dir">Previous</span>
+      <span class="label">{prev.label}</span>
+    </a>
+  ) : <span />}
+  {next && (
+    <a class="card next" href={href(next.path)}>
+      <span class="dir">Next</span>
+      <span class="label">{next.label}</span>
+    </a>
+  )}
+</nav>
+
+<style>
+  .pagenav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 4rem; }
+  .card { display: flex; flex-direction: column; gap: 0.2rem; padding: 1rem 1.25rem; }
+  .next { text-align: right; grid-column: 2; }
+  .dir { font-size: 0.8rem; color: var(--text-faint); }
+  .label { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; color: var(--heading); }
+  .card:hover .label { color: var(--brand-strong); }
+  @media (max-width: 36rem) {
+    .pagenav { grid-template-columns: 1fr; }
+    .next { grid-column: 1; }
+  }
+</style>

@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PageHeader from "../components/PageHeader.astro";
+import PageNav from "../components/PageNav.astro";
 import { issues } from "../consts";
 ---
 <Base title="Literature map" description="An interactive citation map of the publications in our literature review on ‘reality’ terminology.">
@@ -26,4 +27,5 @@ import { issues } from "../consts";
       term and is missing, <a href={issues.newWork}>suggest it on GitHub</a>.
     </p>
   </div>
+  <PageNav current="literature/" />
 </Base>

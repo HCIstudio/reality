@@ -29,6 +29,15 @@ export const paper = {
 
 export const lab = { name: "HCIstudio", url: "https://hcistudio.org" };
 
+// Reading order of the site, used for the previous and next links at the end of each page.
+export const sequence = [
+  { label: "Overview", path: "" },
+  { label: "The framework, step by step", path: "framework/" },
+  { label: "Term finder", path: "finder/" },
+  { label: "Glossary", path: "glossary/" },
+  { label: "Literature map", path: "literature/" },
+];
+
 export const nav = [
   { label: "Framework", path: "framework/" },
   { label: "Term finder", path: "finder/" },
