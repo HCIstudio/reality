@@ -1,0 +1,19 @@
+{
+  "term": "eXtended meta-uni-omni-Verse",
+  "abbreviation": "XV",
+  "definitions": [
+    {
+      "source": "mannEXtendedMetauniomniVerseXV2024",
+      "sourceLabel": "Mann et al. (2024)",
+      "title": "eXtended Meta-Uni-Omni-Verse (XV): Introduction, Taxonomy, and State-of-the-Art",
+      "doi": "10.1109/MCE.2023.3283728",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "extended-reality"
+      ]
+    }
+  ],
+  "letter": "E"
+}

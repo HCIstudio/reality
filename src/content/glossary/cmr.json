@@ -1,0 +1,32 @@
+{
+  "term": "Computer-Mediated Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "regenbrechtMixedVoxelReality2017",
+      "sourceLabel": "Regenbrecht et al. (2017)",
+      "title": "Mixed Voxel Reality: Presence and Embodiment in Low Fidelity, Visually Coherent, Mixed Reality Environments",
+      "doi": "10.1109/ISMAR.2017.26",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "mr",
+        "vr"
+      ]
+    },
+    {
+      "source": "regenbrechtPervasiveAugmentedReality2022",
+      "sourceLabel": "Regenbrecht et al. (2022)",
+      "title": "Pervasive Augmented Reality–-Technology and Ethics",
+      "doi": "10.1109/MPRV.2022.3152993",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "ar"
+      ]
+    }
+  ],
+  "letter": "C"
+}

@@ -1,0 +1,35 @@
+// Links and paper metadata used across the site.
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+
+/** Internal link that respects the deployment base path. */
+export const href = (path = "") => `${base}${path.replace(/^\//, "")}`;
+
+export const repo = "https://github.com/HCIstudio/reality";
+
+export const issues = {
+  newWork: `${repo}/issues/new?template=suggest-work.yml`,
+  newTerm: `${repo}/issues/new?template=suggest-term.yml`,
+  correction: `${repo}/issues/new?template=correction.yml`,
+};
+
+export const paper = {
+  title:
+    "What Is Reality? Consolidating Definitions and Taxonomies of Augmented, Virtual, and Mixed Reality Experiences in Human-Computer Interaction",
+  shortTitle: "What Is Reality?",
+  venue: "CHI 2027",
+  venueLong: "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+  authors: [] as { name: string; orcid?: string; affiliation?: string }[],
+  doi: null as string | null,
+  pdf: null as string | null,
+  bibtex: null as string | null,
+};
+
+export const lab = { name: "HCIstudio", url: "https://hcistudio.org" };
+
+export const nav = [
+  { label: "Framework", path: "framework/" },
+  { label: "Term finder", path: "finder/" },
+  { label: "Glossary", path: "glossary/" },
+  { label: "Literature map", path: "literature/" },
+];

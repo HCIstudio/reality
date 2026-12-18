@@ -1,0 +1,17 @@
+{
+  "term": "xReality",
+  "abbreviation": "XR",
+  "definitions": [
+    {
+      "source": "rauschnabelWhatXRFramework2022",
+      "sourceLabel": "Rauschnabel et al. (2022)",
+      "title": "What Is XR? Towards a Framework for Augmented and Virtual Reality",
+      "doi": "10.1016/j.chb.2022.107289",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "X"
+}

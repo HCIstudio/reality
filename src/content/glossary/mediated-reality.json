@@ -1,0 +1,43 @@
+{
+  "term": "Mediated Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "azumaRecentAdvancesAugmented2001",
+      "sourceLabel": "Azuma et al. (2001)",
+      "title": "Recent Advances in Augmented Reality",
+      "doi": "10.1109/38.963459",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "dr"
+      ]
+    },
+    {
+      "source": "mann2002mediated",
+      "sourceLabel": "Mann (2002)",
+      "title": "Mediated Reality with Implementations for Everyday Life",
+      "doi": null,
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "mr"
+      ]
+    },
+    {
+      "source": "mannAllRealityVirtual2018",
+      "sourceLabel": "Mann et al. (2018)",
+      "title": "All Reality: Virtual, Augmented, Mixed (X), Mediated (X,Y), and Multimediated Reality",
+      "doi": "10.48550/arXiv.1804.08386",
+      "tags": [
+        "adopted"
+      ],
+      "parents": [
+        "mediated-reality"
+      ]
+    }
+  ],
+  "letter": "M"
+}

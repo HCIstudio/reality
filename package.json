@@ -1,0 +1,19 @@
+{
+  "name": "reality",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Companion website for the CHI 2027 paper \"What Is Reality?\" and the YARD framework",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "data:glossary": "python3 scripts/extract-glossary.py"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2"
+  }
+}

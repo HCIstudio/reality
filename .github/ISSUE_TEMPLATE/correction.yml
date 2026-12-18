@@ -1,0 +1,19 @@
+name: Report an error
+description: Something on the website is wrong, outdated, or misattributed.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Link to the page or entry.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+      description: For a misquoted or misattributed definition, please add the source and page.
+    validations:
+      required: true

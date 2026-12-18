@@ -1,0 +1,19 @@
+{
+  "term": "Nomadic Virtual Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "gugenheimer2016",
+      "sourceLabel": "Gugenheimer (2016)",
+      "title": "Nomadic Virtual Reality: Exploring New Interaction Concepts for Mobile Virtual Reality Head-Mounted Displays",
+      "doi": "10.1145/2984751.2984783",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "vr"
+      ]
+    }
+  ],
+  "letter": "N"
+}

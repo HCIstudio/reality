@@ -1,0 +1,25 @@
+{
+  "term": "Digital Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": null,
+      "sourceLabel": null,
+      "title": null,
+      "doi": null,
+      "tags": [],
+      "parents": []
+    },
+    {
+      "source": "laatoMakingSenseReality2024",
+      "sourceLabel": "Laato et al. (2024)",
+      "title": "Making Sense of Reality: A Mapping of Terminology Related to Virtual Reality, Augmented Reality, Mixed Reality, XR and the Metaverse",
+      "doi": "10.24251/HICSS.2024.793",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "D"
+}

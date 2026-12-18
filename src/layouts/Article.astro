@@ -1,0 +1,12 @@
+---
+// Layout for long-form MDX pages. Frontmatter: title, eyebrow, description, status.
+import Base from "./Base.astro";
+import PageHeader from "../components/PageHeader.astro";
+const { frontmatter } = Astro.props;
+---
+<Base title={frontmatter.title} description={frontmatter.description}>
+  <PageHeader eyebrow={frontmatter.eyebrow} title={frontmatter.title} status={frontmatter.status}>
+    <p>{frontmatter.description}</p>
+  </PageHeader>
+  <article class="prose article section"><slot /></article>
+</Base>

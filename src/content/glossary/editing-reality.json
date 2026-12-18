@@ -1,0 +1,19 @@
+{
+  "term": "Editing Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "wengEditingRealityDesigning2026",
+      "sourceLabel": "Weng et al. (2026)",
+      "title": "Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality",
+      "doi": "10.1145/3800645.3813087",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "mr"
+      ]
+    }
+  ],
+  "letter": "E"
+}

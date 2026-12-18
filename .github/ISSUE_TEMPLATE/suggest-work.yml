@@ -1,0 +1,87 @@
+name: Suggest a publication
+description: Propose a publication that defines, adapts, or discusses a 'reality' term (AR, VR, MR, XR, and others).
+title: "[Publication] "
+labels: ["new publication", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the literature map up to date. We add publications that **define, adapt, or discuss** a 'reality' term, for example Augmented, Virtual, Mixed, Extended, Diminished, or Mediated Reality, or a new *-reality term.
+        Please check the [literature map](https://hcistudio.github.io/reality/literature/) and the [glossary](https://hcistudio.github.io/reality/glossary/) first.
+  - type: input
+    id: doi
+    attributes:
+      label: DOI or link
+      description: A DOI is preferred. Otherwise, a stable link to the publication.
+      placeholder: https://doi.org/10.1145/...
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: Last, First; Last, First
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue or publisher
+      placeholder: CHI, IEEE VR, ISMAR, TVCG, book, ...
+  - type: input
+    id: terms
+    attributes:
+      label: Terms it defines or uses
+      description: Comma-separated, with abbreviations if the publication introduces them.
+      placeholder: Mixed Reality (MR), Extended Reality (XR)
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: How does it treat the term?
+      multiple: true
+      options:
+        - Gives its own definition
+        - Adapts an existing definition
+        - Uses an existing definition and cites it
+        - Coins a new term
+        - Discusses or criticizes definitions
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Definition, quoted
+      description: The exact sentence(s) with the definition, and the page number. Leave empty if there is none.
+      placeholder: '"Mixed Reality is ..." (p. 3)'
+  - type: textarea
+    id: citations
+    attributes:
+      label: Citations to works already on the map
+      description: Which works from the map does it cite or build on for its definition? This helps us place it in the network.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that this publication is not already on the map.
+          required: true

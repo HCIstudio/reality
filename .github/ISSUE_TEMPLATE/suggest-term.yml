@@ -1,0 +1,49 @@
+name: Suggest a glossary term or definition
+description: Propose a 'reality' term, or another definition of an existing term, for the glossary.
+title: "[Term] "
+labels: ["glossary", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The glossary collects 'reality' terms and the definitions given for them in the literature, quoted with their source.
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      placeholder: e.g. Substitutional Reality (SR)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you suggesting?
+      options:
+        - A term that is missing
+        - Another definition of a listed term
+        - A link between two listed terms
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (DOI or link)
+      placeholder: https://doi.org/...
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Definition, quoted
+      description: The exact wording and page number.
+    validations:
+      required: true
+  - type: input
+    id: builds-on
+    attributes:
+      label: Builds on
+      description: Listed terms or definitions this one adopts or adapts, if any.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

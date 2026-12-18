@@ -1,0 +1,52 @@
+---
+layout: ../layouts/Article.astro
+title: YARD, step by step
+eyebrow: Framework
+status: in-progress
+description: "A walkthrough of our working understanding of ‘reality’ and of YARD, one proposition at a time. It is meant for anyone who needs words for a system or an experience: in a paper, a product description, or a lecture."
+---
+import Outline from "../components/Outline.astro";
+import Placeholder from "../components/Placeholder.astro";
+import { propositions, readings } from "../data/framework-outline";
+import { recommendations } from "../data/recommendations";
+import { href } from "../consts";
+
+{/* This page is Markdown. Components such as <Placeholder> can be used in between. */}
+
+<nav aria-label="On this page" class="card small">
+**On this page:** [How to read this](#approach) · [A working understanding of ‘reality’](#understanding) · [YARD](#yard) · [Recommendations](#recommendations)
+</nav>
+
+<h2 id="approach">How to read this</h2>
+
+YARD stands for *Yet Another Realities Disambiguation*, and the name is deliberate. It is not the final word on what ‘reality’ means. It states its assumptions as propositions, so that each one can be examined, adopted, or rejected on its own, and it shows what follows from them.
+
+Even if you follow a different definition, the questions behind YARD remain useful: what exists, what reaches the senses, and what is experienced are three different things, and a term is clearer when you say which of them it refers to.
+
+<h2 id="understanding">A working understanding of ‘reality’</h2>
+
+<Placeholder>
+  <p>Coming soon</p>
+  <p>Each proposition with a plain-language explanation, an example, and what changes if you reject it.</p>
+</Placeholder>
+
+<Outline items={propositions} />
+
+<h2 id="yard">YARD: Mixed, Augmented, and Virtual Reality</h2>
+
+<Placeholder>
+  <p>Coming soon</p>
+  <p>Each reading explained with worked examples, and an interactive version of the framework figure.</p>
+</Placeholder>
+
+<Outline items={readings} />
+
+Not sure which term fits your case? The <a href={href("finder/")}>term finder</a> will take you through the same questions interactively.
+
+<h2 id="recommendations">Recommendations</h2>
+
+The recommendations apply whichever definitions you follow. They do not prescribe a term; they make the term you chose understandable.
+
+<ol class="numbered">
+  {recommendations.map((r) => <li id={r.id.toLowerCase()}><span class="num">{r.id}</span><span><strong>{r.title}</strong><br/><span class="small muted">Explanation and example coming soon.</span></span></li>)}
+</ol>

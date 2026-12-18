@@ -1,0 +1,19 @@
+{
+  "term": "ShareVR",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "gugenheimer2017",
+      "sourceLabel": "Gugenheimer et al. (2017)",
+      "title": "ShareVR: Enabling Co-Located Experiences for Virtual Reality between HMD and Non-HMD Users",
+      "doi": "10.1145/3025453.3025683",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "vr"
+      ]
+    }
+  ],
+  "letter": "S"
+}

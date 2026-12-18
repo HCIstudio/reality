@@ -1,0 +1,31 @@
+{
+  "term": "Collaborative Mixed Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "billinghurst1999",
+      "sourceLabel": "Billinghurst and Kato (1999)",
+      "title": "Collaborative Mixed Reality",
+      "doi": null,
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "mr"
+      ]
+    },
+    {
+      "source": "happaCyberSecurityThreats2019",
+      "sourceLabel": "Happa et al. (2019)",
+      "title": "Cyber Security Threats and Challenges in Collaborative Mixed-Reality",
+      "doi": "10.3389/fict.2019.00005",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "collaborative-mixed-reality"
+      ]
+    }
+  ],
+  "letter": "C"
+}

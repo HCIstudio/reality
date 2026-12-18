@@ -1,0 +1,31 @@
+{
+  "term": "Virtual World",
+  "abbreviation": "VW",
+  "definitions": [
+    {
+      "source": "shermanIntroductionVirtualReality2019",
+      "sourceLabel": "Sherman and Craig (2019)",
+      "title": "Introduction to Virtual Reality",
+      "doi": "10.1016/B978-0-12-800965-9.00001-5",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "zikerCrossRealityXR2021",
+      "sourceLabel": "Ziker et al. (2021)",
+      "title": "Cross Reality (XR): Challenges and Opportunities Across the Spectrum",
+      "doi": "10.1007/978-3-030-58948-6_4",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "vr"
+      ]
+    }
+  ],
+  "letter": "V"
+}

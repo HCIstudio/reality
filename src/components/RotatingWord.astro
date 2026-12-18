@@ -1,0 +1,70 @@
+---
+// Hero word that cycles through 'reality' modifiers. Without JavaScript, or
+// with reduced motion, the first word stays. Screen readers get the heading
+// text from the parent and skip this element.
+interface Props { words: string[]; interval?: number }
+const { words, interval = 2200 } = Astro.props;
+---
+<span class="slot" aria-hidden="true" data-words={JSON.stringify(words)} data-interval={interval}>
+  <span class="word">{words[0]}</span>
+</span>
+
+<style>
+  .slot {
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: bottom;
+    color: var(--brand-strong);
+    transition: width 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .word { display: inline-block; }
+  .word.enter { animation: enter 450ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+  @keyframes enter {
+    from { opacity: 0; transform: translateY(0.25em); filter: blur(3px); }
+    to { opacity: 1; transform: none; filter: none; }
+  }
+  @media (max-width: 40rem) {
+    .slot { display: block; width: auto !important; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .slot { transition: none; }
+    .word.enter { animation: none; }
+  }
+</style>
+
+<script>
+  for (const slot of document.querySelectorAll<HTMLElement>(".slot[data-words]")) {
+    const words: string[] = JSON.parse(slot.dataset.words ?? "[]");
+    const interval = Number(slot.dataset.interval ?? 2200);
+    const word = slot.querySelector<HTMLElement>(".word")!;
+    const toggle = document.querySelector<HTMLButtonElement>("[data-rotate-toggle]");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let i = 0;
+    let paused = false;
+
+    const setWidth = () => (slot.style.width = `${word.offsetWidth}px`);
+    setWidth();
+
+    const tick = () => {
+      if (paused || document.hidden) return;
+      i = (i + 1) % words.length;
+      word.textContent = words[i];
+      if (!reduced.matches) {
+        word.classList.remove("enter");
+        void word.offsetWidth; // restart the animation
+        word.classList.add("enter");
+      }
+      setWidth();
+    };
+    setInterval(tick, interval);
+
+    if (toggle) {
+      toggle.hidden = false;
+      toggle.addEventListener("click", () => {
+        paused = !paused;
+        toggle.textContent = paused ? "Resume the changing word" : "Pause the changing word";
+        toggle.setAttribute("aria-pressed", String(paused));
+      });
+    }
+  }
+</script>

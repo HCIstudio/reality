@@ -1,0 +1,27 @@
+{
+  "term": "Augmented Virtuality",
+  "abbreviation": "AV",
+  "definitions": [
+    {
+      "source": "milgramAugmentedRealityClass1994",
+      "sourceLabel": "Milgram et al. (1994)",
+      "title": "Augmented Reality: A Class of Displays on the Reality-Virtuality Continuum",
+      "doi": null,
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "bekele2019redefining",
+      "sourceLabel": "Bekele and Champion (2019)",
+      "title": "Redefining Mixed Reality: User-Reality-Virtuality and Virtual Heritage Perspectives",
+      "doi": null,
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "A"
+}

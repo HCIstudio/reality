@@ -1,0 +1,19 @@
+{
+  "term": "Mixed Voxel Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "regenbrechtMixedVoxelReality2017",
+      "sourceLabel": "Regenbrecht et al. (2017)",
+      "title": "Mixed Voxel Reality: Presence and Embodiment in Low Fidelity, Visually Coherent, Mixed Reality Environments",
+      "doi": "10.1109/ISMAR.2017.26",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "cmr"
+      ]
+    }
+  ],
+  "letter": "M"
+}

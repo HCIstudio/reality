@@ -1,0 +1,39 @@
+{
+  "term": "Diminished Reality",
+  "abbreviation": "DR",
+  "definitions": [
+    {
+      "source": "cheng2022",
+      "sourceLabel": "Cheng et al. (2022)",
+      "title": "Towards Understanding Diminished Reality",
+      "doi": "10.1145/3491102.3517452",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "sakataVisualNoiseCancelingHMD2022",
+      "sourceLabel": "Sakata (2022)",
+      "title": "Visual Noise-Canceling HMD: Toward Reduced Reality",
+      "doi": "10.1002/msid.1333",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "hong2024",
+      "sourceLabel": "Hong et al. (2024)",
+      "title": "Visual Noise Cancellation: Exploring Visual Discomfort and Opportunities for Vision Augmentations",
+      "doi": "10.1145/3634699",
+      "tags": [
+        "adopted"
+      ],
+      "parents": [
+        "dr"
+      ]
+    }
+  ],
+  "letter": "D"
+}

@@ -1,0 +1,51 @@
+{
+  "term": "Cross Reality or Cross-Reality",
+  "abbreviation": "XR",
+  "definitions": [
+    {
+      "source": "paradisoGuestEditorsIntroduction2009",
+      "sourceLabel": "Paradiso and Landay (2009)",
+      "title": "Guest Editors' Introduction: Cross-Reality Environments",
+      "doi": "10.1109/MPRV.2009.47",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "zikerCrossRealityXR2021",
+      "sourceLabel": "Ziker et al. (2021)",
+      "title": "Cross Reality (XR): Challenges and Opportunities Across the Spectrum",
+      "doi": "10.1007/978-3-030-58948-6_4",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "audaScopingSurveyCrossreality2023",
+      "sourceLabel": "Auda et al. (2023)",
+      "title": "A Scoping Survey on Cross-Reality Systems",
+      "doi": "10.1145/3616536",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "actuality"
+      ]
+    },
+    {
+      "source": "pavavimolTransitionsRealitiesSystematic2025",
+      "sourceLabel": "Pavavimol et al. (2025)",
+      "title": "Transitions between Realities: A Systematic Review on the Usage of XR Systems for Bridging Reality and Virtuality",
+      "doi": "10.1145/3706370.3727858",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "cross-reality"
+      ]
+    }
+  ],
+  "letter": "C"
+}

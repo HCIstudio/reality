@@ -1,0 +1,19 @@
+{
+  "term": "Text-based Virtual Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "curtisMuddingSocialPhenomena2014",
+      "sourceLabel": "Curtis (2014)",
+      "title": "Mudding: Social Phenomena in Text-Based Virtual Realities",
+      "doi": null,
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "vr"
+      ]
+    }
+  ],
+  "letter": "T"
+}

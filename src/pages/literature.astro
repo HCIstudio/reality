@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHeader from "../components/PageHeader.astro";
+import { issues } from "../consts";
+---
+<Base title="Literature map" description="An interactive citation map of the publications in our literature review on ‘reality’ terminology.">
+  <PageHeader eyebrow="Literature map" title="The publications behind the review" status="planned">
+    <p>
+      The 127 publications of our literature review as a citation network. Follow how definitions were adopted,
+      adapted, and contested over time.
+    </p>
+  </PageHeader>
+  <div class="prose section">
+    <div class="placeholder">
+      <p>Coming soon</p>
+      <ul>
+        <li>Nodes are publications, edges are citations between them.</li>
+        <li>Size, color, or position can encode year of publication, citation count, and venue.</li>
+        <li>Filters for the terms and abbreviations each publication defines.</li>
+        <li>Selecting a node shows its definitions and links into the glossary.</li>
+        <li>A list view with the same filters, for keyboard and screen reader use.</li>
+      </ul>
+    </div>
+    <p>
+      The map is meant to grow after publication. If you know a publication that defines or discusses a ‘reality’
+      term and is missing, <a href={issues.newWork}>suggest it on GitHub</a>.
+    </p>
+  </div>
+</Base>

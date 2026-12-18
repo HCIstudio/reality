@@ -1,0 +1,13 @@
+---
+import { groupBy, type OutlineItem } from "../data/framework-outline";
+interface Props { items: OutlineItem[] }
+const groups = Object.entries(groupBy(Astro.props.items));
+---
+{groups.map(([group, items]) => (
+  <>
+    <h3>{group}</h3>
+    <ol class="numbered">
+      {items.map((it) => <li><span class="num">{it.id}</span><span>{it.name}</span></li>)}
+    </ol>
+  </>
+))}

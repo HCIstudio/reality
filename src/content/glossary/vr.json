@@ -1,0 +1,248 @@
+{
+  "term": "Virtual Reality",
+  "abbreviation": "VR",
+  "definitions": [
+    {
+      "source": "cruz-neira1993",
+      "sourceLabel": "Cruz-Neira et al. (1993)",
+      "title": "Surround-Screen Projection-Based Virtual Reality: The Design and Implementation of the CAVE",
+      "doi": "10.1145/3596711.3596718",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "steuerDefiningVirtualReality1992",
+      "sourceLabel": "Steuer (1992)",
+      "title": "Defining Virtual Reality: Dimensions Determining Telepresence",
+      "doi": "10.1111/j.1460-2466.1992.tb00812.x",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "cruz-neira1993",
+      "sourceLabel": "Cruz-Neira et al. (1993)",
+      "title": "Surround-Screen Projection-Based Virtual Reality: The Design and Implementation of the CAVE",
+      "doi": "10.1145/3596711.3596718",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "milgramTaxonomyMixedReality1994",
+      "sourceLabel": "Milgram and Kishino (1994)",
+      "title": "Taxonomy of Mixed Reality Visual Displays",
+      "doi": null,
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "slaterDepthPresenceVirtual1994",
+      "sourceLabel": "Slater et al. (1994)",
+      "title": "Depth of Presence in Virtual Environments",
+      "doi": "10.1162/pres.1994.3.2.130",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "lombardHeartItAll2006",
+      "sourceLabel": "Lombard and Ditton (1997)",
+      "title": "At the Heart of It All: The Concept of Presence",
+      "doi": "10.1111/j.1083-6101.1997.tb00072.x",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "slaterFrameworkImmersiveVirtual1997",
+      "sourceLabel": "Slater and Wilbur (1997)",
+      "title": "A Framework for Immersive Virtual Environments (FIVE): Speculations on the Role of Presence in Virtual Environments",
+      "doi": "10.1162/pres.1997.6.6.603",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr",
+        "vr"
+      ]
+    },
+    {
+      "source": "brooksWhatsRealVirtual1999",
+      "sourceLabel": "Brooks (1999)",
+      "title": "What's Real about Virtual Reality?",
+      "doi": "10.1109/38.799723",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "sourceLabel": "Sanchez-Vives and Slater (2005)",
+      "title": "From Presence to Consciousness through Virtual Reality",
+      "doi": "10.1038/nrn1651",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "bowmanVirtualRealityHow2007",
+      "sourceLabel": "Bowman and McMahan (2007)",
+      "title": "Virtual Reality: How Much Immersion Is Enough?",
+      "doi": "10.1109/MC.2007.257",
+      "tags": [
+        "adopted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "zhaoSurveyVirtualReality2009",
+      "sourceLabel": "Zhao (2009)",
+      "title": "A Survey on Virtual Reality",
+      "doi": "10.1007/s11432-009-0066-0",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "madaryRecommendationsGoodScientific2016",
+      "sourceLabel": "Madary and Metzinger (2016)",
+      "title": "Recommendations for Good Scientific Practice and the Consumers of VR-Technology",
+      "doi": "10.3389/frobt.2016.00003",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "cipressoPresentFutureVirtual2018",
+      "sourceLabel": "Cipresso et al. (2018)",
+      "title": "The Past, Present, and Future of Virtual and Augmented Reality Research: A Network and Cluster Analysis of the Literature",
+      "doi": "10.3389/fpsyg.2018.02086",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "mutterleinThreePillarsVirtual2018",
+      "sourceLabel": "Mütterlein (2018)",
+      "title": "The Three Pillars of Virtual Reality? Investigating the Roles of Immersion, Presence, and Interactivity",
+      "doi": "10.24251/HICSS.2018.174",
+      "tags": [
+        "adopted"
+      ],
+      "parents": [
+        "immersive-virtual-reality"
+      ]
+    },
+    {
+      "source": "parveau3iVClassNewClassification2018",
+      "sourceLabel": "Parveau and Adda (2018)",
+      "title": "3iVClass: A New Classification Method for Virtual, Augmented and Mixed Realities",
+      "doi": "10.1016/j.procs.2018.10.180",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "suhStateImmersiveTechnology2018",
+      "sourceLabel": "Suh and Prophet (2018)",
+      "title": "The State of Immersive Technology Research: A Literature Analysis",
+      "doi": "10.1016/j.chb.2018.04.019",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "bekele2019redefining",
+      "sourceLabel": "Bekele and Champion (2019)",
+      "title": "Redefining Mixed Reality: User-Reality-Virtuality and Virtual Heritage Perspectives",
+      "doi": null,
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "shermanIntroductionVirtualReality2019",
+      "sourceLabel": "Sherman and Craig (2019)",
+      "title": "Introduction to Virtual Reality",
+      "doi": "10.1016/B978-0-12-800965-9.00001-5",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "speicherWhatMixedReality2019",
+      "sourceLabel": "Speicher et al. (2019)",
+      "title": "What Is Mixed Reality?",
+      "doi": "10.1145/3290605.3300767",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "skarbezRevisitingMilgramKishinos2021",
+      "sourceLabel": "Skarbez et al. (2021)",
+      "title": "Revisiting Milgram and Kishino's Reality-Virtuality Continuum",
+      "doi": "10.3389/frvir.2021.647997",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "vr"
+      ]
+    },
+    {
+      "source": "zikerCrossRealityXR2021",
+      "sourceLabel": "Ziker et al. (2021)",
+      "title": "Cross Reality (XR): Challenges and Opportunities Across the Spectrum",
+      "doi": "10.1007/978-3-030-58948-6_4",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "rauschnabelWhatXRFramework2022",
+      "sourceLabel": "Rauschnabel et al. (2022)",
+      "title": "What Is XR? Towards a Framework for Augmented and Virtual Reality",
+      "doi": "10.1016/j.chb.2022.107289",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "V"
+}

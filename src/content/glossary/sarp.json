@@ -1,0 +1,19 @@
+{
+  "term": "Spatial Augmented Reality on Person",
+  "abbreviation": "SARP",
+  "definitions": [
+    {
+      "source": "johnsonSpatialAugmentedReality2013",
+      "sourceLabel": "Johnson and Sun (2013)",
+      "title": "Spatial Augmented Reality on Person: Exploring the Most Personal Medium",
+      "doi": "10.1007/978-3-642-39405-8_20",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "sar"
+      ]
+    }
+  ],
+  "letter": "S"
+}

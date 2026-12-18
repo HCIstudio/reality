@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHeader from "../components/PageHeader.astro";
+import { href } from "../consts";
+---
+<Base title="Term finder" description="Answer a few questions about a system or an experience to see which ‘reality’ term describes it, and why.">
+  <PageHeader eyebrow="Term finder" title="Which term fits your work?" status="planned">
+    <p>
+      Describe a system or an experience by answering a few questions, and see which term YARD would use for it,
+      together with the reasons. The questions follow the distinctions in the <a href={href("framework/")}>framework</a>,
+      for example which senses are involved and where the user is.
+    </p>
+  </PageHeader>
+  <div class="prose section">
+    <div class="placeholder">
+      <p>Coming soon</p>
+      <ul>
+        <li>One question per step, each linked to the proposition or reading it comes from.</li>
+        <li>A result that names the term, the answers that decided it, and related glossary entries.</li>
+        <li>Where definitions disagree, the result shows how other frameworks would name the same case.</li>
+        <li>Where the paper leaves a case open, the result says so instead of forcing a term.</li>
+        <li>A shareable link for each result and a short text to copy into a paper (see Recommendation R7).</li>
+      </ul>
+    </div>
+  </div>
+</Base>

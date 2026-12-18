@@ -1,0 +1,19 @@
+{
+  "term": "Audio Augmented Reality",
+  "abbreviation": "AAR",
+  "definitions": [
+    {
+      "source": "yangAudioAugmentedReality2022",
+      "sourceLabel": "Yang et al. (2022)",
+      "title": "Audio Augmented Reality: A Systematic Review of Technologies, Applications, and Future Research Directions",
+      "doi": "10.17743/jaes.2022.0048",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "ar"
+      ]
+    }
+  ],
+  "letter": "A"
+}

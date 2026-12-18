@@ -1,0 +1,6 @@
+---
+interface Props { status: "planned" | "in-progress" | "ready" }
+const { status } = Astro.props;
+const labels = { planned: "Planned", "in-progress": "In progress", ready: "Available" };
+---
+<span class:list={["badge", { ready: status === "ready" }]}>{labels[status]}</span>

@@ -1,0 +1,170 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import RotatingWord from "../components/RotatingWord.astro";
+import Badge from "../components/Badge.astro";
+import { heroWords } from "../data/hero-words";
+import { recommendations } from "../data/recommendations";
+import { href, paper, issues } from "../consts";
+
+const glossary = await getCollection("glossary");
+
+const contributions = [
+  {
+    n: "01",
+    title: "A survey of the terminology",
+    text: "We reviewed 127 publications on ‘reality’ terminology and traced how the definitions build on each other. These lineages use ‘real’ as the counterpart of ‘virtual’ and, with few exceptions, leave ‘reality’ itself undefined. Many conflicts arise because some definitions describe systems while others describe experiences.",
+    link: { label: "Explore the literature map", path: "literature/" },
+  },
+  {
+    n: "02",
+    title: "A working understanding of ‘reality’",
+    text: "We turned to realist philosophy. No account we examined, from Popper to Gabriel, equates ‘real’ with ‘physical’. From these accounts we derive a working understanding of ‘reality’ for HCI, stated as propositions that can be examined, adopted, or rejected one by one.",
+    link: { label: "Read the propositions", path: "framework/#understanding" },
+  },
+  {
+    n: "03",
+    title: "YARD: Yet Another Realities Disambiguation",
+    text: "From that understanding we derive Mixed, Augmented, and Virtual Reality, and relate them to the other ‘reality’ terms we found. We close with recommendations that help authors make clear what a term means in their work.",
+    link: { label: "Walk through YARD", path: "framework/#yard" },
+  },
+];
+
+const features = [
+  { title: "The framework, step by step", text: "A guided walkthrough of the propositions, readings, and recommendations, with examples.", path: "framework/", status: "in-progress" },
+  { title: "Term finder", text: "Answer a few questions about a system or an experience and see which term fits, and which answers decide it.", path: "finder/", status: "planned" },
+  { title: "Glossary", text: "Every ‘reality’ term from the review, with original definitions, sources, and links between related entries.", path: "glossary/", status: "in-progress" },
+  { title: "Literature map", text: "The publications of the review as a citation network you can filter by year, citations, and the terms they define.", path: "literature/", status: "planned" },
+] as const;
+---
+<Base
+  title={paper.shortTitle}
+  description="Companion website to the CHI 2027 paper “What Is Reality?”: a survey of 127 publications on ‘reality’ terminology, a working understanding of ‘reality’ for HCI, and the YARD framework."
+>
+  <section class="band hero">
+    <div class="wide">
+      <p class="eyebrow">{paper.venue} · Paper</p>
+      <h1>
+        <span class="sr-only">What is Reality? Augmented, Virtual, Mixed, Extended, and many more</span>
+        <span aria-hidden="true">What is <RotatingWord words={heroWords} /> Reality?</span>
+      </h1>
+      <button type="button" class="toggle" data-rotate-toggle aria-pressed="false" hidden>Pause the changing word</button>
+
+      <p class="lead intro">
+        Human-Computer Interaction names many of its technologies after ‘reality’. Yet the noun they share is rarely
+        defined, and influential definitions conflict. We look at where these terms come from, what ‘reality’ could
+        mean, and how to say clearly what a term means in your own work.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href={href("framework/")}>Walk through the framework</a>
+        {paper.doi
+          ? <a class="btn btn-secondary" href={paper.doi}>Read the paper</a>
+          : <span class="btn btn-pending">Paper link follows after publication</span>}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why">
+    <div class="prose">
+      <p class="eyebrow">Why this matters</p>
+      <h2 id="why">Same words, different things</h2>
+      <p class="lead spaced">
+        Two papers can both say “Mixed Reality” and mean different things: one an umbrella that includes Virtual
+        Reality, the other a specific blend of physical and virtual content. When a reader has to guess which meaning
+        applies, results become harder to compare, reviewers argue about words instead of findings, and students learn
+        conflicting rules.
+      </p>
+      <p class="lead">
+        We do not think one paper can settle this. What we offer is a way to make the choices behind a term explicit,
+        so that others can see what you mean, whichever definition you follow.
+      </p>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="what">
+    <div class="wide">
+      <p class="eyebrow">What we did</p>
+      <h2 id="what">Three contributions</h2>
+      <ol class="grid-3 contributions">
+        {contributions.map((c) => (
+          <li>
+            <span class="n">{c.n}</span>
+            <h3>{c.title}</h3>
+            <p class="muted">{c.text}</p>
+            <a class="small" href={href(c.link.path)}>{c.link.label} →</a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="recs">
+    <div class="prose">
+      <p class="eyebrow">So what?</p>
+      <h2 id="recs">Recommendations for using ‘reality’ terms</h2>
+      <p class="lead spaced">
+        The recommendations do not prescribe a particular term. They help readers determine what a term means in a
+        given paper without having to guess.
+      </p>
+      <ol class="numbered">
+        {recommendations.map((r) => <li><span class="num">{r.id}</span><span>{r.title}</span></li>)}
+      </ol>
+      <p class="small" style="margin-top:1rem"><a href={href("framework/#recommendations")}>What each recommendation means, with examples →</a></p>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="explore">
+    <div class="wide">
+      <p class="eyebrow">Explore</p>
+      <h2 id="explore">Use the work</h2>
+      <ul class="grid-2 features">
+        {features.map((f) => (
+          <li>
+            <a class="card" href={href(f.path)}>
+              <div class="card-head"><h3>{f.title}</h3><Badge status={f.status} /></div>
+              <p class="muted">{f.text}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="small muted" style="margin-top:2rem">
+        Know a publication or a term that is missing? The glossary ({glossary.length} terms so far) and the literature
+        map are meant to grow. <a href={issues.newWork}>Suggest a publication</a> or <a href={issues.newTerm}>suggest a term</a> on GitHub.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cite">
+    <div class="prose">
+      <p class="eyebrow">Cite</p>
+      <h2 id="cite">How to cite</h2>
+      <p class="spaced">{paper.title}. <em>{paper.venueLong}</em>.</p>
+      {paper.bibtex
+        ? <pre class="bibtex"><code>{paper.bibtex}</code></pre>
+        : <div class="placeholder"><p>BibTeX entry follows once the DOI is assigned.</p></div>}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { border-top: 0; padding-block: clamp(4.5rem, 11vw, 7.5rem); }
+  .hero h1 { margin-top: 1rem; }
+  .toggle {
+    margin-top: 0.75rem; padding: 0; border: 0; background: none; cursor: pointer;
+    font: inherit; font-size: 0.78rem; color: var(--text-faint);
+    text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 0.15em;
+  }
+  .toggle:hover { color: var(--text); }
+  .intro { max-width: 40rem; margin-top: 2rem; }
+  .spaced { margin-top: 1.25rem; }
+  .contributions, .features { list-style: none; padding: 0; margin: 2.5rem 0 0; }
+  .contributions li { display: flex; flex-direction: column; }
+  .contributions p { flex: 1; margin-top: 0.75rem; }
+  .n { font-family: var(--font-mono); font-size: 0.85rem; color: var(--brand); }
+  .contributions h3 { margin-top: 0.5rem; }
+  .features .card { height: 100%; }
+  .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.5rem; }
+  .card p { margin: 0; }
+  .bibtex { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; overflow-x: auto; font-size: 0.85rem; }
+</style>

@@ -1,0 +1,21 @@
+{
+  "term": "Personalized Reality",
+  "abbreviation": "PR",
+  "definitions": [
+    {
+      "source": "streckerSocietallyBeneficialPersonalized2025",
+      "sourceLabel": "Strecker et al. (2025)",
+      "title": "Towards Societally Beneficial Personalized Realities: A Conceptual Foundation for Responsible Ubiquitous Personalization Systems",
+      "doi": "10.1145/3715336.3735709",
+      "tags": [
+        "related"
+      ],
+      "parents": [
+        "physical-reality",
+        "mr",
+        "vr"
+      ]
+    }
+  ],
+  "letter": "P"
+}

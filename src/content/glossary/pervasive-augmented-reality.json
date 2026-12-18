@@ -1,0 +1,29 @@
+{
+  "term": "Pervasive Augmented Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "grubert2017",
+      "sourceLabel": "Grubert et al. (2017)",
+      "title": "Towards Pervasive Augmented Reality: Context-Awareness in Augmented Reality",
+      "doi": "10.1109/TVCG.2016.2543720",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "ar"
+      ]
+    },
+    {
+      "source": "regenbrechtPervasiveAugmentedReality2022",
+      "sourceLabel": "Regenbrecht et al. (2022)",
+      "title": "Pervasive Augmented Reality–-Technology and Ethics",
+      "doi": "10.1109/MPRV.2022.3152993",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "P"
+}

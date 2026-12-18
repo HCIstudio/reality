@@ -1,0 +1,43 @@
+{
+  "term": "Spatial Augmented Reality",
+  "abbreviation": "SAR",
+  "definitions": [
+    {
+      "source": "bimberSpatialAugmentedReality2005",
+      "sourceLabel": "Bimber and Raskar (2005)",
+      "title": "Spatial Augmented Reality: Merging Real and Virtual Worlds",
+      "doi": "10.1201/b10624",
+      "tags": [
+        "specialized"
+      ],
+      "parents": [
+        "ar"
+      ]
+    },
+    {
+      "source": "carmignianiAugmentedRealityTechnologies2011",
+      "sourceLabel": "Carmigniani et al. (2011)",
+      "title": "Augmented Reality Technologies, Systems and Applications",
+      "doi": "10.1007/s11042-010-0660-6",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "sar"
+      ]
+    },
+    {
+      "source": "johnsonSpatialAugmentedReality2013",
+      "sourceLabel": "Johnson and Sun (2013)",
+      "title": "Spatial Augmented Reality on Person: Exploring the Most Personal Medium",
+      "doi": "10.1007/978-3-642-39405-8_20",
+      "tags": [
+        "adapted"
+      ],
+      "parents": [
+        "sar"
+      ]
+    }
+  ],
+  "letter": "S"
+}

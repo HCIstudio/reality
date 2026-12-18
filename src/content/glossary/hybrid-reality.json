@@ -1,0 +1,27 @@
+{
+  "term": "Hybrid Reality",
+  "abbreviation": null,
+  "definitions": [
+    {
+      "source": "chuah2018",
+      "sourceLabel": "Chuah (2018)",
+      "title": "Why and Who Will Adopt Extended Reality Technology? Literature Review, Synthesis, and Future Research Agenda",
+      "doi": "10.2139/ssrn.3300469",
+      "tags": [
+        "independent"
+      ],
+      "parents": []
+    },
+    {
+      "source": "laatoMakingSenseReality2024",
+      "sourceLabel": "Laato et al. (2024)",
+      "title": "Making Sense of Reality: A Mapping of Terminology Related to Virtual Reality, Augmented Reality, Mixed Reality, XR and the Metaverse",
+      "doi": "10.24251/HICSS.2024.793",
+      "tags": [
+        "adopted"
+      ],
+      "parents": []
+    }
+  ],
+  "letter": "H"
+}
