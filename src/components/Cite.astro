@@ -1,0 +1,12 @@
+---
+// Author-year citation that links to the reference list on the same page.
+import { references } from "../data/references";
+interface Props { k: string | string[] }
+const keys = Array.isArray(Astro.props.k) ? Astro.props.k : [Astro.props.k];
+---
+<span class="cite">({keys.map((k, i) => <><a href={`#ref-${k}`}>{references[k].cite}</a>{i < keys.length - 1 ? "; " : ""}</>)})</span>
+
+<style>
+  .cite { white-space: normal; }
+  .cite a { color: var(--brand-strong); text-decoration-color: var(--brand-line); }
+</style>

@@ -4,6 +4,8 @@ import RotatingWord from "../components/RotatingWord.astro";
 import TermCloud from "../components/TermCloud.astro";
 import PaperLinks from "../components/PaperLinks.astro";
 import Badge from "../components/Badge.astro";
+import Cite from "../components/Cite.astro";
+import { references } from "../data/references";
 import { heroWords } from "../data/hero-words";
 import { loadGlossary } from "../data/glossary";
 import { href, paper } from "../consts";
@@ -44,9 +46,8 @@ const features = [
 >
   <section class="hero" data-hero>
     <TermCloud />
-    <div class="veil" aria-hidden="true"></div>
-
     <div class="wide hero-content" data-hero-content>
+      <div class="panel">
       <div class="title-row">
         <h1>
           <span class="sr-only">What is Reality? Augmented, Virtual, Mixed, Extended, and many more</span>
@@ -65,6 +66,7 @@ const features = [
         <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4" /></svg>
         Explore the {terms.length} terms in the background
       </button>
+      </div>
     </div>
 
     <button type="button" class="round close-cloud" data-cloud-close aria-label="Close the term cloud" hidden>
@@ -99,36 +101,51 @@ const features = [
         Picture someone new to HCI who sets out to describe their work. The first question is already awkward: is it
         Augmented, Mixed, Extended, Mediated, Cross, Diminished, or Hybrid Reality? A metaverse? Or something that needs
         a new name altogether? The literature offers dozens of such terms, defines the popular ones in ways that
-        contradict each other, and includes prominent papers that argue for dropping some of them.
+        contradict each other, and includes prominent papers that argue for dropping some of
+        them <Cite k={["skarbez2023", "rauschnabel2022"]} />.
       </p>
       <p>
-        Milgram and Kishino’s Reality-Virtuality Continuum is more than thirty years old, and the field keeps coming
-        back to it: revisiting the continuum, asking what Mixed Reality means, mapping competing vocabularies, and coining
-        new terms. Each of these contributions makes sense on its own. Together, they make related work hard to find,
-        compare, and build on. Underdefined words weaken reproducibility, complicate peer review and teaching, and make
-        it harder to talk with the public. And as these technologies come to shape perception, memory, and shared
-        experience, what counts as real becomes more than a question of labels.
+        Milgram and Kishino’s Reality-Virtuality Continuum <Cite k="milgram1994" /> is more than thirty years old,
+        and the field keeps coming back to it: revisiting the continuum <Cite k="skarbez2021" />, asking what Mixed
+        Reality means <Cite k="speicher2019" />, mapping competing vocabularies <Cite k="laato2024" />, and coining
+        new terms such as Mediated Reality <Cite k="mann2003" />, Cross Reality <Cite k="auda2023" />, or the
+        metaverse <Cite k="mystakidis2022" />. Each of these contributions makes sense on its own. Together, they make
+        related work hard to find, compare, and build on. Underdefined words weaken reproducibility, complicate peer
+        review and teaching, and make it harder to talk with the public <Cite k="hornbaek2017" />. And as these
+        technologies come to shape perception, memory, and shared experience, what counts as real becomes more than a
+        question of labels.
       </p>
       <p>
         We argue that this is not only a naming problem but a conceptual one. Almost every one of these terms puts an
         adjective in front of the same noun, yet the field has rarely said what ‘reality’ means. In practice, HCI often
         treats ‘real’ as a synonym for ‘physical’. That is a philosophical position, not a neutral fact, and it sits
         uneasily with the experiences it describes. Ivan Sutherland wrote of his first head-mounted display in 1968 that
-        “the three dimensional illusion was real.”
+        “the three dimensional illusion was real” <Cite k="sutherland1968" />.
       </p>
       <p>
         So we start with the noun. We reviewed 127 publications and traced the lineages behind today’s terms. Many
         conflicts arise because some definitions describe systems while others describe experiences, and because ‘real’
-        is assumed to mean ‘physical’. We then turn to realist philosophy, from Popper to Gabriel, to derive a working
-        understanding of ‘reality’ for HCI. On that basis, YARD (Yet Another Realities Disambiguation) situates Mixed,
-        Augmented, and Virtual Reality and the terms around them, and ends with recommendations for describing your own
-        work.
+        is assumed to mean ‘physical’. We then turn to realist philosophy, from Popper <Cite k="popper1984" /> to
+        Gabriel <Cite k="gabriel2015" />, to derive a working understanding of ‘reality’ for HCI. On that basis, YARD
+        (Yet Another Realities Disambiguation) situates Mixed, Augmented, and Virtual Reality and the terms around
+        them, and ends with recommendations for describing your own work.
       </p>
       <p>
         We do not claim to settle which term is right. Each author knows best which terms suit their work. We hope to
         make that choice easier, and its meaning clearer to everyone who reads it.
       </p>
-      <p class="readon"><a class="btn btn-primary" href={href("framework/")}>Read on: the framework, step by step</a></p>
+      <p class="readon"><a class="btn btn-primary" href={href("framework/")}>Read more about the framework</a></p>
+
+      <details class="refs">
+        <summary>References</summary>
+        <ol>
+          {Object.entries(references)
+            .sort(([, a], [, b]) => a.text.localeCompare(b.text))
+            .map(([k, r]) => (
+              <li id={`ref-${k}`}>{r.text}{r.url && <> <a href={r.url}>{r.url.replace("https://", "")}</a></>}</li>
+            ))}
+        </ol>
+      </details>
     </div>
   </section>
 </Base>
@@ -137,19 +154,19 @@ const features = [
   .hero {
     position: relative; isolation: isolate; overflow: hidden;
     min-height: min(48rem, 92vh); display: flex; align-items: center;
-    background: var(--surface); border-bottom: 1px solid var(--border);
+    background: var(--bg); border-bottom: 1px solid var(--border);
   }
-  .veil {
-    position: absolute; inset: 0; z-index: 0; pointer-events: none;
-    background: radial-gradient(ellipse 60% 55% at 30% 50%, var(--surface) 25%, transparent 75%);
-    transition: opacity 0.8s ease;
+  .panel {
+    width: min(100%, 62rem);
+    background: var(--surface); border: 1px solid var(--border); border-radius: 1.25rem;
+    padding: clamp(1.5rem, 4vw, 2.75rem);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 12px 40px -12px rgb(0 0 0 / 0.18);
   }
   .hero-content {
     position: relative; z-index: 1; padding-block: clamp(4rem, 9vw, 6rem);
     transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
   }
   :global(.cloud-open) .hero-content { opacity: 0; transform: translateY(1.5rem); visibility: hidden; }
-  :global(.cloud-open) .veil { opacity: 0; }
 
   .title-row { display: flex; align-items: flex-end; gap: 1rem; }
   .round {
@@ -163,7 +180,7 @@ const features = [
   .intro { max-width: 38rem; margin-top: 1.75rem; }
 
   .open-cloud {
-    display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 2rem; padding: 0.4rem 0.9rem;
+    display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.5rem; padding: 0.4rem 0.9rem;
     border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
     font: inherit; font-size: 0.85rem; color: var(--text-muted); cursor: pointer;
   }
@@ -175,13 +192,20 @@ const features = [
     margin: 0; padding: 0.35rem 0.9rem; border-radius: 999px; background: var(--bg-veil); color: var(--text-muted);
     width: max-content; max-width: calc(100% - 6rem);
   }
+  .cloud-hint { transition: opacity 1s ease; }
+  .cloud-hint.fade { opacity: 0; }
   @media (max-width: 47.99rem) { .cloud-hint { display: none; } }
 
   .grid-4 { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
   .grid-4 .card { height: 100%; display: flex; flex-direction: column; gap: 0.6rem; align-items: flex-start; }
   .grid-4 .card p { margin: 0; font-size: 0.95rem; }
 
-  .abstract p { font-size: 1.1rem; color: var(--body-strong); }
+  .abstract p { font-size: 1.1rem; color: var(--body-strong); text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  .refs { margin-top: 2.5rem; font-size: 0.85rem; color: var(--text-muted); }
+  .refs summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  .refs ol { padding-left: 1.25rem; margin: 0.75rem 0 0; }
+  .refs li { margin: 0.4rem 0; scroll-margin-top: 5rem; }
+  .refs li:target { background: var(--brand-soft); }
   .abstract h2 { margin-bottom: 1.5rem; }
   .readon { margin-top: 2.5rem; }
 </style>
@@ -199,6 +223,8 @@ const features = [
     openBtn.setAttribute("aria-expanded", String(open));
     closeBtn.hidden = !open;
     hint.hidden = !open;
+    hint.classList.remove("fade");
+    if (open) setTimeout(() => hint.classList.add("fade"), 4000);
     cloud.setAttribute("aria-hidden", String(!open));
     for (const a of links) a.tabIndex = open ? 0 : -1;
     (open ? closeBtn : openBtn).focus({ preventScroll: true });
@@ -207,6 +233,12 @@ const features = [
   openBtn.hidden = false;
   openBtn.addEventListener("click", () => setOpen(true));
   closeBtn.addEventListener("click", () => setOpen(false));
+  // Citations jump to the reference list; open it first if it is collapsed.
+  const refs = document.querySelector<HTMLDetailsElement>(".refs");
+  const openRefs = () => { if (location.hash.startsWith("#ref-") && refs) refs.open = true; };
+  window.addEventListener("hashchange", openRefs);
+  openRefs();
+
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && hero.classList.contains("cloud-open")) setOpen(false);
   });

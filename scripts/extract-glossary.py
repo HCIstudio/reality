@@ -69,7 +69,8 @@ def clean(s):
     import unicodedata
     s = re.sub(r"\\([\"'`^~]|c\s)\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1).strip()]), s)
-    s = s.replace("\\ss", "ß")
+    for cmd, ch in {"ae": "æ", "AE": "Æ", "oe": "œ", "o": "ø", "O": "Ø", "aa": "å", "AA": "Å", "ss": "ß", "l": "ł"}.items():
+        s = re.sub(r"\{?\\" + cmd + r"\b\}?", ch, s)
     s = re.sub(r"\\textsuperscript\{[^}]*\}|\$\^\{?TM\}?\$", "", s)
     s = re.sub(r"\\[a-zA-Z]+\*?\{([^{}]*)\}", r"\1", s)
     s = s.replace("~", " ").replace("\\&", "&").replace("--", "–")

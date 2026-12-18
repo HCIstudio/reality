@@ -3,6 +3,23 @@
 // at build time (seeded, so they stay the same between builds) on a 1200x700
 // reference canvas and scaled with the container width.
 import { loadGlossary } from "../data/glossary";
+// Self-hosted fonts for the cloud only (latin subset, no external requests).
+import "@fontsource/fraunces/latin-400.css";
+import "@fontsource/space-grotesk/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/playfair-display/latin-400-italic.css";
+import "@fontsource/bricolage-grotesque/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
+
+// Each font with a width factor used to estimate the space a word takes.
+const fonts = [
+  { family: "'Fraunces Variable', 'Fraunces', serif", style: "normal", width: 0.52 },
+  { family: "'Space Grotesk Variable', 'Space Grotesk', sans-serif", style: "normal", width: 0.52 },
+  { family: "'IBM Plex Mono', monospace", style: "normal", width: 0.6 },
+  { family: "'Playfair Display Variable', 'Playfair Display', serif", style: "italic", width: 0.47 },
+  { family: "'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif", style: "normal", width: 0.5 },
+  { family: "'Instrument Serif', serif", style: "italic", width: 0.42 },
+];
 import { href } from "../consts";
 
 const W = 1200;
@@ -29,7 +46,8 @@ const words = [...terms]
   .map((t, i) => {
     const n = t.data.definitions.length;
     const px = 15 + 41 * Math.sqrt((n - 1) / (max - 1)); // font size on the reference canvas
-    const w = t.data.term.length * px * 0.5;
+    const font = fonts[(i * 7 + 3) % fonts.length];
+    const w = t.data.term.length * px * font.width;
     const h = px * 1.25;
     let box: Box = { x: 0, y: 0, w, h };
     for (let k = 0; k < 2000; k++) {
@@ -45,6 +63,7 @@ const words = [...terms]
       top: (box.y / H) * 100,
       size: (px / W) * 100, // in cqw
       color: (i % 6) + 1,
+      font,
       dur: 16 + rand() * 18,
       delay: -rand() * 30,
       dx: (rand() - 0.5) * 28,
@@ -56,7 +75,7 @@ const words = [...terms]
   <ul>
     {words.map((w) => (
       <li
-        style={`--left:${w.left.toFixed(2)}%;--top:${w.top.toFixed(2)}%;--size:${w.size.toFixed(3)}cqw;--c:var(--c${w.color});--dur:${w.dur.toFixed(1)}s;--delay:${w.delay.toFixed(1)}s;--dx:${w.dx.toFixed(1)}px;--dy:${w.dy.toFixed(1)}px`}
+        style={`--left:${w.left.toFixed(2)}%;--top:${w.top.toFixed(2)}%;--size:${w.size.toFixed(3)}cqw;--c:var(--c${w.color});--ff:${w.font.family};--fs:${w.font.style};--dur:${w.dur.toFixed(1)}s;--delay:${w.delay.toFixed(1)}s;--dx:${w.dx.toFixed(1)}px;--dy:${w.dy.toFixed(1)}px`}
       >
         <a href={href(`glossary/${w.id}/`)} tabindex="-1" title={`${w.n} ${w.n === 1 ? "definition" : "definitions"}`}>{w.term}</a>
       </li>
@@ -77,7 +96,7 @@ const words = [...terms]
   }
   li {
     position: absolute; left: var(--left); top: var(--top);
-    font-family: var(--font-serif); font-size: var(--size); line-height: 1.1; white-space: nowrap;
+    font-family: var(--ff); font-style: var(--fs); font-size: var(--size); line-height: 1.1; white-space: nowrap;
     animation: drift var(--dur) ease-in-out var(--delay) infinite alternate;
   }
   a {
