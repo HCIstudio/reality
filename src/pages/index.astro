@@ -156,9 +156,12 @@ const features = [
     min-height: min(46rem, 92vh); display: flex; align-items: center;
     background: var(--bg); border-bottom: 1px solid var(--border);
   }
+  /* Frosted panel: the text stays readable while the cloud remains visible behind it. */
   .panel {
-    width: min(100%, 50rem);
-    background: var(--surface); border: 1px solid var(--border); border-radius: 1.25rem;
+    width: min(100%, 50rem); margin-inline: auto; text-align: center;
+    background: color-mix(in srgb, var(--surface) 68%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
+    border: 1px solid color-mix(in srgb, var(--border) 70%, transparent); border-radius: 1.25rem;
     padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3.5vw, 2.25rem);
     box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 12px 40px -12px rgb(0 0 0 / 0.18);
   }
@@ -168,7 +171,7 @@ const features = [
   }
   :global(.cloud-open) .hero-content { opacity: 0; transform: translateY(1.5rem); visibility: hidden; }
 
-  .title-row { display: flex; align-items: flex-end; gap: 0.75rem; }
+  .title-row { display: flex; align-items: flex-end; justify-content: center; gap: 0.75rem; }
   /* One line on wide screens: sized so that the longest word still fits in the panel. */
   .title-row h1 { font-size: clamp(1.9rem, 1rem + 3.2vw, 2.9rem); }
   @media (min-width: 48rem) { .title-row h1 { white-space: nowrap; } }
@@ -177,10 +180,13 @@ const features = [
     border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-faint); cursor: pointer;
   }
   .round:hover { color: var(--text); border-color: var(--border-strong); }
-  .toggle { margin-bottom: 0.45rem; }
+  .panel { position: relative; }
+  .toggle { position: absolute; top: 0.9rem; right: 0.9rem; width: 1.8rem; height: 1.8rem; }
   .toggle svg { fill: currentColor; }
   .toggle[aria-pressed="true"] { color: var(--brand-strong); border-color: var(--brand-line); }
-  .intro { max-width: 36rem; margin: 1rem 0 0; font-size: 1.05rem; }
+  .intro { max-width: 36rem; margin: 1rem auto 0; font-size: 1.05rem; }
+  .panel :global(.venue) { align-items: center; }
+  .panel :global(.links) { justify-content: center; }
 
   .open-cloud {
     display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; padding: 0.3rem 0.8rem;

@@ -24,7 +24,7 @@ const { words, interval = 2200 } = Astro.props;
     to { opacity: 1; transform: none; filter: none; }
   }
   @media (max-width: 40rem) {
-    .slot { display: block; width: auto !important; }
+    .slot { display: block; width: auto !important; transition: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .slot { transition: none; }
@@ -42,19 +42,26 @@ const { words, interval = 2200 } = Astro.props;
     let i = 0;
     let paused = false;
 
-    const setWidth = () => (slot.style.width = `${word.offsetWidth}px`);
-    setWidth();
+    // The slot keeps its natural width at rest. Only while the word changes is
+    // its width animated from the old word to the new one, then released again,
+    // so the layout is always correct, also before fonts or styles settle.
+    slot.addEventListener("transitionend", (e) => {
+      if (e.propertyName === "width") slot.style.width = "";
+    });
 
     const tick = () => {
       if (paused || document.hidden) return;
       i = (i + 1) % words.length;
+      const from = slot.getBoundingClientRect().width;
       word.textContent = words[i];
-      if (!reduced.matches) {
-        word.classList.remove("enter");
-        void word.offsetWidth; // restart the animation
-        word.classList.add("enter");
-      }
-      setWidth();
+      if (reduced.matches) return;
+      const to = word.getBoundingClientRect().width;
+      slot.style.width = `${from}px`;
+      void slot.offsetWidth; // apply the start width before transitioning
+      slot.style.width = `${to}px`;
+      word.classList.remove("enter");
+      void word.offsetWidth; // restart the animation
+      word.classList.add("enter");
     };
     setInterval(tick, interval);
 
