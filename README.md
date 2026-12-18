@@ -61,3 +61,12 @@ npm run preview   # serve the build
 ## Deployment
 
 Every push to `main` deploys the site to GitHub Pages through the [deploy workflow](.github/workflows/deploy.yml). The site URL and base path can be changed with the repository variables `SITE_URL` and `BASE_PATH`.
+
+## License
+
+- **Code** (the website, scripts, and workflows) is licensed under the [Apache License 2.0](LICENSE).
+- **Content** (texts, glossary data, and publication entries in `src/content/`) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT). Please cite the paper when you reuse it.
+
+Quoted definitions and figures from other publications remain under the terms of their original authors and publishers and are used here as citations. They are not covered by the licenses above.
+
+Copyright 2026 the authors of *What Is Reality?* and the contributors to this repository.

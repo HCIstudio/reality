@@ -36,11 +36,12 @@ const anyAvailable = links.some((l) => l.url) || paper.bibtex;
 </div>
 
 <style>
-  .paper { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); max-width: 44rem; }
-  .venue { margin: 0 0 1rem; font-size: 0.95rem; color: var(--text-muted); display: flex; flex-direction: column; }
+  .paper { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .venue { margin: 0 0 0.6rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; }
   .authors { color: var(--text); font-weight: 500; }
-  .links { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-start; }
-  .note { margin: 0.75rem 0 0; font-size: 0.8rem; color: var(--text-faint); }
+  .links { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: flex-start; }
+  .links :global(.btn) { padding: 0.35rem 0.85rem; font-size: 0.82rem; }
+  .note { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--text-faint); }
   .bibtex summary { list-style: none; cursor: pointer; }
   .bibtex summary::-webkit-details-marker { display: none; }
   .panel { margin-top: 0.75rem; position: relative; }

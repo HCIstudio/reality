@@ -153,13 +153,13 @@ const features = [
 <style>
   .hero {
     position: relative; isolation: isolate; overflow: hidden;
-    min-height: min(48rem, 92vh); display: flex; align-items: center;
+    min-height: min(46rem, 92vh); display: flex; align-items: center;
     background: var(--bg); border-bottom: 1px solid var(--border);
   }
   .panel {
-    width: min(100%, 62rem);
+    width: min(100%, 50rem);
     background: var(--surface); border: 1px solid var(--border); border-radius: 1.25rem;
-    padding: clamp(1.5rem, 4vw, 2.75rem);
+    padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3.5vw, 2.25rem);
     box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 12px 40px -12px rgb(0 0 0 / 0.18);
   }
   .hero-content {
@@ -168,19 +168,22 @@ const features = [
   }
   :global(.cloud-open) .hero-content { opacity: 0; transform: translateY(1.5rem); visibility: hidden; }
 
-  .title-row { display: flex; align-items: flex-end; gap: 1rem; }
+  .title-row { display: flex; align-items: flex-end; gap: 0.75rem; }
+  /* One line on wide screens: sized so that the longest word still fits in the panel. */
+  .title-row h1 { font-size: clamp(1.9rem, 1rem + 3.2vw, 2.9rem); }
+  @media (min-width: 48rem) { .title-row h1 { white-space: nowrap; } }
   .round {
     flex: 0 0 auto; display: inline-grid; place-items: center; width: 2rem; height: 2rem;
     border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text-faint); cursor: pointer;
   }
   .round:hover { color: var(--text); border-color: var(--border-strong); }
-  .toggle { margin-bottom: 0.9rem; }
+  .toggle { margin-bottom: 0.45rem; }
   .toggle svg { fill: currentColor; }
   .toggle[aria-pressed="true"] { color: var(--brand-strong); border-color: var(--brand-line); }
-  .intro { max-width: 38rem; margin-top: 1.75rem; }
+  .intro { max-width: 36rem; margin: 1rem 0 0; font-size: 1.05rem; }
 
   .open-cloud {
-    display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.5rem; padding: 0.4rem 0.9rem;
+    display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; padding: 0.3rem 0.8rem;
     border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
     font: inherit; font-size: 0.85rem; color: var(--text-muted); cursor: pointer;
   }
