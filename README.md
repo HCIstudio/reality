@@ -1,5 +1,7 @@
 # What Is Reality? Companion website
 
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/HCIstudio/reality/deploy.yml?label=Github%20Actions%20Deployment)
+
 Companion website to the CHI 2027 paper *What Is Reality? Consolidating Definitions and Taxonomies of Augmented, Virtual, and Mixed Reality Experiences in Human-Computer Interaction*.
 
 The site explains the YARD framework (Yet Another Realities Disambiguation), offers a term finder, a searchable glossary of 'reality' terms, and an interactive citation map of the publications in our literature review.
