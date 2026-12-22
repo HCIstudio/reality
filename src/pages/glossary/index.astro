@@ -15,14 +15,14 @@ const searchText = (t: (typeof terms)[number]) =>
     .toLowerCase();
 ---
 <Base title="Glossary" description="A searchable glossary of the ‘reality’ terms found in our literature review, with their sources and the links between them.">
-  <PageHeader eyebrow="Glossary" title="‘Reality’ terms, and where they come from" status="in-progress">
+  <PageHeader eyebrow="Glossary" title="‘Reality’ terms and their sources" status="in-progress">
     <p>
       All {terms.length} terms from the glossary of our paper, with the {definitions} definitions we collected.
       Each entry links to the terms it builds on and to those that build on it.
     </p>
     <p class="small">
-      Quoted definitions with page numbers are coming soon. Missing a term or a definition?
-      <a href={issues.newTerm}>Suggest it on GitHub</a>.
+      Quoted definitions with page numbers are coming soon.
+      <a href={issues.newTerm}>Suggest a missing term or definition on GitHub</a>.
     </p>
   </PageHeader>
 
