@@ -11,7 +11,6 @@ export async function getStaticPaths() {
 const { byId, parents, children } = await loadGlossary();
 const term = byId.get(Astro.params.id!)!;
 const { data } = term;
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 ---
 <Base title={termLabel(term)} description={`${termLabel(term)}: ${data.definitions.length} definitions from the literature, with sources and related terms.`}>
   <section class="band head">
@@ -28,18 +27,20 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
     <ol class="defs">
       {data.definitions.map((d) => {
         const url = doiUrl(d.doi);
+        const builtOn = d.parents.filter((p) => p !== term.id && byId.has(p)).map((p) => byId.get(p)!);
         return (
           <li>
             <p class="src">
               {url ? <a href={url}>{d.sourceLabel ?? "Source"}</a> : <span>{d.sourceLabel ?? "Source to be added"}</span>}
-              {d.tags.map((tag) => <span class="badge">{cap(tag)}</span>)}
+              <span class="tags">
+                {d.tags.map((tag) => <span class={`pill pill-${tag}`}>{tag}</span>)}
+                {builtOn.map((t) => (
+                  <a class="pill pill-parent" href={href(`glossary/${t.id}/`)} title={`Builds on ${t.data.term}`}
+                    aria-label={`Builds on ${t.data.term}`}>→ {t.data.abbreviation ?? t.data.term}</a>
+                ))}
+              </span>
             </p>
             {d.title && <p class="small muted title">{d.title}</p>}
-            {d.parents.filter((p) => p !== term.id && byId.has(p)).length > 0 && (
-              <p class="small">Builds on {d.parents.filter((p) => p !== term.id && byId.has(p)).map((p, i, a) => (
-                <><a href={href(`glossary/${p}/`)}>{byId.get(p)!.data.term}</a>{i < a.length - 1 ? ", " : ""}</>
-              ))}</p>
-            )}
           </li>
         );
       })}
@@ -79,5 +80,6 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
   .defs { list-style: none; padding: 0; margin: 0; }
   .defs > li { padding: 1rem 0; border-top: 1px solid var(--border); }
   .src { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0; font-weight: 600; }
+  .tags { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; margin-left: auto; }
   .title { margin: 0.25rem 0; }
 </style>

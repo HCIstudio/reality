@@ -6,8 +6,9 @@
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --bg: #fafaf9;
+  --bg: #ffffff;
   --surface: #ffffff;
+  --band-bg: #fafaf9;
   --text: #1c1917;
   --text-muted: #57534e;
   --text-faint: #78716c;
@@ -20,23 +21,36 @@
   --brand-soft: #edfafa;
   --brand-line: #72d9d9;
 
+  /* Tan hairlines from the paper's appendix (ulinkbright, ulink) */
+  --line: #d8c6a9;
+  --line-strong: #b9a98f;
+
   --heading: #0c0a09;
   --body-strong: #292524;
   --hover: #e7e5e4;
   --subtle: #f5f5f4;
-  --bg-veil: rgba(250, 250, 249, 0.92);
+  --bg-veil: rgba(255, 255, 255, 0.92);
   --surface-veil: rgba(255, 255, 255, 0.6);
   --on-brand: #ffffff;
   --brand-button: #0a5a5a;
   --brand-button-hover: #083d3d;
 
-  /* Word cloud colors */
-  --c1: #0d7373;
-  --c2: #b45309;
-  --c3: #6d28d9;
-  --c4: #be185d;
-  --c5: #1d4ed8;
-  --c6: #4d7c0f;
+  /* Definition tags, as in the paper's appendix (text darkened where needed for contrast) */
+  --tag-independent: #a5450d; --tag-independent-bg: #f3dccf;
+  --tag-adapted: #851441;     --tag-adapted-bg: #ebd1db;
+  --tag-adopted: #1d6ea1;     --tag-adopted-bg: #d5eefd;
+  --tag-related: #0d645e;     --tag-related-bg: #cfe4e2;
+  --tag-specialized: #313ccc; --tag-specialized-bg: #d8dafc;
+  --tag-other: #4a4943;       --tag-other-bg: #dddddc;
+  --tag-parent: #786e5d;      --tag-parent-bg: #f5f3ef;
+
+  /* Word cloud colors: the tag colors */
+  --c1: var(--tag-independent);
+  --c2: var(--tag-adapted);
+  --c3: var(--tag-adopted);
+  --c4: var(--tag-related);
+  --c5: var(--tag-specialized);
+  --c6: var(--tag-other);
 
   color-scheme: light;
   --measure: 44rem;
@@ -48,6 +62,7 @@
 :root[data-theme="dark"] {
   --bg: #0f1214;
   --surface: #161b1e;
+  --band-bg: #161b1e;
   --text: #e7e5e4;
   --text-muted: #b3ada8;
   --text-faint: #8a847f;
@@ -57,6 +72,8 @@
   --brand-strong: #72d9d9;
   --brand-soft: #0e2a2b;
   --brand-line: #1f6f70;
+  --line: #8a7b63;
+  --line-strong: #b9a98f;
   --heading: #f5f5f4;
   --body-strong: #d6d3d1;
   --hover: #252c30;
@@ -66,12 +83,13 @@
   --on-brand: #06201f;
   --brand-button: #5fcfcf;
   --brand-button-hover: #8fe0e0;
-  --c1: #5fd1cf;
-  --c2: #f2b155;
-  --c3: #b69cf7;
-  --c4: #f08bb8;
-  --c5: #8fb3ff;
-  --c6: #a9d46a;
+  --tag-independent: #dd9f7b; --tag-independent-bg: #41281a;
+  --tag-adapted: #c97f9d;     --tag-adapted-bg: #381a2a;
+  --tag-adopted: #8cd0fb;     --tag-adopted-bg: #1c3f54;
+  --tag-related: #7bb4af;     --tag-related-bg: #143232;
+  --tag-specialized: #9399f7; --tag-specialized-bg: #1f2652;
+  --tag-other: #a3a29e;       --tag-other-bg: #262a2a;
+  --tag-parent: #d8d0c1;      --tag-parent-bg: #3f3e3a;
   color-scheme: dark;
 }
 
@@ -108,13 +126,15 @@ h2 { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
 h3 { font-size: 1.25rem; }
 p { margin: 0 0 1em; }
 
+/* Links look like \term in the paper: text color with a tan hairline. */
 a {
-  color: var(--brand-strong);
+  color: var(--text);
   text-decoration: underline;
-  text-decoration-color: var(--brand-line);
-  text-underline-offset: 0.15em;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
 }
-a:hover { text-decoration-color: var(--brand); }
+a:hover { text-decoration-color: var(--line-strong); }
 :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 
 code { font-family: var(--font-mono); font-size: 0.9em; }
@@ -130,7 +150,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .wide { width: 100%; max-width: var(--wide); margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 2rem); }
 .prose { width: 100%; max-width: var(--measure); margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 2rem); }
 .section { padding-block: clamp(3.5rem, 8vw, 5.5rem); }
-.band { background: var(--surface); border-block: 1px solid var(--border); }
+.band { background: var(--band-bg); border-block: 1px solid var(--border); }
 .lead { font-size: 1.2rem; color: var(--text-muted); }
 .muted { color: var(--text-muted); }
 .small { font-size: 0.875rem; }
@@ -148,7 +168,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 }
 .btn-primary { background: var(--brand-button); color: var(--on-brand); }
 .btn-primary:hover { background: var(--brand-button-hover); }
-.btn-secondary { background: var(--surface); color: var(--text); border-color: var(--border-strong); }
+.btn-secondary { background: var(--surface); color: var(--text); border-color: var(--line-strong); }
 .btn-secondary:hover { border-color: var(--text-faint); }
 .btn-pending { color: var(--text-faint); border: 1px dashed var(--border-strong); cursor: default; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
@@ -158,7 +178,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
   display: block; background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 1.5rem; text-decoration: none; color: inherit;
 }
-a.card:hover { border-color: var(--brand-line); }
+a.card:hover { border-color: var(--line); }
 a.card:hover h3 { color: var(--brand-strong); }
 .grid-2 { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
 .grid-3 { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
@@ -184,6 +204,21 @@ a.card:hover h3 { color: var(--brand-strong); }
   border: 1px solid var(--border-strong); background: var(--subtle); color: var(--text-muted); white-space: nowrap;
 }
 .badge.ready { border-color: var(--brand-line); background: var(--brand-soft); color: var(--brand-strong); }
+
+/* Definition tags and parent terms, styled like the pills in the paper's appendix */
+.pill {
+  display: inline-block; border-radius: 0.2rem; padding: 0.12rem 0.45rem;
+  font-family: var(--font-sans); font-size: 0.72rem; font-weight: 500; line-height: 1.4;
+  white-space: nowrap; text-decoration: none;
+}
+.pill-independent { background: var(--tag-independent-bg); color: var(--tag-independent); }
+.pill-adapted { background: var(--tag-adapted-bg); color: var(--tag-adapted); }
+.pill-adopted { background: var(--tag-adopted-bg); color: var(--tag-adopted); }
+.pill-related { background: var(--tag-related-bg); color: var(--tag-related); }
+.pill-specialized { background: var(--tag-specialized-bg); color: var(--tag-specialized); }
+.pill-other { background: var(--tag-other-bg); color: var(--tag-other); }
+.pill-parent { background: var(--tag-parent-bg); color: var(--tag-parent); font-weight: 700; }
+a.pill-parent:hover { text-decoration: underline; }
 
 /* Long-form text (MDX pages) */
 .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; }
