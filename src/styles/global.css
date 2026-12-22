@@ -2,8 +2,8 @@
    anyone in the group can change it without a build-tool vocabulary. */
 
 :root {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-spectral), "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --bg: #ffffff;
@@ -163,7 +163,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 /* Buttons */
 .btn {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  border-radius: 999px; padding: 0.55rem 1.1rem; font-size: 0.9rem; font-weight: 500;
+  border-radius: 5px; padding: 0.55rem 1.1rem; font-size: 0.9rem; font-weight: 500;
   text-decoration: none; border: 1px solid transparent; transition: background-color 0.15s, border-color 0.15s;
 }
 .btn-primary { background: var(--brand-button); color: var(--on-brand); }
@@ -199,7 +199,7 @@ a.card:hover h3 { color: var(--brand-strong); }
 .placeholder ul { margin: 0.5rem 0 0; padding-left: 1.2rem; font-size: 0.925rem; }
 
 .badge {
-  display: inline-flex; align-items: center; border-radius: 999px; padding: 0.1rem 0.55rem;
+  display: inline-flex; align-items: center; border-radius: 5px; padding: 0.1rem 0.55rem;
   font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
   border: 1px solid var(--border-strong); background: var(--subtle); color: var(--text-muted); white-space: nowrap;
 }
@@ -207,7 +207,7 @@ a.card:hover h3 { color: var(--brand-strong); }
 
 /* Definition tags and parent terms, styled like the pills in the paper's appendix */
 .pill {
-  display: inline-block; border-radius: 0.2rem; padding: 0.12rem 0.45rem;
+  display: inline-block; border-radius: 5px; padding: 0.12rem 0.45rem;
   font-family: var(--font-sans); font-size: 0.72rem; font-weight: 500; line-height: 1.4;
   white-space: nowrap; text-decoration: none;
 }
@@ -222,7 +222,7 @@ a.pill-parent:hover { text-decoration: underline; }
 
 /* Long-form text (MDX pages) */
 .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.toc a { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 0.3rem 0.8rem; text-decoration: none; color: var(--text-muted); }
+.toc a { border: 1px solid var(--border); background: var(--surface); border-radius: 5px; padding: 0.3rem 0.8rem; text-decoration: none; color: var(--text-muted); }
 .toc a:hover { border-color: var(--brand-line); color: var(--brand-strong); }
 .article h2 { margin: 3.5rem 0 1rem; scroll-margin-top: 5rem; }
 .article h3 { margin: 2rem 0 0.75rem; scroll-margin-top: 5rem; }

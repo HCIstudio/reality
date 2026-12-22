@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 import "../styles/global.css";
 import { href, nav, repo, issues, lab, paper } from "../consts";
 
@@ -17,6 +18,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Font cssVariable="--font-spectral" preload />
+    <Font cssVariable="--font-source-sans" preload />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -121,7 +124,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .brand span { color: var(--brand-strong); }
 
   .menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.25rem; }
-  .menu a { display: block; padding: 0.35rem 0.75rem; border-radius: 999px; color: var(--text-muted); text-decoration: none; font-size: 0.9rem; white-space: nowrap; }
+  .menu a { display: block; padding: 0.35rem 0.75rem; border-radius: 5px; color: var(--text-muted); text-decoration: none; font-size: 0.9rem; white-space: nowrap; }
   .menu a:hover, .menu a[aria-current="page"] { background: var(--hover); color: var(--text); }
   /* Small screens: the brand on its own row, the menu as a scrollable row below. */
   .bar > .menu { margin-left: auto; }
