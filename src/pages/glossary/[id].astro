@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { loadGlossary, doiUrl, termLabel } from "../../data/glossary";
 import { href, issues } from "../../consts";
+import HeaderPhoto from "../../components/HeaderPhoto.astro";
 
 export async function getStaticPaths() {
   const { terms } = await loadGlossary();
@@ -13,9 +14,9 @@ const term = byId.get(Astro.params.id!)!;
 const { data } = term;
 ---
 <Base title={termLabel(term)} description={`${termLabel(term)}: ${data.definitions.length} definitions from the literature, with sources and related terms.`}>
-  <section class="band head">
+  <section class="band head photo-bg photo-header">
+    <HeaderPhoto />
     <div class="prose">
-      <p class="eyebrow"><a href={href("glossary/")}>Glossary</a></p>
       <h1>{data.term}</h1>
       {data.abbreviation && <p class="abbr">{data.abbreviation}</p>}
       {data.addedAfterPaper && <p class="small muted">Added after the publication of the paper.</p>}
@@ -63,17 +64,14 @@ const { data } = term;
     )}
 
     <p class="small muted" style="margin-top:3rem">
-      <a href={issues.newTerm}>Suggest another definition</a> of this term or
-      <a href={issues.correction}>report an error</a>.
+      <a href={issues.newTerm}>Suggest another definition</a> of this term or <a href={issues.correction}>report an error</a>.
     </p>
   </div>
 </Base>
 
 <style>
   .head { border-top: 0; padding-block: clamp(2.5rem, 6vw, 4rem); }
-  .head .eyebrow a { color: inherit; text-decoration: none; }
-  .head .eyebrow a:hover { text-decoration: underline; }
-  h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); margin-top: 0.5rem; }
+  h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); }
   .abbr { font-size: 1.1rem; color: var(--text-muted); margin-top: 0.5rem; }
   h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
   h2:first-child { margin-top: 0; }

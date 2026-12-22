@@ -80,8 +80,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <p class="title">{paper.shortTitle}</p>
           <p>Companion website to our {paper.venue} paper.</p>
           <p class="license">
-            Text and data under <a href={`${repo}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>, code under
-            <a href={`${repo}/blob/main/LICENSE`}>Apache 2.0</a>. Quoted definitions belong to their authors.
+            Text and data under <a href={`${repo}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>, code under <a href={`${repo}/blob/main/LICENSE`}>Apache 2.0</a>. Quoted definitions belong to their authors.
           </p>
         </div>
         <div>
@@ -135,7 +134,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     .menu a { padding-inline: 0.5rem; }
   }
 
-  .site-footer { margin-top: 6rem; background: var(--surface); border-top: 1px solid var(--border); font-size: 0.875rem; color: var(--text-muted); }
+  .site-footer { margin-top: 6rem; background: var(--tint-bg); border-top: 1px solid var(--border); font-size: 0.875rem; color: var(--text-muted); }
   .cols { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); padding-block: 2.5rem; }
   .cols ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
   .cols li { margin: 0.2rem 0; }

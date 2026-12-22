@@ -1,14 +1,13 @@
 ---
 import Badge from "./Badge.astro";
-interface Props { eyebrow: string; title: string; status?: "planned" | "in-progress" | "ready" }
-const { eyebrow, title, status } = Astro.props;
+import HeaderPhoto from "./HeaderPhoto.astro";
+interface Props { title: string; status?: "planned" | "in-progress" | "ready" }
+const { title, status } = Astro.props;
 ---
-<section class="band page-header">
+<section class="band page-header photo-bg photo-header">
+  <HeaderPhoto />
   <div class="prose">
-    <div class="row">
-      <p class="eyebrow">{eyebrow}</p>
-      {status && <Badge status={status} />}
-    </div>
+    {status && <p class="status"><Badge status={status} /></p>}
     <h1>{title}</h1>
     <div class="intro"><slot /></div>
   </div>
@@ -16,8 +15,7 @@ const { eyebrow, title, status } = Astro.props;
 
 <style>
   .page-header { border-top: 0; padding-block: clamp(3rem, 7vw, 5rem); }
-  .row { display: flex; align-items: center; gap: 0.75rem; }
-  .row .eyebrow { margin: 0; }
-  h1 { margin-top: 0.75rem; font-size: clamp(2rem, 1.4rem + 2.6vw, 3.2rem); }
+  .status { margin: 0 0 0.75rem; }
+  h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.2rem); }
   .intro { margin-top: 1.5rem; font-size: 1.15rem; color: var(--text-muted); }
 </style>

@@ -9,6 +9,7 @@ import { references } from "../data/references";
 import { heroWords } from "../data/hero-words";
 import { loadGlossary } from "../data/glossary";
 import { href, paper } from "../consts";
+import HeaderPhoto from "../components/HeaderPhoto.astro";
 
 const { terms } = await loadGlossary();
 const definitions = terms.reduce((n, t) => n + t.data.definitions.length, 0);
@@ -44,7 +45,8 @@ const features = [
   title={paper.shortTitle}
   description="Companion website to the CHI 2027 paper “What Is Reality?”: a survey of 127 publications on ‘reality’ terminology, a working understanding of ‘reality’ for HCI, and the YARD framework."
 >
-  <section class="hero" data-hero>
+  <section class="hero photo-bg" data-hero>
+    <HeaderPhoto />
     <TermCloud />
     <div class="wide hero-content" data-hero-content>
       <div class="panel">
@@ -156,12 +158,18 @@ const features = [
   .hero {
     position: relative; isolation: isolate; overflow: hidden;
     min-height: min(46rem, 92vh); display: flex; align-items: center;
-    background: var(--bg); border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    /* The terms on the photo use the light tag colors; the panel keeps the page colors. */
+    --c1: #dd9f7b; --c2: #c97f9d; --c3: #8cd0fb; --c4: #7bb4af; --c5: #9399f7; --c6: #a3a29e;
   }
+  /* The photo at 40% opacity on black, under a 50% black overlay, so that the terms stand out. */
+  .hero { background: #000; }
+  .hero :global(.photo-bg-image) { opacity: 0.4; }
+  .hero::before { background: rgb(0 0 0 / 0.5); }
   /* Frosted panel: the text stays readable while the cloud remains visible behind it. */
   .panel {
     width: min(100%, 50rem); margin-inline: auto; text-align: center;
-    background: color-mix(in srgb, var(--surface) 68%, transparent);
+    background: color-mix(in srgb, var(--surface) 95%, transparent);
     -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
     border: 1px solid color-mix(in srgb, var(--border) 70%, transparent); border-radius: 1.25rem;
     padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3.5vw, 2.25rem);
