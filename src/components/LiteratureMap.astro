@@ -41,6 +41,7 @@ function inThePaper(p: Publication) {
   if (f?.method === "backward-citation")
     return `Found through the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass).${place}`;
   if (f?.method === "term-search") return `Found by searching for “${f.query}” (second pass).${place}`;
+  if (corpus === "second-pass") return `Part of the second pass of our review.${place}`;
   if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a lineage. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
   const chapters = (ourCitations.get(p.id)?.chapters ?? []).map((c) => chapterNames[c]).filter(Boolean);
   return `Not part of the review. Cited in the ${list(chapters)}.`;
