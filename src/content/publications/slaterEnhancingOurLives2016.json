@@ -1,0 +1,92 @@
+{
+  "title": "Enhancing Our Lives with Immersive Virtual Reality",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    },
+    {
+      "family": "Sanchez-Vives",
+      "given": "Maria V."
+    }
+  ],
+  "year": 2016,
+  "type": "article",
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2016.00074",
+  "corpus": "glossary",
+  "lineage": "experience",
+  "definitions": [
+    {
+      "term": "immersive-virtual-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "immersive-virtual-reality",
+          "publication": "sanchez-vivesPresenceConsciousnessVirtual2005"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "brooksWhatsRealVirtual1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "cruz-neira1993",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "packerMultimediaWagnerVirtual2001",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "wirthProcessModelFormation2007",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 2977,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

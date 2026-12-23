@@ -1,0 +1,76 @@
+{
+  "title": "Exploring Potentially Abusive Ethical, Social and Political Implications of Mixed Reality Research in HCI",
+  "authors": [
+    {
+      "family": "Gugenheimer",
+      "given": "Jan"
+    },
+    {
+      "family": "McGill",
+      "given": "Mark"
+    },
+    {
+      "family": "Huron",
+      "given": "Samuel"
+    },
+    {
+      "family": "Mai",
+      "given": "Christian"
+    },
+    {
+      "family": "Williamson",
+      "given": "Julie"
+    },
+    {
+      "family": "Nebeling",
+      "given": "Michael"
+    }
+  ],
+  "year": 2020,
+  "type": "paper",
+  "venue": "Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3334480.3375180",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "mr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramAugmentedRealityClass1994"
+        },
+        {
+          "term": "mr",
+          "publication": "speicherWhatMixedReality2019"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 37,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

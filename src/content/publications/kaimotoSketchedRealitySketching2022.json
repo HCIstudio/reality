@@ -1,0 +1,71 @@
+{
+  "title": "Sketched Reality: Sketching Bi-Directional Interactions Between Virtual and Physical Worlds with AR and Actuated Tangible UI",
+  "authors": [
+    {
+      "family": "Kaimoto",
+      "given": "Hiroki"
+    },
+    {
+      "family": "Monteiro",
+      "given": "Kyzyl"
+    },
+    {
+      "family": "Faridan",
+      "given": "Mehrad"
+    },
+    {
+      "family": "Li",
+      "given": "Jiatong"
+    },
+    {
+      "family": "Farajian",
+      "given": "Samin"
+    },
+    {
+      "family": "Kakehi",
+      "given": "Yasuaki"
+    },
+    {
+      "family": "Nakagaki",
+      "given": "Ken"
+    },
+    {
+      "family": "Suzuki",
+      "given": "Ryo"
+    }
+  ],
+  "year": 2022,
+  "type": "paper",
+  "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology",
+  "doi": "10.1145/3526113.3545626",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "sketched-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "tangible-augmented-reality"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "cavallo2019",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2017",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 64,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

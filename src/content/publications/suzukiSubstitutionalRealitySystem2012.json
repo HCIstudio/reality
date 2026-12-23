@@ -1,0 +1,58 @@
+{
+  "title": "Substitutional Reality System: A Novel Experimental Platform for Experiencing Alternative Reality",
+  "authors": [
+    {
+      "family": "Suzuki",
+      "given": "Keisuke"
+    },
+    {
+      "family": "Wakisaka",
+      "given": "Sohei"
+    },
+    {
+      "family": "Fujii",
+      "given": "Naotaka"
+    }
+  ],
+  "year": 2012,
+  "type": "article",
+  "venue": "Scientific Reports",
+  "doi": "10.1038/srep00459",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "substitutional-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        },
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "costanza2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 77,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

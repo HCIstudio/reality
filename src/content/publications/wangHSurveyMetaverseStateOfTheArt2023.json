@@ -1,0 +1,71 @@
+{
+  "title": "A Survey on the Metaverse: The State-of-the-Art, Technologies, Applications, and Challenges",
+  "authors": [
+    {
+      "family": "Wang",
+      "given": "Hang"
+    },
+    {
+      "family": "Ning",
+      "given": "Huansheng"
+    },
+    {
+      "family": "Lin",
+      "given": "Yujia"
+    },
+    {
+      "family": "Wang",
+      "given": "Wenxi"
+    },
+    {
+      "family": "Dhelim",
+      "given": "Sahraoui"
+    },
+    {
+      "family": "Farha",
+      "given": "Fadi"
+    },
+    {
+      "family": "Ding",
+      "given": "Jianguo"
+    },
+    {
+      "family": "Daneshmand",
+      "given": "Mahmoud"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "IEEE Internet of Things Journal",
+  "doi": "10.1109/JIOT.2023.3278329",
+  "corpus": "glossary",
+  "lineage": "metaverse",
+  "definitions": [
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mystakidisMetaverse2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 1425,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

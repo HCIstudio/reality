@@ -1,0 +1,90 @@
+{
+  "title": "A Survey on Metaverse: Fundamentals, Security, and Privacy",
+  "authors": [
+    {
+      "family": "Wang",
+      "given": "Yuntao"
+    },
+    {
+      "family": "Su",
+      "given": "Zhou"
+    },
+    {
+      "family": "Zhang",
+      "given": "Ning"
+    },
+    {
+      "family": "Xing",
+      "given": "Rui"
+    },
+    {
+      "family": "Liu",
+      "given": "Dongxiao"
+    },
+    {
+      "family": "Luan",
+      "given": "Tom H."
+    },
+    {
+      "family": "Shen",
+      "given": "Xuemin"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "IEEE Communications Surveys and Tutorials",
+  "doi": "10.1109/COMST.2022.3202047",
+  "corpus": "first-pass",
+  "lineage": "metaverse",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        },
+        {
+          "term": "metaverse"
+        }
+      ]
+    },
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "wangHSurveyMetaverseStateOfTheArt2023",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 2008,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

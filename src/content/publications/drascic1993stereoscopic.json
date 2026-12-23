@@ -1,0 +1,22 @@
+{
+  "title": "Stereoscopic Video and Augmented Reality",
+  "authors": [
+    {
+      "family": "Drascic",
+      "given": "David"
+    }
+  ],
+  "year": 1993,
+  "type": "article",
+  "venue": "Scientific Computing and Automation",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "azumaSurveyAugmentedReality1997"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality",
+  "authors": [
+    {
+      "family": "Weng",
+      "given": "Suibi Che-Chuan"
+    },
+    {
+      "family": "Ma",
+      "given": "Shih-Yu"
+    },
+    {
+      "family": "Reinig",
+      "given": "Sawyer"
+    },
+    {
+      "family": "Kadam",
+      "given": "Pritalee"
+    },
+    {
+      "family": "Zhao",
+      "given": "Ada Yi"
+    },
+    {
+      "family": "Banić",
+      "given": "Amy"
+    },
+    {
+      "family": "Suzuki",
+      "given": "Ryo"
+    },
+    {
+      "family": "Do",
+      "given": "Ellen Yi-Luen"
+    }
+  ],
+  "year": 2026,
+  "type": "paper",
+  "venue": "Proceedings of the 2026 Designing Interactive Systems Conference",
+  "doi": "10.1145/3800645.3813087",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "editing-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "regenbrechtMixedVoxelReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "simeoneSubstitutionalRealityUsing2015",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 4,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

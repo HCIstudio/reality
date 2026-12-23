@@ -1,0 +1,24 @@
+{
+  "title": "Simulacres et simulation",
+  "authors": [
+    {
+      "family": "Baudrillard",
+      "given": "Jean"
+    }
+  ],
+  "year": 1981,
+  "type": "book",
+  "venue": "Galilée",
+  "openalex": "W1501661280",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [],
+  "topics": [
+    "philosophy"
+  ],
+  "citationCount": {
+    "count": 2537,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

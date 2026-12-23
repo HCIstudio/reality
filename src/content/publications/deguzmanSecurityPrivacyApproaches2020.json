@@ -1,0 +1,59 @@
+{
+  "title": "Security and Privacy Approaches in Mixed Reality: A Literature Survey",
+  "authors": [
+    {
+      "family": "De Guzman",
+      "given": "Jaybie A."
+    },
+    {
+      "family": "Thilakarathna",
+      "given": "Kanchana"
+    },
+    {
+      "family": "Seneviratne",
+      "given": "Aruna"
+    }
+  ],
+  "year": 2020,
+  "type": "article",
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3359626",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "mr",
+      "relations": [
+        "other"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 319,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

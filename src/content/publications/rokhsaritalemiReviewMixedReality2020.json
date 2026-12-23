@@ -1,0 +1,60 @@
+{
+  "title": "A Review on Mixed Reality: Current Trends, Challenges and Prospects",
+  "authors": [
+    {
+      "family": "Rokhsaritalemi",
+      "given": "Somaiieh"
+    },
+    {
+      "family": "Sadeghi-Niaraki",
+      "given": "Abolghasem"
+    },
+    {
+      "family": "Choi",
+      "given": "Soo-Mi"
+    }
+  ],
+  "year": 2020,
+  "type": "article",
+  "venue": "Applied Sciences",
+  "doi": "10.3390/app10020636",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "mr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "parveau3iVClassNewClassification2018"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "costanza2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "parveau3iVClassNewClassification2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 530,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

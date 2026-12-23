@@ -1,0 +1,46 @@
+{
+  "title": "Visual Noise-Canceling HMD: Toward Reduced Reality",
+  "authors": [
+    {
+      "family": "Sakata",
+      "given": "Nobuchika"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "Information Display",
+  "doi": "10.1002/msid.1333",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "dr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "reduced-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 5,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

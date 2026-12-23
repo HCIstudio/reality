@@ -1,0 +1,51 @@
+{
+  "title": "Virtual Reality: How Much Immersion Is Enough?",
+  "authors": [
+    {
+      "family": "Bowman",
+      "given": "Doug A."
+    },
+    {
+      "family": "McMahan",
+      "given": "Ryan P."
+    }
+  ],
+  "year": 2007,
+  "type": "article",
+  "venue": "Computer",
+  "doi": "10.1109/MC.2007.257",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "slater2003note"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "brooksWhatsRealVirtual1999",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slater2003note",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 1908,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

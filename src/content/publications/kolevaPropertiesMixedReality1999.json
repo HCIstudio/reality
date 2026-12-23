@@ -1,0 +1,64 @@
+{
+  "title": "The Properties of Mixed Reality Boundaries",
+  "authors": [
+    {
+      "family": "Koleva",
+      "given": "Boriana"
+    },
+    {
+      "family": "Benford",
+      "given": "Steve"
+    },
+    {
+      "family": "Greenhalgh",
+      "given": "Chris"
+    }
+  ],
+  "year": 1999,
+  "type": "chapter",
+  "venue": "ECSCW' 99",
+  "doi": "10.1007/978-94-011-4441-4_7",
+  "corpus": "glossary",
+  "lineage": "system",
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaSurveyAugmentedReality1997"
+        }
+      ]
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 35,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

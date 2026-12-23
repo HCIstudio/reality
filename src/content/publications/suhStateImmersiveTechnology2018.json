@@ -1,0 +1,59 @@
+{
+  "title": "The State of Immersive Technology Research: A Literature Analysis",
+  "authors": [
+    {
+      "family": "Suh",
+      "given": "Ayoung"
+    },
+    {
+      "family": "Prophet",
+      "given": "Jane"
+    }
+  ],
+  "year": 2018,
+  "type": "article",
+  "venue": "Computers in Human Behavior",
+  "doi": "10.1016/j.chb.2018.04.019",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "shermanUnderstandingVirtualReality2003",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 1144,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

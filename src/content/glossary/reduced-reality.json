@@ -1,31 +1,4 @@
 {
   "term": "Reduced Reality",
-  "abbreviation": "RR",
-  "definitions": [
-    {
-      "source": "sakataVisualNoiseCancelingHMD2022",
-      "sourceLabel": "Sakata (2022)",
-      "title": "Visual Noise-Canceling HMD: Toward Reduced Reality",
-      "doi": "10.1002/msid.1333",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "dr"
-      ]
-    },
-    {
-      "source": "grimshaw-aagaardLessismoreAuditoryStrategies2024",
-      "sourceLabel": "Grimshaw-Aagaard and Walther-Hansen (2024)",
-      "title": "Less-Is-More: Auditory Strategies for Reduced Reality",
-      "doi": "10.1007/s00779-024-01808-6",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "dr"
-      ]
-    }
-  ],
-  "letter": "R"
+  "abbreviation": "RR"
 }

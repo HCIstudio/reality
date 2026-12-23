@@ -1,0 +1,110 @@
+{
+  "title": "A Scoping Survey on Cross-Reality Systems",
+  "authors": [
+    {
+      "family": "Auda",
+      "given": "Jonas"
+    },
+    {
+      "family": "Gruenefeld",
+      "given": "Uwe"
+    },
+    {
+      "family": "Faltaous",
+      "given": "Sarah"
+    },
+    {
+      "family": "Mayer",
+      "given": "Sven"
+    },
+    {
+      "family": "Schneegass",
+      "given": "Stefan"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "ACM Comput. Surv.",
+  "doi": "10.1145/3616536",
+  "corpus": "second-pass",
+  "lineage": "new-terms",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Cross Reality"
+  },
+  "definitions": [
+    {
+      "term": "actuality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "cross-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "actuality"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "cavallo2019",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "kaimotoSketchedRealitySketching2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "simeoneSubstitutionalRealityUsing2015",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 116,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

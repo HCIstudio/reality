@@ -1,0 +1,76 @@
+{
+  "title": "Using Extended Reality to Study the Experience of Presence",
+  "authors": [
+    {
+      "family": "Suzuki",
+      "given": "Keisuke"
+    },
+    {
+      "family": "Mariola",
+      "given": "Alberto"
+    },
+    {
+      "family": "Schwartzman",
+      "given": "David J."
+    },
+    {
+      "family": "Seth",
+      "given": "Anil K."
+    }
+  ],
+  "year": 2023,
+  "type": "chapter",
+  "venue": "Virtual Reality in Behavioral Neuroscience: New Insights and Methods",
+  "doi": "10.1007/7854_2022_401",
+  "corpus": "glossary",
+  "lineage": "experience",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "substitutional-reality"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "substitutional-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "bowmanVirtualRealityHow2007",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 31,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

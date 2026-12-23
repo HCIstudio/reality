@@ -1,19 +1,4 @@
 {
   "term": "CAVE2",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "febrettiCAVE2HybridReality2013",
-      "sourceLabel": "Febretti et al. (2013)",
-      "title": "CAVE2: A Hybrid Reality Environment for Immersive Simulation and Information Analysis",
-      "doi": "10.1117/12.2005484",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "hre"
-      ]
-    }
-  ],
-  "letter": "C"
+  "abbreviation": null
 }

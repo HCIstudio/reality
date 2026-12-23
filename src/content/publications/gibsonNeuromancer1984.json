@@ -1,0 +1,29 @@
+{
+  "title": "Neuromancer",
+  "authors": [
+    {
+      "family": "Gibson",
+      "given": "William"
+    }
+  ],
+  "year": 1984,
+  "type": "book",
+  "venue": "Ace Books",
+  "openalex": "W2261489811",
+  "corpus": "second-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "steuerDefiningVirtualReality1992",
+      "shermanUnderstandingVirtualReality2003"
+    ]
+  },
+  "definitions": [],
+  "cites": [],
+  "citationCount": {
+    "count": 288,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

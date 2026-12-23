@@ -1,0 +1,69 @@
+{
+  "title": "Mixed Voxel Reality: Presence and Embodiment in Low Fidelity, Visually Coherent, Mixed Reality Environments",
+  "authors": [
+    {
+      "family": "Regenbrecht",
+      "given": "Holger"
+    },
+    {
+      "family": "Meng",
+      "given": "Katrin"
+    },
+    {
+      "family": "Reepen",
+      "given": "Arne"
+    },
+    {
+      "family": "Beck",
+      "given": "Stephan"
+    },
+    {
+      "family": "Langlotz",
+      "given": "Tobias"
+    }
+  ],
+  "year": 2017,
+  "type": "paper",
+  "venue": "2017 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)",
+  "doi": "10.1109/ISMAR.2017.26",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "cmr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "mixed-voxel-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "cmr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 52,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

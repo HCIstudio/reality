@@ -1,0 +1,61 @@
+{
+  "title": "Extended Reality (XR) Remote Research: A Survey of Drawbacks and Opportunities",
+  "authors": [
+    {
+      "family": "Ratcliffe",
+      "given": "Jack"
+    },
+    {
+      "family": "Soave",
+      "given": "Francesco"
+    },
+    {
+      "family": "Bryan-Kinns",
+      "given": "Nick"
+    },
+    {
+      "family": "Tokarchuk",
+      "given": "Laurissa"
+    },
+    {
+      "family": "Farkhatdinov",
+      "given": "Ildar"
+    }
+  ],
+  "year": 2021,
+  "type": "paper",
+  "venue": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3411764.3445170",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "suhStateImmersiveTechnology2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 222,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

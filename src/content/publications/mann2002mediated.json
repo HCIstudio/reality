@@ -1,0 +1,55 @@
+{
+  "title": "Mediated Reality with Implementations for Everyday Life",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    }
+  ],
+  "year": 2002,
+  "type": "other",
+  "venue": "Presence Connect, the online companion to PRESENCE: Teleoperators and Virtual Environments",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "billinghurstSurveyAugmentedReality2015"
+    ]
+  },
+  "definitions": [
+    {
+      "term": "mediated-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ]
+}

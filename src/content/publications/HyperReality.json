@@ -1,0 +1,31 @@
+{
+  "title": "Hyper-Reality",
+  "authors": [
+    {
+      "family": "Matsuda",
+      "given": "Keiichi"
+    }
+  ],
+  "year": 2019,
+  "type": "other",
+  "venue": "Hyper-Reality",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "hyper-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

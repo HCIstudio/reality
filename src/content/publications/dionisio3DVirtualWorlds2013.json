@@ -1,0 +1,54 @@
+{
+  "title": "3D Virtual Worlds and the Metaverse: Current Status and Future Possibilities",
+  "authors": [
+    {
+      "family": "Dionisio",
+      "given": "John David N."
+    },
+    {
+      "family": "Burns Iii",
+      "given": "William G."
+    },
+    {
+      "family": "Gilbert",
+      "given": "Richard"
+    }
+  ],
+  "year": 2013,
+  "type": "article",
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/2480741.2480751",
+  "corpus": "first-pass",
+  "lineage": "metaverse",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "smartMetaverseRoadmapOverview2007",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 1762,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

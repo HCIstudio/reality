@@ -1,0 +1,55 @@
+{
+  "title": "Surround-Screen Projection-Based Virtual Reality: The Design and Implementation of the CAVE",
+  "authors": [
+    {
+      "family": "Cruz-Neira",
+      "given": "Carolina"
+    },
+    {
+      "family": "Sandin",
+      "given": "Daniel J."
+    },
+    {
+      "family": "DeFanti",
+      "given": "Thomas A."
+    }
+  ],
+  "year": 1993,
+  "type": "chapter",
+  "venue": "Seminal Graphics Papers: Pushing the Boundaries, Volume 2",
+  "doi": "10.1145/3596711.3596718",
+  "corpus": "glossary",
+  "lineage": "system",
+  "definitions": [
+    {
+      "term": "cave",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": [],
+      "alsoIn": [
+        "cruz-neira1993"
+      ]
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [],
+  "citationCount": {
+    "count": 156,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

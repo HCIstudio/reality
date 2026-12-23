@@ -1,0 +1,22 @@
+{
+  "title": "Artificial Reality II",
+  "authors": [
+    {
+      "family": "Krueger",
+      "given": "Myron W."
+    }
+  ],
+  "year": 1991,
+  "type": "book",
+  "venue": "Addison-Wesley",
+  "openalex": "W137024741",
+  "corpus": "glossary",
+  "lineage": "historical",
+  "definitions": [],
+  "cites": [],
+  "citationCount": {
+    "count": 140,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

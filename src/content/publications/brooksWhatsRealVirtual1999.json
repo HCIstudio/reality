@@ -1,0 +1,33 @@
+{
+  "title": "What's Real about Virtual Reality?",
+  "authors": [
+    {
+      "family": "Brooks",
+      "given": "F.P."
+    }
+  ],
+  "year": 1999,
+  "type": "article",
+  "venue": "IEEE Computer Graphics and Applications",
+  "doi": "10.1109/38.799723",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [],
+  "citationCount": {
+    "count": 1009,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

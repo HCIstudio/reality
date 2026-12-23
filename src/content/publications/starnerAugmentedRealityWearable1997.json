@@ -1,0 +1,63 @@
+{
+  "title": "Augmented Reality through Wearable Computing",
+  "authors": [
+    {
+      "family": "Starner",
+      "given": "Thad"
+    },
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Rhodes",
+      "given": "Bradley"
+    },
+    {
+      "family": "Levine",
+      "given": "Jeffrey"
+    },
+    {
+      "family": "Healey",
+      "given": "Jennifer"
+    },
+    {
+      "family": "Kirsch",
+      "given": "Dana"
+    },
+    {
+      "family": "Picard",
+      "given": "Rosalind W."
+    },
+    {
+      "family": "Pentland",
+      "given": "Alex"
+    }
+  ],
+  "year": 1997,
+  "type": "article",
+  "venue": "Presence: Teleoperators and Virtual Environments",
+  "doi": "10.1162/pres.1997.6.4.386",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Augmented Reality"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 508,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

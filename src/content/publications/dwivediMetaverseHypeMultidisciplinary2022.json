@@ -1,0 +1,267 @@
+{
+  "title": "Metaverse beyond the Hype: Multidisciplinary Perspectives on Emerging Challenges, Opportunities, and Agenda for Research, Practice and Policy",
+  "authors": [
+    {
+      "family": "Dwivedi",
+      "given": "Yogesh K."
+    },
+    {
+      "family": "Hughes",
+      "given": "Laurie"
+    },
+    {
+      "family": "Baabdullah",
+      "given": "Abdullah M."
+    },
+    {
+      "family": "Ribeiro-Navarrete",
+      "given": "Samuel"
+    },
+    {
+      "family": "Giannakis",
+      "given": "Mihalis"
+    },
+    {
+      "family": "Al-Debei",
+      "given": "Mutaz M."
+    },
+    {
+      "family": "Dennehy",
+      "given": "Denis"
+    },
+    {
+      "family": "Metri",
+      "given": "Bhimaraya"
+    },
+    {
+      "family": "Buhalis",
+      "given": "Dimitrios"
+    },
+    {
+      "family": "Cheung",
+      "given": "Christy M.K."
+    },
+    {
+      "family": "Conboy",
+      "given": "Kieran"
+    },
+    {
+      "family": "Doyle",
+      "given": "Ronan"
+    },
+    {
+      "family": "Dubey",
+      "given": "Rameshwar"
+    },
+    {
+      "family": "Dutot",
+      "given": "Vincent"
+    },
+    {
+      "family": "Felix",
+      "given": "Reto"
+    },
+    {
+      "family": "Goyal",
+      "given": "D.P."
+    },
+    {
+      "family": "Gustafsson",
+      "given": "Anders"
+    },
+    {
+      "family": "Hinsch",
+      "given": "Chris"
+    },
+    {
+      "family": "Jebabli",
+      "given": "Ikram"
+    },
+    {
+      "family": "Janssen",
+      "given": "Marijn"
+    },
+    {
+      "family": "Kim",
+      "given": "Young-Gab"
+    },
+    {
+      "family": "Kim",
+      "given": "Jooyoung"
+    },
+    {
+      "family": "Koos",
+      "given": "Stefan"
+    },
+    {
+      "family": "Kreps",
+      "given": "David"
+    },
+    {
+      "family": "Kshetri",
+      "given": "Nir"
+    },
+    {
+      "family": "Kumar",
+      "given": "Vikram"
+    },
+    {
+      "family": "Ooi",
+      "given": "Keng-Boon"
+    },
+    {
+      "family": "Papagiannidis",
+      "given": "Savvas"
+    },
+    {
+      "family": "Pappas",
+      "given": "Ilias O."
+    },
+    {
+      "family": "Polyviou",
+      "given": "Ariana"
+    },
+    {
+      "family": "Park",
+      "given": "Sang-Min"
+    },
+    {
+      "family": "Pandey",
+      "given": "Neeraj"
+    },
+    {
+      "family": "Queiroz",
+      "given": "Maciel M."
+    },
+    {
+      "family": "Raman",
+      "given": "Ramakrishnan"
+    },
+    {
+      "family": "Rauschnabel",
+      "given": "Philipp A."
+    },
+    {
+      "family": "Shirish",
+      "given": "Anuragini"
+    },
+    {
+      "family": "Sigala",
+      "given": "Marianna"
+    },
+    {
+      "family": "Spanaki",
+      "given": "Konstantina"
+    },
+    {
+      "family": "Wei-Han Tan",
+      "given": "Garry"
+    },
+    {
+      "family": "Tiwari",
+      "given": "Manoj Kumar"
+    },
+    {
+      "family": "Viglia",
+      "given": "Giampaolo"
+    },
+    {
+      "family": "Wamba",
+      "given": "Samuel Fosso"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "International Journal of Information Management",
+  "doi": "10.1016/j.ijinfomgt.2022.102542",
+  "corpus": "first-pass",
+  "lineage": "metaverse",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "vr"
+        },
+        {
+          "term": "metaverse"
+        }
+      ]
+    },
+    {
+      "term": "metaverse",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "speicherWhatMixedReality2019"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mystakidisMetaverse2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "smartMetaverseRoadmapOverview2007",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "wangHSurveyMetaverseStateOfTheArt2023",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "wangSurveyMetaverseFundamentals2023",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 4102,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

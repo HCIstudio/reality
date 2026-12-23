@@ -1,17 +1,12 @@
 {
   "term": "X-Reality (Sony)",
   "abbreviation": null,
-  "definitions": [
+  "otherSources": [
     {
-      "source": null,
-      "sourceLabel": "Sony, Sony Xperia",
-      "title": null,
-      "doi": null,
-      "tags": [
+      "label": "Sony, Sony Xperia",
+      "relations": [
         "other"
-      ],
-      "parents": []
+      ]
     }
-  ],
-  "letter": "X"
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "title": "A Survey of Diminished Reality: Techniques for Visually Concealing, Eliminating, and Seeing through Real Objects",
+  "authors": [
+    {
+      "family": "Mori",
+      "given": "Shohei"
+    },
+    {
+      "family": "Ikeda",
+      "given": "Sei"
+    },
+    {
+      "family": "Saito",
+      "given": "Hideo"
+    }
+  ],
+  "year": 2017,
+  "type": "article",
+  "venue": "IPSJ Transactions on Computer Vision and Applications",
+  "doi": "10.1186/s41074-017-0028-1",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 215,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

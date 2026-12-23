@@ -1,19 +1,4 @@
 {
   "term": "Collaborative Augmented Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "billinghurst2002",
-      "sourceLabel": "Billinghurst and Kato (2002)",
-      "title": "Collaborative Augmented Reality",
-      "doi": null,
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    }
-  ],
-  "letter": "C"
+  "abbreviation": null
 }

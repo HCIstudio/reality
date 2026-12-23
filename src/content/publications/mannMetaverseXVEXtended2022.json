@@ -1,0 +1,67 @@
+{
+  "title": "Beyond the Metaverse: XV (eXtended Meta/Uni/Verse)",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Yuan",
+      "given": "Yu"
+    },
+    {
+      "family": "Furness",
+      "given": "Tom"
+    },
+    {
+      "family": "Paradiso",
+      "given": "Joseph"
+    },
+    {
+      "family": "Coughlin",
+      "given": "Thomas"
+    }
+  ],
+  "year": 2022,
+  "type": "other",
+  "venue": "arXiv",
+  "doi": "10.48550/ARXIV.2212.07960",
+  "corpus": "glossary",
+  "lineage": "metaverse",
+  "definitions": [
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "ratcliffeExtendedRealityXR2021",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 7,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

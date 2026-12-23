@@ -1,0 +1,31 @@
+{
+  "title": "Metaverse Roadmap Overview (2007-2025): A Cross-Industry Public Foresight Project",
+  "authors": [
+    {
+      "family": "Smart",
+      "given": "John"
+    },
+    {
+      "family": "Cascio",
+      "given": "Jamais"
+    },
+    {
+      "family": "Paffendorf",
+      "given": "Jerry"
+    }
+  ],
+  "year": 2007,
+  "type": "other",
+  "doi": "10.13140/RG.2.2.30365.18406",
+  "corpus": "second-pass",
+  "lineage": "metaverse",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "dionisio3DVirtualWorlds2013",
+      "billinghurstSurveyAugmentedReality2015"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

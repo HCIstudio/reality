@@ -1,0 +1,58 @@
+{
+  "title": "Substitutional Reality: Using the Physical Environment to Design Virtual Reality Experiences",
+  "authors": [
+    {
+      "family": "Simeone",
+      "given": "Adalberto L."
+    },
+    {
+      "family": "Velloso",
+      "given": "Eduardo"
+    },
+    {
+      "family": "Gellersen",
+      "given": "Hans"
+    }
+  ],
+  "year": 2015,
+  "type": "paper",
+  "venue": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/2702123.2702389",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "substitutional-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        },
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "kanadeVirtualizedRealityConstructingJan-March1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 459,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

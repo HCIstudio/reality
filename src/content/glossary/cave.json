@@ -1,17 +1,4 @@
 {
   "term": "CAVE",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "cruz-neira1993",
-      "sourceLabel": "Cruz-Neira et al. (1993)",
-      "title": "Surround-Screen Projection-Based Virtual Reality: The Design and Implementation of the CAVE",
-      "doi": "10.1145/3596711.3596718",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "C"
+  "abbreviation": null
 }

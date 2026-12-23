@@ -1,0 +1,63 @@
+{
+  "title": "eXtended Meta-Uni-Omni-Verse (XV): Introduction, Taxonomy, and State-of-the-Art",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Yuan",
+      "given": "Yu"
+    },
+    {
+      "family": "Lamberti",
+      "given": "Fabrizio"
+    },
+    {
+      "family": "Saddik",
+      "given": "Abdulmotaleb El"
+    },
+    {
+      "family": "Thawonmas",
+      "given": "Ruck"
+    },
+    {
+      "family": "Pratticò",
+      "given": "Filippo Gabriele"
+    }
+  ],
+  "year": 2024,
+  "type": "article",
+  "venue": "IEEE Consumer Electronics Magazine",
+  "doi": "10.1109/MCE.2023.3283728",
+  "corpus": "glossary",
+  "lineage": "metaverse",
+  "definitions": [
+    {
+      "term": "xv",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "extended-reality"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "mannMetaverseXVEXtended2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 37,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

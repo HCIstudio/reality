@@ -1,0 +1,54 @@
+{
+  "title": "Defining Virtual Reality: Dimensions Determining Telepresence",
+  "authors": [
+    {
+      "family": "Steuer",
+      "given": "Jonathan"
+    }
+  ],
+  "year": 1992,
+  "type": "article",
+  "venue": "Journal of Communication",
+  "doi": "10.1111/j.1460-2466.1992.tb00812.x",
+  "corpus": "first-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "gibsonNeuromancer1984",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 7385,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

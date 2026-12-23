@@ -1,0 +1,52 @@
+{
+  "title": "Recommendations for Good Scientific Practice and the Consumers of VR-Technology",
+  "authors": [
+    {
+      "family": "Madary",
+      "given": "Michael"
+    },
+    {
+      "family": "Metzinger",
+      "given": "Thomas K."
+    }
+  ],
+  "year": 2016,
+  "type": "article",
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2016.00003",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 661,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

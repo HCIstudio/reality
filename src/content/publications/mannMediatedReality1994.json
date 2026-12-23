@@ -1,0 +1,20 @@
+{
+  "title": "Wearable, Tetherless Computer-Mediated Reality",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    }
+  ],
+  "year": 1994,
+  "type": "report",
+  "venue": "MIT Media Laboratory Perceptual Computing Section",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Mediated Reality"
+  },
+  "definitions": [],
+  "cites": []
+}

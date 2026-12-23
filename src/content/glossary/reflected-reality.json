@@ -1,19 +1,4 @@
 {
   "term": "Reflected Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "zhouReflectedRealityAugmented2023",
-      "sourceLabel": "Zhou et al. (2023)",
-      "title": "Reflected Reality: Augmented Reality through the Mirror",
-      "doi": "10.1145/3631431",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    }
-  ],
-  "letter": "R"
+  "abbreviation": null
 }

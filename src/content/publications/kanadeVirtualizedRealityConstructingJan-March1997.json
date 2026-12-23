@@ -1,0 +1,42 @@
+{
+  "title": "Virtualized Reality: Constructing Virtual Worlds from Real Scenes",
+  "authors": [
+    {
+      "family": "Kanade",
+      "given": "T."
+    },
+    {
+      "family": "Rander",
+      "given": "P."
+    },
+    {
+      "family": "Narayanan",
+      "given": "P.J."
+    }
+  ],
+  "year": 1997,
+  "type": "article",
+  "venue": "IEEE Multimedia",
+  "doi": "10.1109/93.580394",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "virtualized-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [],
+  "citationCount": {
+    "count": 738,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

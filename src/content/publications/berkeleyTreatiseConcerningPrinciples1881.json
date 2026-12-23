@@ -1,0 +1,22 @@
+{
+  "title": "A Treatise Concerning the Principles of Human Knowledge",
+  "authors": [
+    {
+      "family": "Berkeley",
+      "given": "George"
+    },
+    {
+      "family": "Krauth",
+      "given": "Charles P. (Charles Porterfield)"
+    }
+  ],
+  "year": 1881,
+  "type": "book",
+  "venue": "Philadelphia, J.B. Lippincott & Co.",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [],
+  "topics": [
+    "philosophy"
+  ]
+}

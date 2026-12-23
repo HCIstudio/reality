@@ -1,0 +1,99 @@
+{
+  "title": "From the Reality–Virtuality Continuum to the XR Ecosystem: A Systematic Literature Review of Definitions and Conceptual Models",
+  "authors": [
+    {
+      "family": "Han",
+      "given": "Xiaoran"
+    },
+    {
+      "family": "Lehtonen",
+      "given": "Teijo"
+    },
+    {
+      "family": "Mäkilä",
+      "given": "Tuomas"
+    }
+  ],
+  "year": 2026,
+  "type": "article",
+  "venue": "Multimodal Technologies and Interaction",
+  "doi": "10.3390/mti10030024",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "RV Continuum"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "audaScopingSurveyCrossreality2023",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "bekele2019redefining",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mannEXtendedMetauniomniVerseXV2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 10,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

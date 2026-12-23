@@ -1,0 +1,75 @@
+{
+  "title": "Extended Reality to Assess Short-Term Spatial Memory—A Comparative Study of Mixed Reality, Augmented Reality, and Virtual Reality",
+  "authors": [
+    {
+      "family": "Ponce",
+      "given": "David"
+    },
+    {
+      "family": "Mendez-Lopez",
+      "given": "Magdalena"
+    },
+    {
+      "family": "Lluch",
+      "given": "Javier"
+    },
+    {
+      "family": "Juan",
+      "given": "M.-Carmen"
+    }
+  ],
+  "year": 2024,
+  "type": "article",
+  "venue": "Sensors",
+  "doi": "10.3390/s24247938",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "kolevaPropertiesMixedReality1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "parveau3iVClassNewClassification2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 10,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

@@ -1,0 +1,1253 @@
+{
+  "title": "What Is Reality? Consolidating Definitions and Taxonomies of Augmented, Virtual, and Mixed Reality Experiences in Human-Computer Interaction",
+  "authors": [
+    {
+      "family": "Katins",
+      "given": "Christopher"
+    },
+    {
+      "family": "Strecker-Bischoff",
+      "given": "Jannis"
+    },
+    {
+      "family": "Jin",
+      "given": "Wei"
+    },
+    {
+      "family": "Kosch",
+      "given": "Thomas"
+    }
+  ],
+  "year": 2027,
+  "type": "paper",
+  "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems",
+  "corpus": "this-paper",
+  "definitions": [
+    {
+      "term": "physical-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "audaScopingSurveyCrossreality2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "baudrillardSimulacresSimulation1981",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "baumMasterKeyElectrical1974",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "bekele2019redefining",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "benyon2012",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "berkeleyTreatiseConcerningPrinciples1881",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "billinghurst1999",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "billinghurst2002",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "billinghurst2008",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "billinghurstSurveyAugmentedReality2015",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "bimberSpatialAugmentedReality2005",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "yard",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "bioccaCyborgsDilemmaEmbodiment1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "yard",
+        "appendix"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "bowmanVirtualRealityHow2007",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "bowskillExtendingCapabilitiesHuman1995",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "brooksWhatsRealVirtual1999",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "cai2025",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "caudellIntroductionAugmentedVirtual1995",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "cavallo2019",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "chalmersRealityVirtualWorlds2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy",
+        "working-understanding",
+        "appendix"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "cheng2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "chuah2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "cipressoPresentFutureVirtual2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "costanza2009",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "cruz-neira1993",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "curtis1994",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "curtisMuddingSocialPhenomena2014",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "delaney1995",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "deleuzeBergsonism2011",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "deutschAdvaitaVedantaPhilosophical1969",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "drascic1993stereoscopic",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "dwivediMetaverseHypeMultidisciplinary2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "farshidGoBoldly2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "febrettiCAVE2HybridReality2013",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "feinerAnnotatingRealWorld1992",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "feyerabendPoppersObjektiveErkenntnis1981",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "gabrielFieldsSenseNew2015",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "gibsonNeuromancer1984",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "goepelHYPERREALITY",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "grimshaw-aagaardLessismoreAuditoryStrategies2024",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "grubert2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "gugenheimer2016",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "gugenheimer2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "gugenheimer2020",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "gugenheimerNovelChallengesSafety2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "hanRealityVirtualityContinuum2026",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "happaCyberSecurityThreats2019",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "hong2024",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "hornbaekWhatInteraction2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction"
+      ]
+    },
+    {
+      "publication": "hoshiDesigningBlendedReality2011",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "HyperReality",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "jacobRealityBasedInteractionFramework2008",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "yard",
+        "discussion",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "johnsonSpatialAugmentedReality2013",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kaimotoSketchedRealitySketching2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kanadeVirtualizedRealityConstructingJan-March1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kantKritikReinenVernunft1919",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "katinsAdBlockedRealityEvaluating2025",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kolevaPropertiesMixedReality1999",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kruegerArtificialRealityII1991",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "kruegerResponsiveEnvironments1977",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "kruegerVIDEOPLACEanArtificialReality1985",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "laatoMakingSenseReality2024",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "philosophy",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "liftonDualRealityMerging2010",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mannEXtendedMetauniomniVerseXV2024",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mannFundamentalsAllRealities2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mannIntroductionMediatedReality2003",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction"
+      ]
+    },
+    {
+      "publication": "mannMediatedReality1994",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "mannMetaverseXVEXtended2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mcdonnell2019",
+      "evidence": "reference-list",
+      "chapters": [
+        "discussion"
+      ]
+    },
+    {
+      "publication": "merleau-pontyPhenomenologyPerception2012",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "working-understanding",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "monteiroTeachableRealityPrototyping2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "yard"
+      ]
+    },
+    {
+      "publication": "mutterleinThreePillarsVirtual2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "mystakidisMetaverse2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "naimark1991elements",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "noeActionPerception2006",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "packerMultimediaWagnerVirtual2001",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo"
+      ]
+    },
+    {
+      "publication": "paradisoGuestEditorsIntroduction2009",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "parveau3iVClassNewClassification2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "pavavimolTransitionsRealitiesSystematic2025",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "peddie2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "plopskiEyeExtendedReality2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "ponceExtendedRealityAssess2024",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "popperObjektiveErkenntnisEvolutionarer1984",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "ratcliffeExtendedRealityXR2021",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "regenbrechtMixedVoxelReality2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "regenbrechtPervasiveAugmentedReality2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "rokhsaritalemiReviewMixedReality2020",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "rollandComparisonOpticalVideo1995",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "sakataVisualNoiseCancelingHMD2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "shermanIntroductionVirtualReality2019",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "shermanUnderstandingVirtualReality2003",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "simeoneSubstitutionalRealityUsing2015",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "skarbezItTimeLet2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "yard",
+        "appendix"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "philosophy",
+        "working-understanding",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "skarbezScientometricSurveyVirtual2026",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "slater2003note",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "working-understanding",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "yard",
+        "appendix"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "discussion"
+      ]
+    },
+    {
+      "publication": "smartMetaverseRoadmapOverview2007",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "working-understanding",
+        "yard",
+        "discussion",
+        "appendix",
+        "glossary"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "philosophy",
+        "working-understanding",
+        "yard",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "streckerSocietallyBeneficialPersonalized2025",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "suhStateImmersiveTechnology2018",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list",
+      "chapters": [
+        "introduction",
+        "status-quo",
+        "philosophy",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "suzukiUsingExtendedReality2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "terashimaHyperReality2005",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "varelaEmbodiedMindCognitive2017",
+      "evidence": "reference-list",
+      "chapters": [
+        "philosophy"
+      ]
+    },
+    {
+      "publication": "vertucciHistoryAugmentedReality2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "vordererMECSpatialPresence2004",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "wangHSurveyMetaverseStateOfTheArt2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "wangSurveyMetaverseFundamentals2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "waterworthFocusLocusSensus2001",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding"
+      ]
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "reference-list",
+      "chapters": [
+        "appendix"
+      ]
+    },
+    {
+      "publication": "wengEditingRealityDesigning2026",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "wheatstoneContributionsPhysiologyVisionPart1838",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "wirthProcessModelFormation2007",
+      "evidence": "reference-list",
+      "chapters": [
+        "working-understanding",
+        "yard",
+        "appendix"
+      ],
+      "yardBuildsOnIt": true
+    },
+    {
+      "publication": "xiongAugmentedRealityVirtual2021",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "yangAudioAugmentedReality2022",
+      "evidence": "reference-list",
+      "chapters": [
+        "yard",
+        "glossary"
+      ]
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix"
+      ]
+    },
+    {
+      "publication": "zhaoSurveyVirtualReality2009",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "zhouReflectedRealityAugmented2023",
+      "evidence": "reference-list",
+      "chapters": [
+        "glossary"
+      ]
+    },
+    {
+      "publication": "zikerCrossRealityXR2021",
+      "evidence": "reference-list",
+      "chapters": [
+        "status-quo",
+        "appendix",
+        "glossary"
+      ]
+    }
+  ]
+}

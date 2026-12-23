@@ -1,17 +1,4 @@
 {
   "term": "Dual Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "liftonDualRealityMerging2010",
-      "sourceLabel": "Lifton and Paradiso (2010)",
-      "title": "Dual Reality: Merging the Real and Virtual",
-      "doi": "10.1007/978-3-642-11743-5_2",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "D"
+  "abbreviation": null
 }

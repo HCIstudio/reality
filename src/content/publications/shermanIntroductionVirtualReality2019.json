@@ -1,0 +1,76 @@
+{
+  "title": "Introduction to Virtual Reality",
+  "authors": [
+    {
+      "family": "Sherman",
+      "given": "William R."
+    },
+    {
+      "family": "Craig",
+      "given": "Alan B."
+    }
+  ],
+  "year": 2019,
+  "type": "chapter",
+  "venue": "Understanding Virtual Reality",
+  "doi": "10.1016/B978-0-12-800965-9.00001-5",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "artificial-reality",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "artificial-reality",
+          "publication": "kruegerArtificialRealityII1991"
+        }
+      ]
+    },
+    {
+      "term": "ar",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaRecentAdvancesAugmented2001"
+        }
+      ]
+    },
+    {
+      "term": "cyberspace",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vw",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [],
+  "citationCount": {
+    "count": 46,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

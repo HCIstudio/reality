@@ -1,43 +1,4 @@
 {
   "term": "Substitutional Reality",
-  "abbreviation": "SR",
-  "definitions": [
-    {
-      "source": "suzukiSubstitutionalRealitySystem2012",
-      "sourceLabel": "Suzuki et al. (2012)",
-      "title": "Substitutional Reality System: A Novel Experimental Platform for Experiencing Alternative Reality",
-      "doi": "10.1038/srep00459",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "vr",
-        "mr"
-      ]
-    },
-    {
-      "source": "simeoneSubstitutionalRealityUsing2015",
-      "sourceLabel": "Simeone et al. (2015)",
-      "title": "Substitutional Reality: Using the Physical Environment to Design Virtual Reality Experiences",
-      "doi": "10.1145/2702123.2702389",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "vr",
-        "mr"
-      ]
-    },
-    {
-      "source": "suzukiUsingExtendedReality2023",
-      "sourceLabel": "Suzuki et al. (2023)",
-      "title": "Using Extended Reality to Study the Experience of Presence",
-      "doi": "10.1007/7854_2022_401",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "S"
+  "abbreviation": "SR"
 }

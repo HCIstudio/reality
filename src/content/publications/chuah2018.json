@@ -1,0 +1,60 @@
+{
+  "title": "Why and Who Will Adopt Extended Reality Technology? Literature Review, Synthesis, and Future Research Agenda",
+  "authors": [
+    {
+      "family": "Chuah",
+      "given": "Stephanie Hui-Wen"
+    }
+  ],
+  "year": 2018,
+  "type": "article",
+  "venue": "SSRN Electronic Journal",
+  "doi": "10.2139/ssrn.3300469",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "hybrid-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suhStateImmersiveTechnology2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 178,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

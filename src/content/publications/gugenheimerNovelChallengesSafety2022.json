@@ -1,0 +1,81 @@
+{
+  "title": "Novel Challenges of Safety, Security and Privacy in Extended Reality",
+  "authors": [
+    {
+      "family": "Gugenheimer",
+      "given": "Jan"
+    },
+    {
+      "family": "Tseng",
+      "given": "Wen-Jie"
+    },
+    {
+      "family": "Mhaidli",
+      "given": "Abraham Hani"
+    },
+    {
+      "family": "Rixen",
+      "given": "Jan Ole"
+    },
+    {
+      "family": "McGill",
+      "given": "Mark"
+    },
+    {
+      "family": "Nebeling",
+      "given": "Michael"
+    },
+    {
+      "family": "Khamis",
+      "given": "Mohamed"
+    },
+    {
+      "family": "Schaub",
+      "given": "Florian"
+    },
+    {
+      "family": "Das",
+      "given": "Sanchari"
+    }
+  ],
+  "year": 2022,
+  "type": "paper",
+  "venue": "CHI Conference on Human Factors in Computing Systems Extended Abstracts",
+  "doi": "10.1145/3491101.3503741",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "gugenheimer2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2020",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 56,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

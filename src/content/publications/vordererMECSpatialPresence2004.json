@@ -1,0 +1,76 @@
+{
+  "title": "MEC Spatial Presence Questionnaire (MEC-SPQ, English and German Version): Short Documentation and Instructions for Application",
+  "authors": [
+    {
+      "family": "Vorderer",
+      "given": "Peter"
+    },
+    {
+      "family": "Wirth",
+      "given": "Werner"
+    },
+    {
+      "family": "Gouveia",
+      "given": "Feliz"
+    },
+    {
+      "family": "Biocca",
+      "given": "Frank"
+    },
+    {
+      "family": "Saari",
+      "given": "Timo"
+    },
+    {
+      "family": "Jäncke",
+      "given": "Lutz"
+    },
+    {
+      "family": "Böcking",
+      "given": "Saskia"
+    },
+    {
+      "family": "Schramm",
+      "given": "Holger"
+    },
+    {
+      "family": "Gysbers",
+      "given": "Andre"
+    },
+    {
+      "family": "Hartmann",
+      "given": "Tilo"
+    },
+    {
+      "family": "Klimmt",
+      "given": "Christoph"
+    },
+    {
+      "family": "Laarni",
+      "given": "Jari"
+    },
+    {
+      "family": "Ravaja",
+      "given": "Niklas"
+    },
+    {
+      "family": "Sacau",
+      "given": "Ana"
+    },
+    {
+      "family": "Baumgartner",
+      "given": "Thomas"
+    },
+    {
+      "family": "Jäncke",
+      "given": "Petra"
+    }
+  ],
+  "year": 2004,
+  "type": "report",
+  "venue": "Report to the European Community, Project Presence: MEC (IST-2001-37661)",
+  "doi": "10.13140/RG.2.2.26232.42249",
+  "corpus": "background",
+  "definitions": [],
+  "cites": []
+}

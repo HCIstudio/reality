@@ -1,0 +1,64 @@
+{
+  "title": "Cyber Security Threats and Challenges in Collaborative Mixed-Reality",
+  "authors": [
+    {
+      "family": "Happa",
+      "given": "Jassim"
+    },
+    {
+      "family": "Glencross",
+      "given": "Mashhuda"
+    },
+    {
+      "family": "Steed",
+      "given": "Anthony"
+    }
+  ],
+  "year": 2019,
+  "type": "article",
+  "venue": "Frontiers in ICT",
+  "doi": "10.3389/fict.2019.00005",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "collaborative-mixed-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "collaborative-mixed-reality",
+          "publication": "billinghurst1999"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 75,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

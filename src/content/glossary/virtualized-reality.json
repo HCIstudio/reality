@@ -1,19 +1,4 @@
 {
   "term": "Virtualized Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "kanadeVirtualizedRealityConstructingJan.-March/1997",
-      "sourceLabel": "Kanade et al. (1997)",
-      "title": "Virtualized Reality: Constructing Virtual Worlds from Real Scenes",
-      "doi": "10.1109/93.580394",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "vr"
-      ]
-    }
-  ],
-  "letter": "V"
+  "abbreviation": null
 }

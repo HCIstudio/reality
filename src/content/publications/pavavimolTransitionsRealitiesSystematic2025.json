@@ -1,0 +1,76 @@
+{
+  "title": "Transitions between Realities: A Systematic Review on the Usage of XR Systems for Bridging Reality and Virtuality",
+  "authors": [
+    {
+      "family": "Pavavimol",
+      "given": "Tippayaporn"
+    },
+    {
+      "family": "Ometov",
+      "given": "Aleksandr"
+    },
+    {
+      "family": "Valkama",
+      "given": "Mikko"
+    },
+    {
+      "family": "Thibault",
+      "given": "Mattia"
+    }
+  ],
+  "year": 2025,
+  "type": "paper",
+  "venue": "Proceedings of the 2025 ACM International Conference on Interactive Media Experiences",
+  "doi": "10.1145/3706370.3727858",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "cross-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "cross-reality",
+          "publication": "audaScopingSurveyCrossreality2023"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "audaScopingSurveyCrossreality2023",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "laatoMakingSenseReality2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 14,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

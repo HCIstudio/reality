@@ -1,0 +1,89 @@
+{
+  "title": "Fundamentals of All the Realities: Virtual, Augmented, Mediated, Multimediated, and Beyond",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Do",
+      "given": "Phillip V."
+    },
+    {
+      "family": "Furness",
+      "given": "Tom"
+    },
+    {
+      "family": "Yuan",
+      "given": "Yu"
+    },
+    {
+      "family": "Iorio",
+      "given": "Jay"
+    },
+    {
+      "family": "Wang",
+      "given": "Zixin"
+    }
+  ],
+  "year": 2023,
+  "type": "chapter",
+  "venue": "Springer Handbook of Augmented Reality",
+  "doi": "10.1007/978-3-030-67822-7_1",
+  "corpus": "glossary",
+  "lineage": "examination",
+  "definitions": [
+    {
+      "term": "phenomenal-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    },
+    {
+      "term": "par",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "phenomenal-reality"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "paradisoGuestEditorsIntroduction2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 25,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

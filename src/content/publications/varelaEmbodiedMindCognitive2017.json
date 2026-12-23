@@ -1,0 +1,32 @@
+{
+  "title": "The Embodied Mind: Cognitive Science and Human Experience",
+  "authors": [
+    {
+      "family": "Varela",
+      "given": "Francisco J."
+    },
+    {
+      "family": "Thompson",
+      "given": "Evan"
+    },
+    {
+      "family": "Rosch",
+      "given": "Eleanor"
+    }
+  ],
+  "year": 2017,
+  "type": "book",
+  "venue": "The MIT Press",
+  "doi": "10.7551/mitpress/9780262529365.001.0001",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [],
+  "topics": [
+    "philosophy"
+  ],
+  "citationCount": {
+    "count": 3449,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

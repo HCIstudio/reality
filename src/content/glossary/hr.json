@@ -1,20 +1,4 @@
 {
   "term": "HyperReality",
-  "abbreviation": "HR",
-  "definitions": [
-    {
-      "source": "terashimaHyperReality2005",
-      "sourceLabel": "Terashima and Tiffin (2005)",
-      "title": "HyperReality",
-      "doi": "10.4324/9780203996638",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "physical-reality",
-        "vr"
-      ]
-    }
-  ],
-  "letter": "H"
+  "abbreviation": "HR"
 }

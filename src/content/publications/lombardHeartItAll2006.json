@@ -1,0 +1,56 @@
+{
+  "title": "At the Heart of It All: The Concept of Presence",
+  "authors": [
+    {
+      "family": "Lombard",
+      "given": "Matthew"
+    },
+    {
+      "family": "Ditton",
+      "given": "Theresa"
+    }
+  ],
+  "year": 1997,
+  "type": "article",
+  "venue": "Journal of Computer-Mediated Communication",
+  "doi": "10.1111/j.1083-6101.1997.tb00072.x",
+  "corpus": "glossary",
+  "lineage": "experience",
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "steuerDefiningVirtualReality1992"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "delaney1995",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 3230,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

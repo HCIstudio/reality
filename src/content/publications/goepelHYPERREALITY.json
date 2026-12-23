@@ -1,0 +1,45 @@
+{
+  "title": "TOWARDS HYPER-REALITY",
+  "authors": [
+    {
+      "family": "Goepel",
+      "given": "Garvin"
+    },
+    {
+      "family": "Guida",
+      "given": "George"
+    },
+    {
+      "family": "Gabriela",
+      "given": "Ana"
+    },
+    {
+      "family": "Nolasco",
+      "given": "Loayza"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "doi": "10.52842/conf.caadria.2023.1.383",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "hyper-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "hr"
+        }
+      ]
+    }
+  ],
+  "cites": [],
+  "citationCount": {
+    "count": 6,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

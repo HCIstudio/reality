@@ -1,0 +1,25 @@
+{
+  "title": "Introduction to Mediated Reality",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Barfield",
+      "given": "Woodrow"
+    }
+  ],
+  "year": 2003,
+  "type": "article",
+  "venue": "International Journal of Human-Computer Interaction",
+  "doi": "10.1207/S15327590IJHC1502_1",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [],
+  "citationCount": {
+    "count": 35,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

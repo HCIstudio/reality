@@ -1,39 +1,4 @@
 {
   "term": "Immersive Virtual Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "delaney1995",
-      "sourceLabel": "Delaney and Biocca (1995)",
-      "title": "Immersive Virtual Reality Technology",
-      "doi": null,
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    },
-    {
-      "source": "sanchez-vivesPresenceConsciousnessVirtual2005",
-      "sourceLabel": "Sanchez-Vives and Slater (2005)",
-      "title": "From Presence to Consciousness through Virtual Reality",
-      "doi": "10.1038/nrn1651",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    },
-    {
-      "source": "slaterEnhancingOurLives2016",
-      "sourceLabel": "Slater and Sanchez-Vives (2016)",
-      "title": "Enhancing Our Lives with Immersive Virtual Reality",
-      "doi": "10.3389/frobt.2016.00074",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "immersive-virtual-reality"
-      ]
-    }
-  ],
-  "letter": "I"
+  "abbreviation": null
 }

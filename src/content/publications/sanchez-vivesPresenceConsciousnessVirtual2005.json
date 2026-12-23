@@ -1,0 +1,63 @@
+{
+  "title": "From Presence to Consciousness through Virtual Reality",
+  "authors": [
+    {
+      "family": "Sanchez-Vives",
+      "given": "Maria V."
+    },
+    {
+      "family": "Slater",
+      "given": "Mel"
+    }
+  ],
+  "year": 2005,
+  "type": "article",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn1651",
+  "corpus": "glossary",
+  "lineage": "experience",
+  "definitions": [
+    {
+      "term": "immersive-virtual-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "steuerDefiningVirtualReality1992"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 2371,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

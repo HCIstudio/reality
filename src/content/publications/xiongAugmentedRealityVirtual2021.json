@@ -1,0 +1,41 @@
+{
+  "title": "Augmented Reality and Virtual Reality Displays: Emerging Technologies and Future Perspectives",
+  "authors": [
+    {
+      "family": "Xiong",
+      "given": "Jianghao"
+    },
+    {
+      "family": "Hsiang",
+      "given": "En-Lin"
+    },
+    {
+      "family": "He",
+      "given": "Ziqian"
+    },
+    {
+      "family": "Zhan",
+      "given": "Tao"
+    },
+    {
+      "family": "Wu",
+      "given": "Shin-Tson"
+    }
+  ],
+  "year": 2021,
+  "type": "article",
+  "venue": "Light: Science and Applications",
+  "doi": "10.1038/s41377-021-00658-8",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [],
+  "cites": [],
+  "citationCount": {
+    "count": 1621,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

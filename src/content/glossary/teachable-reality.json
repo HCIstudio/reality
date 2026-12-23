@@ -1,19 +1,4 @@
 {
   "term": "Teachable Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "monteiroTeachableRealityPrototyping2023",
-      "sourceLabel": "Monteiro et al. (2023)",
-      "title": "Teachable Reality: Prototyping Tangible Augmented Reality with Everyday Objects by Leveraging Interactive Machine Teaching",
-      "doi": "10.1145/3544548.3581449",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "tangible-augmented-reality"
-      ]
-    }
-  ],
-  "letter": "T"
+  "abbreviation": null
 }

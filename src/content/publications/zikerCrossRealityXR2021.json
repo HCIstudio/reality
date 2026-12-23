@@ -1,0 +1,84 @@
+{
+  "title": "Cross Reality (XR): Challenges and Opportunities Across the Spectrum",
+  "authors": [
+    {
+      "family": "Ziker",
+      "given": "Cindy"
+    },
+    {
+      "family": "Truman",
+      "given": "Barbara"
+    },
+    {
+      "family": "Dodds",
+      "given": "Heather"
+    }
+  ],
+  "year": 2021,
+  "type": "chapter",
+  "venue": "Innovative Learning Environments in STEM Higher Education",
+  "doi": "10.1007/978-3-030-58948-6_4",
+  "corpus": "second-pass",
+  "lineage": "new-terms",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Cross Reality"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaRecentAdvancesAugmented2001"
+        }
+      ]
+    },
+    {
+      "term": "cross-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vw",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 119,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

@@ -1,29 +1,4 @@
 {
   "term": "Assisted Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "rauschnabelWhatXRFramework2022",
-      "sourceLabel": "Rauschnabel et al. (2022)",
-      "title": "What Is XR? Towards a Framework for Augmented and Virtual Reality",
-      "doi": "10.1016/j.chb.2022.107289",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    },
-    {
-      "source": "laatoMakingSenseReality2024",
-      "sourceLabel": "Laato et al. (2024)",
-      "title": "Making Sense of Reality: A Mapping of Terminology Related to Virtual Reality, Augmented Reality, Mixed Reality, XR and the Metaverse",
-      "doi": "10.24251/HICSS.2024.793",
-      "tags": [
-        "other"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "A"
+  "abbreviation": "AR"
 }

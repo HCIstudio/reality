@@ -1,0 +1,67 @@
+{
+  "title": "History of Augmented Reality",
+  "authors": [
+    {
+      "family": "Vertucci",
+      "given": "Raffaele"
+    },
+    {
+      "family": "D'Onofrio",
+      "given": "Salvatore"
+    },
+    {
+      "family": "Ricciardi",
+      "given": "Stefano"
+    },
+    {
+      "family": "De Nino",
+      "given": "Maurizio"
+    }
+  ],
+  "year": 2023,
+  "type": "chapter",
+  "venue": "Springer Handbook of Augmented Reality",
+  "doi": "10.1007/978-3-030-67822-7_2",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "kruegerResponsiveEnvironments1977",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mannIntroductionMediatedReality2003",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 59,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

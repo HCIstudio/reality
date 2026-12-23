@@ -1,0 +1,43 @@
+{
+  "title": "MUDs Grow up: Social Virtual Reality in the Real World",
+  "authors": [
+    {
+      "family": "Curtis",
+      "given": "P."
+    },
+    {
+      "family": "Nichols",
+      "given": "D.A."
+    }
+  ],
+  "year": 1994,
+  "type": "paper",
+  "venue": "Proceedings of COMPCON '94",
+  "doi": "10.1109/CMPCON.1994.282924",
+  "corpus": "glossary",
+  "lineage": "metaverse",
+  "definitions": [
+    {
+      "term": "social-virtual-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "curtisMuddingSocialPhenomena2014",
+      "evidence": "crossref"
+    }
+  ],
+  "citationCount": {
+    "count": 125,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

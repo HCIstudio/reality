@@ -1,0 +1,51 @@
+{
+  "title": "Collaborative Mixed Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Kato",
+      "given": "Hirokazu"
+    }
+  ],
+  "year": 1999,
+  "type": "article",
+  "venue": "Proceedings of the First International Symposium on Mixed Reality",
+  "doi": "10.1007/978-3-642-87512-0_15",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "collaborative-mixed-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 392,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

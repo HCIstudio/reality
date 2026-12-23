@@ -1,0 +1,112 @@
+{
+  "title": "Towards Societally Beneficial Personalized Realities: A Conceptual Foundation for Responsible Ubiquitous Personalization Systems",
+  "authors": [
+    {
+      "family": "Strecker",
+      "given": "Jannis"
+    },
+    {
+      "family": "Mayer",
+      "given": "Simon"
+    },
+    {
+      "family": "Bektaş",
+      "given": "Kenan"
+    }
+  ],
+  "year": 2025,
+  "type": "paper",
+  "venue": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
+  "doi": "10.1145/3715336.3735709",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "personalized-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "physical-reality"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "chalmersRealityVirtualWorlds2023",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "grubert2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mcdonnell2019",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "regenbrechtPervasiveAugmentedReality2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "simeoneSubstitutionalRealityUsing2015",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezItTimeLet2023",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "yangAudioAugmentedReality2022",
+      "evidence": "openalex"
+    }
+  ],
+  "doesNotCite": [
+    "milgramAugmentedRealityClass1994"
+  ],
+  "citationCount": {
+    "count": 12,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

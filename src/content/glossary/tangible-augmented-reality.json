@@ -1,19 +1,4 @@
 {
   "term": "Tangible Augmented Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "billinghurst2008",
-      "sourceLabel": "Billinghurst et al. (2008)",
-      "title": "Tangible Augmented Reality",
-      "doi": null,
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    }
-  ],
-  "letter": "T"
+  "abbreviation": null
 }

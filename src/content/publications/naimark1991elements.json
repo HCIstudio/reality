@@ -1,0 +1,33 @@
+{
+  "title": "Elements of Real-Space Imaging: A Proposed Taxonomy",
+  "authors": [
+    {
+      "family": "Naimark",
+      "given": "Michael"
+    }
+  ],
+  "year": 1991,
+  "type": "paper",
+  "venue": "Stereoscopic Displays and Applications II",
+  "doi": "10.1117/12.46305",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "milgramTaxonomyMixedReality1994"
+    ]
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "wheatstoneContributionsPhysiologyVisionPart1838",
+      "evidence": "discussed-in-text"
+    }
+  ],
+  "citationCount": {
+    "count": 26,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

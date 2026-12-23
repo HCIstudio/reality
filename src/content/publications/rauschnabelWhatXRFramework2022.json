@@ -1,0 +1,183 @@
+{
+  "title": "What Is XR? Towards a Framework for Augmented and Virtual Reality",
+  "authors": [
+    {
+      "family": "Rauschnabel",
+      "given": "Philipp A."
+    },
+    {
+      "family": "Felix",
+      "given": "Reto"
+    },
+    {
+      "family": "Hinsch",
+      "given": "Chris"
+    },
+    {
+      "family": "Shahab",
+      "given": "Hamza"
+    },
+    {
+      "family": "Alt",
+      "given": "Florian"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "Computers in Human Behavior",
+  "doi": "10.1016/j.chb.2022.107289",
+  "corpus": "first-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "assisted-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    },
+    {
+      "term": "atomistic-virtual-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "ar",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "extended-reality",
+      "relations": [
+        "other"
+      ],
+      "buildsOn": [
+        {
+          "term": "xreality"
+        }
+      ]
+    },
+    {
+      "term": "holistic-virtual-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "xreality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "baumMasterKeyElectrical1974",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "billinghurstSurveyAugmentedReality2015",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "bowmanVirtualRealityHow2007",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "deleuzeBergsonism2011",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "farshidGoBoldly2018",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mutterleinThreePillarsVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list"
+    }
+  ],
+  "citationCount": {
+    "count": 1378,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

@@ -1,19 +1,4 @@
 {
   "term": "Mobile Augmented Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "peddie2023",
-      "sourceLabel": "Peddie (2023)",
-      "title": "Augmented Reality - Where We Will All Live",
-      "doi": "10.1007/978-3-031-32581-6",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    }
-  ],
-  "letter": "M"
+  "abbreviation": null
 }

@@ -1,0 +1,47 @@
+{
+  "title": "The Cyborg's Dilemma: Embodiment in Virtual Environments",
+  "authors": [
+    {
+      "family": "Biocca",
+      "given": "F."
+    }
+  ],
+  "year": 1997,
+  "type": "paper",
+  "venue": "Proceedings Second International Conference on Cognitive Technology Humanizing the Information Age",
+  "doi": "10.1109/CT.1997.617676",
+  "corpus": "background",
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "delaney1995",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "checked-in-pdf",
+      "note": "Cites the reprint of 1995 in Biocca and Levy, Communication in the Age of Virtual Reality."
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 116,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

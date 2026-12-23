@@ -1,0 +1,83 @@
+{
+  "title": "Ad-Blocked Reality: Evaluating User Perceptions of Content Blocking Concepts Using Extended Reality",
+  "authors": [
+    {
+      "family": "Katins",
+      "given": "Christopher"
+    },
+    {
+      "family": "Strecker",
+      "given": "Jannis"
+    },
+    {
+      "family": "Hinrichs",
+      "given": "Jan"
+    },
+    {
+      "family": "Knierim",
+      "given": "Pascal"
+    },
+    {
+      "family": "Pfleging",
+      "given": "Bastian"
+    },
+    {
+      "family": "Kosch",
+      "given": "Thomas"
+    }
+  ],
+  "year": 2025,
+  "type": "paper",
+  "venue": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3706598.3713230",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "ad-blocked-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "grimshaw-aagaardLessismoreAuditoryStrategies2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hong2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 22,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

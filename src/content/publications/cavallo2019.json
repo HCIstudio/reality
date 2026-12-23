@@ -1,0 +1,55 @@
+{
+  "title": "Dataspace: A Reconfigurable Hybrid Reality Environment for Collaborative Information Analysis",
+  "authors": [
+    {
+      "family": "Cavallo",
+      "given": "Marco"
+    },
+    {
+      "family": "Dholakia",
+      "given": "Mishal"
+    },
+    {
+      "family": "Havlena",
+      "given": "Matous"
+    },
+    {
+      "family": "Ocheltree",
+      "given": "Kenneth"
+    },
+    {
+      "family": "Podlaseck",
+      "given": "Mark"
+    }
+  ],
+  "year": 2019,
+  "type": "paper",
+  "venue": "2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)",
+  "doi": "10.1109/VR.2019.8797733",
+  "corpus": "glossary",
+  "lineage": "new-terms",
+  "definitions": [
+    {
+      "term": "dataspace",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "cave2"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "febrettiCAVE2HybridReality2013",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 105,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

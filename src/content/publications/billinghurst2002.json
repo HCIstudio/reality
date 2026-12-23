@@ -1,0 +1,47 @@
+{
+  "title": "Collaborative Augmented Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Kato",
+      "given": "Hirokazu"
+    }
+  ],
+  "year": 2002,
+  "type": "article",
+  "venue": "Communications of the ACM",
+  "doi": "10.1145/514236.514265",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "collaborative-augmented-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 698,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

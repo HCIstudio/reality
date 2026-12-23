@@ -1,0 +1,68 @@
+{
+  "title": "The Eye in Extended Reality: A Survey on Gaze Interaction and Eye Tracking in Head-Worn Extended Reality",
+  "authors": [
+    {
+      "family": "Plopski",
+      "given": "Alexander"
+    },
+    {
+      "family": "Hirzle",
+      "given": "Teresa"
+    },
+    {
+      "family": "Norouzi",
+      "given": "Nahal"
+    },
+    {
+      "family": "Qian",
+      "given": "Long"
+    },
+    {
+      "family": "Bruder",
+      "given": "Gerd"
+    },
+    {
+      "family": "Langlotz",
+      "given": "Tobias"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "ACM Computing Surveys",
+  "doi": "10.1145/3491207",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramAugmentedRealityClass1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "grubert2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 292,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}

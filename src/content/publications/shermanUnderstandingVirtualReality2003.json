@@ -1,0 +1,35 @@
+{
+  "title": "Understanding Virtual Reality: Interface, Application, and Design",
+  "authors": [
+    {
+      "family": "Sherman",
+      "given": "William R."
+    },
+    {
+      "family": "Craig",
+      "given": "Alan B."
+    }
+  ],
+  "year": 2003,
+  "type": "book",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "gibsonNeuromancer1984",
+      "evidence": "discussed-in-text"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Visual Noise Cancellation: Exploring Visual Discomfort and Opportunities for Vision Augmentations",
+  "authors": [
+    {
+      "family": "Hong",
+      "given": "Junlei"
+    },
+    {
+      "family": "Langlotz",
+      "given": "Tobias"
+    },
+    {
+      "family": "Sutton",
+      "given": "Jonathan"
+    },
+    {
+      "family": "Regenbrecht",
+      "given": "Holger"
+    }
+  ],
+  "year": 2024,
+  "type": "article",
+  "venue": "ACM Transactions on Computer-Human Interaction",
+  "doi": "10.1145/3634699",
+  "corpus": "glossary",
+  "lineage": "consolidation",
+  "definitions": [
+    {
+      "term": "dr",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr",
+          "publication": "cheng2022"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "regenbrechtPervasiveAugmentedReality2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sakataVisualNoiseCancelingHMD2022",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 21,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
+}
