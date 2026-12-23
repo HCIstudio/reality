@@ -67,7 +67,7 @@ The paper assigns a lineage only to the 58 works it discusses. We sorted the glo
 | `openalex` | Added automatically from the references OpenAlex resolved |
 | `crossref` | Added automatically from Crossref, matched by DOI or exact title |
 
-The citations among the 58 works discussed in the paper were checked one by one. The figure in the paper shows 162 of them; the others were found later. They are a lower bound: some citations are certainly still missing.
+The citations among the 58 works discussed in the paper were checked one by one. They are a lower bound: some citations are certainly still missing.
 
 ### Adding a publication
 

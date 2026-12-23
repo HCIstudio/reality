@@ -286,7 +286,11 @@ def main(folder, csv_path):
     with open(csv_path, encoding="utf-8") as f:
         for row in csv.DictReader(f):
             evidence = next(v for text, v in EVIDENCE if text in ",".join([row["evidence"], *row.get(None, [])]))
-            pubs[labels[row["citing"]]]["cites"].append({"publication": labels[row["cited"]], "evidence": evidence})
+            citing, target = labels[row["citing"]], labels[row["cited"]]
+            if target in old.get(citing, {}).get("doesNotCite", []):
+                print(f"Skipped: {row['citing']} does not cite {row['cited']}")
+                continue
+            pubs[citing]["cites"].append({"publication": target, "evidence": evidence})
 
     main_tex = (folder / "main.tex").read_text(encoding="utf-8")
     authors = [a.rsplit(" ", 1) for a in re.findall(r"^\\author\{([^}]+)\}", main_tex, re.M)]

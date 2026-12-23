@@ -60,11 +60,10 @@
     {
       "publication": "rollandComparisonOpticalVideo1995",
       "evidence": "reference-list"
-    },
-    {
-      "publication": "slaterFrameworkImmersiveVirtual1997",
-      "evidence": "reference-list"
     }
+  ],
+  "doesNotCite": [
+    "slaterFrameworkImmersiveVirtual1997"
   ],
   "citationCount": {
     "count": 14811,

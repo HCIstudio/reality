@@ -18,5 +18,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "checked-in-pdf"
+    }
+  ]
 }
