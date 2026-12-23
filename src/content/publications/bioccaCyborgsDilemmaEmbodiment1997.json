@@ -14,12 +14,25 @@
   "definitions": [],
   "cites": [
     {
+      "publication": "delaney1995",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "lombardHeartItAll2006",
       "evidence": "openalex"
     },
     {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "sheridan1992musings",
       "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "checked-in-pdf",
+      "note": "Cites the reprint of 1995 in Biocca and Levy, Communication in the Age of Virtual Reality."
     },
     {
       "publication": "zeltzerAutonomyInteractionPresence1992",

@@ -11,6 +11,7 @@
   "venue": "Interacting with Computers",
   "doi": "10.1016/j.intcom.2012.04.005",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "blended-spaces",

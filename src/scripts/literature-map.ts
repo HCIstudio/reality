@@ -9,13 +9,14 @@ import { drag } from "d3-drag";
 
 export interface Work {
   id: string; label: string; title: string; authors: string; people: string[]; year: number; venue: string | null;
-  url: string | null; group: string; found: string; corpus: string; added: boolean; citations: number | null;
+  url: string | null; group: string; found: string; role: string; added: boolean; citations: number | null;
   citationsNote: string | null; yard: boolean;
   definitions: { term: string; relations: string[] }[];
 }
 export interface MapData {
   base: string; self: string; mainTerms: string[]; correction: string;
   groups: { id: string; label: string }[];
+  roles: { id: string; label: string }[];
   terms: Record<string, { name: string; short: string }>;
   works: Work[];
   cites: [string, string][];
@@ -71,6 +72,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
   const control = (name: string) => $<HTMLSelectElement>(`[data-control=${name}]`);
   const toggle = (name: string) => $<HTMLInputElement>(`[data-toggle=${name}]`);
   const groupBy = control("group"), colorBy = control("color"), sizeBy = control("size"), termFilter = control("term");
+  const roleBoxes = [...root.querySelectorAll<HTMLInputElement>("[data-role]")];
   const showSelf = toggle("self"), showCites = toggle("cites"), showBuilds = toggle("builds");
 
   const works = new Map(data.works.map((w) => [w.id, w]));
@@ -120,19 +122,15 @@ export function literatureMap(root: HTMLElement, data: MapData) {
         { id: "other", label: "Other terms", color: "var(--neutral-2)" },
         { id: "none", label: "Defines no term", color: "var(--neutral-3)" },
       ];
-    if (colorBy.value === "corpus")
-      return [
-        { id: "first-pass", label: "Among the most cited (first pass)", color: "var(--series-1)" },
-        { id: "second-pass", label: "Citation tracking and term search (second pass)", color: "var(--series-2)" },
-        { id: "glossary", label: "Glossary sources (second pass)", color: "var(--series-3)" },
-        { id: "background", label: "Cited outside the review", color: "var(--neutral-2)" },
-        { id: "added", label: "Added after the paper", color: "var(--neutral-1)" },
-      ];
+    if (colorBy.value === "role") {
+      const colors = ["--series-1", "--series-2", "--neutral-2", "--series-3", "--neutral-1"];
+      return data.roles.map((r, i) => ({ ...r, color: `var(${colors[i]})` }));
+    }
     return data.groups.map((g) => ({ ...g, color: `var(--group-${g.id})` }));
   };
   const categoriesOf = (w: Work): string[] => {
     if (colorBy.value === "year") return [decade(w)];
-    if (colorBy.value === "corpus") return [w.added ? "added" : w.corpus];
+    if (colorBy.value === "role") return [w.role];
     if (colorBy.value === "term") {
       const terms = [...new Set(w.definitions.map((d) => (data.mainTerms.includes(d.term) ? d.term : "other")))];
       return terms.length ? [...data.mainTerms, "other"].filter((t) => terms.includes(t)) : ["none"];
@@ -183,8 +181,9 @@ export function literatureMap(root: HTMLElement, data: MapData) {
 
   function build() {
     const term = termFilter.value;
+    const roles = new Set(roleBoxes.filter((box) => box.checked).map((box) => box.dataset.role));
     const visible = data.works.filter(
-      (w) => w.id !== data.self && !categoriesOf(w).every((c) => hidden.has(c)) &&
+      (w) => w.id !== data.self && roles.has(w.role) && !categoriesOf(w).every((c) => hidden.has(c)) &&
         (!term || w.definitions.some((d) => d.term === term))
     );
     const list = visible.map((w) => {
@@ -585,7 +584,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
     }
   }
   colorBy.addEventListener("change", () => { hidden = new Set(); build(); });
-  for (const el of [groupBy, sizeBy, termFilter, showSelf, showCites, showBuilds]) el.addEventListener("change", build);
+  for (const el of [groupBy, sizeBy, termFilter, showSelf, showCites, showBuilds, ...roleBoxes]) el.addEventListener("change", build);
   search.addEventListener("input", emphasize);
   search.addEventListener("keydown", (event) => {
     if (event.key !== "Enter") return;
@@ -595,6 +594,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
   const defaults = [groupBy, colorBy, sizeBy, termFilter].map((el) => [el, el.value] as const);
   $("[data-reset]").addEventListener("click", () => {
     for (const [el, value] of defaults) el.value = value;
+    for (const box of roleBoxes) box.checked = true;
     showSelf.checked = showCites.checked = true;
     showBuilds.checked = false;
     search.value = "";

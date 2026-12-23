@@ -1,7 +1,7 @@
 ---
 // The interactive map. The data comes from src/content/publications/,
 // the behavior from src/scripts/literature-map.ts.
-import { loadPublications, groups, groupOf, authorYear, publicationUrl, thisPaper, type Publication } from "../data/publications";
+import { loadPublications, groups, groupOf, roles, roleOf, authorYear, publicationUrl, thisPaper, type Publication } from "../data/publications";
 import { loadGlossary, termLabel } from "../data/glossary";
 import { href, issues, paper } from "../consts";
 import type { MapData, Work } from "../scripts/literature-map";
@@ -41,7 +41,7 @@ function inThePaper(p: Publication) {
   if (f?.method === "backward-citation")
     return `Found through the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass).${place}`;
   if (f?.method === "term-search") return `Found by searching for “${f.query}” (second pass).${place}`;
-  if (corpus === "glossary") return "Contributes to the glossary (second pass).";
+  if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a lineage. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
   const chapters = (ourCitations.get(p.id)?.chapters ?? []).map((c) => chapterNames[c]).filter(Boolean);
   return `Not part of the review. Cited in the ${list(chapters)}.`;
 }
@@ -56,7 +56,7 @@ const works: Work[] = publications.map((p) => ({
   venue: p.data.venue ?? null,
   url: publicationUrl(p),
   group: groupOf(p),
-  corpus: p.data.corpus ?? "added",
+  role: roleOf(p),
   found: inThePaper(p),
   added: p.data.addedAfterPaper,
   citations: p.data.citationCount?.count ?? null,
@@ -80,12 +80,14 @@ const data: MapData = {
   correction: issues.correction,
   mainTerms: ["vr", "ar", "mr", "extended-reality", "metaverse"],
   groups: groups.map(({ id, label }) => ({ id, label })),
+  roles: roles.map(({ id, label }) => ({ id, label })),
   terms: Object.fromEntries(terms.map((t) => [t.id, { name: t.data.term, short: t.data.abbreviation ?? "" }])),
   works,
   cites: publications.flatMap((p) => p.data.cites.map((c): [string, string] => [p.id, c.publication])),
   builds: [...builds].map((x) => x.split(" ") as [string, string]),
 };
 const hasCounts = works.some((w) => w.citations !== null);
+const countOf = (role: string) => works.filter((w) => w.role === role).length;
 const hasAdded = works.some((w) => w.added);
 const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some((d) => d.term === t.id)).length > 1);
 ---
@@ -105,7 +107,7 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
         <option value="lineage">Lineage</option>
         <option value="year">Decade</option>
         <option value="term">Terms they define</option>
-        <option value="corpus">Role in the review</option>
+        <option value="role">Part of the paper</option>
       </select>
     </label>
     <label>Size by
@@ -126,6 +128,14 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
       <input type="search" data-search placeholder="Title, author, year, term…" autocomplete="off" />
     </label>
   </div>
+  <fieldset class="controls checks roles">
+    <legend>Show</legend>
+    {roles.map((r) => (
+      <label class:list={{ empty: !countOf(r.id) }}>
+        <input type="checkbox" data-role={r.id} checked disabled={!countOf(r.id)} autocomplete="off" /> {r.label} <span class="number">{countOf(r.id)}</span>
+      </label>
+    ))}
+  </fieldset>
   <div class="controls checks">
     <label><input type="checkbox" data-toggle="self" checked autocomplete="off" /> Our paper in the middle</label>
     <label><input type="checkbox" data-toggle="cites" checked autocomplete="off" /> Citations</label>
@@ -216,6 +226,10 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   .literature-map .checks { align-items: center; }
   .literature-map .checks > label { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--text); }
   .literature-map .checks input { accent-color: var(--brand-strong); }
+  .literature-map .roles { border: 0; padding: 0; margin-inline: 0; min-width: 0; }
+  .literature-map .roles legend { float: left; padding: 0; color: var(--text-muted); }
+  .literature-map .roles .number { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+  .literature-map .roles .empty { color: var(--text-faint); }
   .literature-map .count { margin-left: auto; color: var(--text-muted); }
   .literature-map .link { font: inherit; background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.3em; cursor: pointer; }
 

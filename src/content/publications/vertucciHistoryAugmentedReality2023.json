@@ -23,6 +23,7 @@
   "venue": "Springer Handbook of Augmented Reality",
   "doi": "10.1007/978-3-030-67822-7_2",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "ar",

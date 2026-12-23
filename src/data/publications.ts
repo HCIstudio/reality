@@ -20,6 +20,18 @@ export const groups = [
   { id: "added", label: "Added after the paper" },
 ] as const;
 
+/** How a publication relates to the paper. Every publication has exactly one role. */
+export const roles = [
+  { id: "first-pass", label: "First scoping pass" },
+  { id: "second-pass", label: "Second scoping pass" },
+  { id: "background", label: "Further papers cited in the text" },
+  { id: "glossary", label: "Glossary sources" },
+  { id: "added", label: "Added after the paper" },
+] as const;
+
+export const roleOf = ({ data }: Publication) =>
+  data.addedAfterPaper || !data.corpus ? "added" : data.corpus;
+
 export function groupOf({ data }: Publication) {
   if (data.lineage) return data.lineage;
   if (data.addedAfterPaper) return "added";

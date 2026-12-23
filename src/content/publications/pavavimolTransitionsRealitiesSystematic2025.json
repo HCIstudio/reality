@@ -23,6 +23,7 @@
   "venue": "Proceedings of the 2025 ACM International Conference on Interactive Media Experiences",
   "doi": "10.1145/3706370.3727858",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "cross-reality",

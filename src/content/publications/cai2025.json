@@ -35,6 +35,7 @@
   "venue": "arXiv",
   "doi": "10.48550/arXiv.2509.06368",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "extended-reality",

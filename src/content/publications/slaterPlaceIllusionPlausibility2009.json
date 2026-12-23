@@ -18,6 +18,18 @@
       "evidence": "openalex"
     },
     {
+      "publication": "cruz-neira1993",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "noeActionPerception2006",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
       "evidence": "openalex"
     },

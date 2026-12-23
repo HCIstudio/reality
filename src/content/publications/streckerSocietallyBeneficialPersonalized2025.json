@@ -19,6 +19,7 @@
   "venue": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
   "doi": "10.1145/3715336.3735709",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "personalized-reality",

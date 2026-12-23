@@ -10,7 +10,8 @@ works discussed in the paper (columns: citing, cited, evidence).
 
 Running it again keeps everything the paper does not contain: entries,
 definitions, and citations with "addedAfterPaper", citations found by
-scripts/update-citations.mjs, citation counts, and DOIs and OpenAlex ids that were added by hand.
+scripts/update-citations.mjs or checked by hand, citation counts, the lineages of
+glossary sources, and DOIs and OpenAlex ids that were added by hand.
 """
 import csv
 import json
@@ -269,7 +270,9 @@ def main(folder, csv_path):
             "title": b["title"].rstrip(".").replace(" : ", ": "), "authors": b["authors"],
             "year": table["year"] if table else int(year.group(0)),
             "type": TYPES[b["type"]], "venue": venue, "doi": doi, "url": url, "openalex": old.get(k, {}).get("openalex"),
-            "corpus": corpus, "lineage": None, "foundThrough": table["foundThrough"] if table else None,
+            "corpus": corpus,
+            # The paper sorts only the works it discusses. The glossary sources were sorted for the website.
+            "lineage": old.get(k, {}).get("lineage") if corpus == "glossary" else None, "foundThrough": table["foundThrough"] if table else None,
             "definitions": [], "cites": [],
         }
         if corpus == "background" and "philosophy" in where[k]:
@@ -318,7 +321,7 @@ def main(folder, csv_path):
         known = {c["publication"] for c in p["cites"]}
         p["definitions"] += [d for d in before.get("definitions", []) if d.get("addedAfterPaper")]
         p["cites"] += [c for c in before.get("cites", []) if c["publication"] not in known
-                       and (c.get("addedAfterPaper") or c["evidence"] in ("openalex", "crossref"))]
+                       and (c.get("addedAfterPaper") or c["evidence"] in ("openalex", "crossref", "checked-in-pdf"))]
         p["cites"].sort(key=lambda c: c["publication"].lower())
         for field in ("doesNotCite", "citationCount"):
             if field in before:

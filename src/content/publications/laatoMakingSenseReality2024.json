@@ -73,6 +73,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "moriSurveyDiminishedReality2017",
       "evidence": "openalex"
     },

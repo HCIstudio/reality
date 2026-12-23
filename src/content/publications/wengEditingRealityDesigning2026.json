@@ -39,6 +39,7 @@
   "venue": "Proceedings of the 2026 Designing Interactive Systems Conference",
   "doi": "10.1145/3800645.3813087",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "editing-reality",

@@ -15,6 +15,7 @@
   "venue": "Personal and Ubiquitous Computing",
   "doi": "10.1007/s00779-024-01808-6",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "extended-reality",
@@ -49,6 +50,14 @@
     {
       "publication": "cheng2022",
       "evidence": "openalex"
+    },
+    {
+      "publication": "merleau-pontyPhenomenologyPerception2012",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "minsky1980telepresence",
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "moriSurveyDiminishedReality2017",

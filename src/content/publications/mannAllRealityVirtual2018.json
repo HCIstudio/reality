@@ -61,8 +61,20 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "mann2002mediated",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "mannMediatedReality1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "paradisoGuestEditorsIntroduction2009",
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "robinett1992synthetic",

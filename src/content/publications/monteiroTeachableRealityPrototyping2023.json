@@ -27,6 +27,7 @@
   "venue": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
   "doi": "10.1145/3544548.3581449",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "teachable-reality",

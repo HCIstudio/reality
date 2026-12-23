@@ -19,6 +19,7 @@
   "venue": "Seminal Graphics Papers: Pushing the Boundaries, Volume 2",
   "doi": "10.1145/3596711.3596718",
   "corpus": "glossary",
+  "lineage": "system",
   "definitions": [
     {
       "term": "cave",

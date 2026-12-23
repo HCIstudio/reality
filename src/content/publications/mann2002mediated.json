@@ -30,5 +30,26 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ]
 }

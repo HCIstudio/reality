@@ -31,7 +31,7 @@ Every publication on the literature map is one JSON file in [`src/content/public
   "venue": "IEEE Computer Graphics and Applications",
   "doi": "10.1109/38.963459",   // or "url" if there is no DOI
 
-  // Role in the review of the paper. Leave these out for new publications.
+  // Role in the review of the paper. Leave "corpus" and "foundThrough" out for new publications.
   "corpus": "second-pass",      // first-pass, second-pass, glossary, background
   "lineage": "system",          // historical, experience, system, consolidation, examination, metaverse, new-terms
   "foundThrough": { "method": "backward-citation", "from": ["billinghurstSurveyAugmentedReality2015"] },
@@ -50,6 +50,13 @@ Every publication on the literature map is one JSON file in [`src/content/public
 }
 ```
 
+The paper assigns a lineage only to the 58 works it discusses. We sorted the glossary sources for this website, by these rules:
+
+- A work that proposes its own kind of ‘reality’ is under `new-terms`.
+- A work that uses, reviews, or narrows down an established term (such as Tangible Augmented Reality) is under `consolidation`.
+- A work that compares or reorganizes the terms themselves is under `examination`.
+- `historical`, `experience`, `system`, and `metaverse` follow the descriptions in the paper.
+
 `evidence` is one of:
 
 | Value | Meaning |
@@ -60,12 +67,12 @@ Every publication on the literature map is one JSON file in [`src/content/public
 | `openalex` | Added automatically from the references OpenAlex resolved |
 | `crossref` | Added automatically from Crossref, matched by DOI or exact title |
 
-The 162 citations among the 58 works discussed in the paper were checked one by one. They are a lower bound: some citations are certainly still missing.
+The citations among the 58 works discussed in the paper were checked one by one. The figure in the paper shows 162 of them; the others were found later. They are a lower bound: some citations are certainly still missing.
 
 ### Adding a publication
 
 1. Create `src/content/publications/<id>.json`. The id is up to you, for example `lastnameFirstWords2027` (letters, digits, and hyphens).
-2. Fill in the fields above and set `"addedAfterPaper": true`. The website then marks the publication with an asterisk, because it is not part of the published paper. Leave out `corpus`, `lineage`, and `foundThrough`.
+2. Fill in the fields above and set `"addedAfterPaper": true`. The website then marks the publication with an asterisk, because it is not part of the published paper. Leave out `corpus` and `foundThrough`. Set `lineage` if one of them fits.
 3. If it defines a term that is not in the glossary yet, add `src/content/glossary/<term>.json` with `"term"`, `"abbreviation"` (or `null`), and `"addedAfterPaper": true`.
 4. If other publications on the map cite it, add it to their `cites`.
 

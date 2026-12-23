@@ -18,8 +18,16 @@
   "definitions": [],
   "cites": [
     {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "slaterDepthPresenceVirtual1994",
       "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {

@@ -31,6 +31,7 @@
   "venue": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
   "doi": "10.1145/3706598.3713230",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "ad-blocked-reality",

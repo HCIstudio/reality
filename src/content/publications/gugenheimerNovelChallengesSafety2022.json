@@ -43,6 +43,7 @@
   "venue": "CHI Conference on Human Factors in Computing Systems Extended Abstracts",
   "doi": "10.1145/3491101.3503741",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "extended-reality",

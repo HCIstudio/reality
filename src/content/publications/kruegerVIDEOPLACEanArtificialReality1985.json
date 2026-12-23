@@ -19,6 +19,7 @@
   "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems - CHI '85",
   "doi": "10.1145/317456.317463",
   "corpus": "glossary",
+  "lineage": "historical",
   "definitions": [
     {
       "term": "artificial-reality",

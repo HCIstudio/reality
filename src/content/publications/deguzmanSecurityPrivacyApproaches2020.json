@@ -19,6 +19,7 @@
   "venue": "ACM Computing Surveys",
   "doi": "10.1145/3359626",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "mr",

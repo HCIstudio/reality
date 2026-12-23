@@ -39,6 +39,7 @@
   "venue": "Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology",
   "doi": "10.1145/3526113.3545626",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "sketched-reality",

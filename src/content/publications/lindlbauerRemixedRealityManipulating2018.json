@@ -15,6 +15,7 @@
   "venue": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
   "doi": "10.1145/3173574.3173703",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "remixed-reality",

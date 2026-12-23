@@ -15,6 +15,7 @@
   "venue": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
   "doi": "10.1145/2858036.2858134",
   "corpus": "glossary",
+  "lineage": "new-terms",
   "definitions": [
     {
       "term": "annexing-reality",

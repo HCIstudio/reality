@@ -19,6 +19,7 @@
   "venue": "Acm siggraph asia",
   "doi": "10.1145/1508044.1508051",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "tangible-augmented-reality",

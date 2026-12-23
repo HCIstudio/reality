@@ -23,6 +23,7 @@
   "venue": "ACM Transactions on Computer-Human Interaction",
   "doi": "10.1145/3634699",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "dr",

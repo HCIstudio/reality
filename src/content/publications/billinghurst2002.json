@@ -15,6 +15,7 @@
   "venue": "Communications of the ACM",
   "doi": "10.1145/514236.514265",
   "corpus": "glossary",
+  "lineage": "consolidation",
   "definitions": [
     {
       "term": "collaborative-augmented-reality",
