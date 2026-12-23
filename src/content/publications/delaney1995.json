@@ -2,17 +2,17 @@
   "title": "Immersive Virtual Reality Technology",
   "authors": [
     {
-      "family": "Delaney",
-      "given": "Ben"
+      "family": "Biocca",
+      "given": "Frank"
     },
     {
-      "family": "Biocca",
-      "given": "F"
+      "family": "Delaney",
+      "given": "Ben"
     }
   ],
   "year": 1995,
-  "type": "article",
-  "venue": "Communication in the age of virtual reality",
+  "type": "chapter",
+  "venue": "Communication in the Age of Virtual Reality",
   "openalex": "W1592262301",
   "corpus": "glossary",
   "lineage": "experience",

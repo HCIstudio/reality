@@ -35,11 +35,11 @@
   "cites": [
     {
       "publication": "kruegerResponsiveEnvironments1977",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {

@@ -67,7 +67,24 @@
       ]
     }
   ],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "gibsonNeuromancer1984",
+      "evidence": "discussed-in-text"
+    },
+    {
+      "publication": "kruegerArtificialRealityII1991",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "discussed-in-text"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ],
   "citationCount": {
     "count": 46,
     "source": "OpenAlex",

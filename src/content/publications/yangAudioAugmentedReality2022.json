@@ -36,19 +36,19 @@
   "cites": [
     {
       "publication": "azumaRecentAdvancesAugmented2001",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "billinghurstSurveyAugmentedReality2015",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "feinerKnowledgebasedAugmentedReality1993",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {

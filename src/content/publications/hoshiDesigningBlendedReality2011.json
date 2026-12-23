@@ -36,7 +36,11 @@
   "cites": [
     {
       "publication": "jacobRealityBasedInteractionFramework2008",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {

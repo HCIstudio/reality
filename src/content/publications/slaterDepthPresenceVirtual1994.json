@@ -34,7 +34,20 @@
       ]
     }
   ],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "checked-in-pdf"
+    }
+  ],
   "citationCount": {
     "count": 1690,
     "source": "OpenAlex",

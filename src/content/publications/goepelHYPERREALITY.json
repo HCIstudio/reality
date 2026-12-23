@@ -36,7 +36,20 @@
       ]
     }
   ],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "HyperReality",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "terashimaHyperReality2005",
+      "evidence": "checked-in-pdf"
+    }
+  ],
   "citationCount": {
     "count": 6,
     "source": "OpenAlex",

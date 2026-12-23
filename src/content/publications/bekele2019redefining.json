@@ -49,31 +49,31 @@
   "cites": [
     {
       "publication": "azumaRecentAdvancesAugmented2001",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "carmignianiAugmentedRealityTechnologies2011",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "slaterEnhancingOurLives2016",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "steuerDefiningVirtualReality1992",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {
