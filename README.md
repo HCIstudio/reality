@@ -50,10 +50,10 @@ Every publication on the literature map is one JSON file in [`src/content/public
 }
 ```
 
-The paper assigns a lineage only to the 58 works it discusses. We sorted the glossary sources for this website, by these rules:
+`lineage` is the section of the literature review in which the paper discusses a work. We sorted the glossary sources it does not discuss there for this website, by these rules:
 
-- A work that proposes its own kind of ‘reality’ is under `new-terms`.
-- A work that uses, reviews, or narrows down an established term (such as Tangible Augmented Reality) is under `consolidation`.
+- A work that proposes its own term is under `new-terms`, also if the term adds to an established one (such as Tangible Augmented Reality).
+- A work that uses or reviews an established term is under `consolidation`.
 - A work that compares or reorganizes the terms themselves is under `examination`.
 - `historical`, `experience`, `system`, and `metaverse` follow the descriptions in the paper.
 

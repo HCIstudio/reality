@@ -15,7 +15,7 @@ const added = publications.filter((p) => p.data.addedAfterPaper);
   <PageHeader title="The publications in our review" status="in-progress">
     <p>
       The {review.length} publications of our literature review and {background.length} further works we cite,
-      grouped around our paper by the lineages it traces. Regroup and recolor them as you like, and select one to see
+      grouped around our paper by the section they belong to. Regroup and recolor them as you like, and select one to see
       what it defines.
     </p>
   </PageHeader>
@@ -30,8 +30,8 @@ const added = publications.filter((p) => p.data.addedAfterPaper);
       missing.
     </p>
     <p>
-      The paper assigns a lineage only to those 58 works. We sorted the glossary sources into the same lineages for this
-      website.
+      The sections are those of the literature review in the paper. It discusses the 58 works and a few of the glossary
+      sources there. We sorted the other glossary sources into the same sections for this website.
     </p>
     <p>
       The map and the <a href={href("glossary/")}>glossary</a> are built from the same source, one file per publication.

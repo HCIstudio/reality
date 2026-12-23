@@ -5,7 +5,7 @@ export type Publication = CollectionEntry<"publications">;
 /** The entry of the paper this website belongs to. */
 export const thisPaper = "katinsWhatReality2027";
 
-/** The lineages of Section 2 of the paper, in its order, then the remaining groups. */
+/** The parts of Section 2 of the paper, in its order, then the remaining groups. */
 export const groups = [
   { id: "historical", label: "Historical framing" },
   { id: "experience", label: "Defining by experience" },

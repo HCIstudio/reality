@@ -386,7 +386,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
     if (!nodes.length) return;
     const { width, height } = canvas.getBoundingClientRect();
     if (!width) return;
-    // On small screens the legend names the lineages, and the map gets the space of the labels.
+    // On small screens the legend names the sections, and the map gets the space of the labels.
     const compact = width < 600 && groupBy.value === "lineage" && colorBy.value === "lineage";
     layers.petals.classList.toggle("compact", compact);
     const xs: number[] = [], ys: number[] = [];

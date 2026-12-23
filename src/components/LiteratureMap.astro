@@ -32,6 +32,12 @@ const chapterNames: Record<string, string> = {
 const self = byId.get(thisPaper)!;
 const ourCitations = new Map(self.data.cites.map((c) => [c.publication, c]));
 
+/** Glossary sources that the paper also names in its section on new terms. */
+const namedInNewTerms = [
+  "billinghurst2002", "curtis1994", "gugenheimer2016", "kaimotoSketchedRealitySketching2022",
+  "katinsAdBlockedRealityEvaluating2025", "monteiroTeachableRealityPrototyping2023",
+];
+
 /** One or two sentences on how the paper found and uses the publication. */
 function inThePaper(p: Publication) {
   const { corpus, foundThrough: f, lineage, addedAfterPaper } = p.data;
@@ -42,7 +48,8 @@ function inThePaper(p: Publication) {
     return `In the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass, backward citation tracking).${place}`;
   if (f?.method === "term-search") return `Found by searching for “${f.query}” (second pass).${place}`;
   if (corpus === "second-pass") return `Part of the second pass of our review.${place}`;
-  if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a lineage. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
+  if (corpus === "glossary" && namedInNewTerms.includes(p.id)) return `Contributes to the glossary (second pass).${place}`;
+  if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a section. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
   const chapters = (ourCitations.get(p.id)?.chapters ?? []).map((c) => chapterNames[c]).filter(Boolean);
   return `Not part of the review. Cited in the ${list(chapters)}.`;
 }
@@ -96,7 +103,7 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   <div class="controls">
     <label>Group by
       <select data-control="group" autocomplete="off">
-        <option value="lineage">Lineage</option>
+        <option value="lineage">Section of the paper</option>
         <option value="term">Terms they define</option>
         <option value="author">Authors</option>
         <option value="year">Decade</option>
@@ -105,7 +112,7 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
     </label>
     <label>Color by
       <select data-control="color" autocomplete="off">
-        <option value="lineage">Lineage</option>
+        <option value="lineage">Section of the paper</option>
         <option value="year">Decade</option>
         <option value="term">Terms they define</option>
         <option value="role">Part of the paper</option>
