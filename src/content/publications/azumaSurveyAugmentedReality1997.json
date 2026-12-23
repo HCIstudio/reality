@@ -1,0 +1,69 @@
+{
+  "title": "A Survey of Augmented Reality",
+  "authors": [
+    {
+      "family": "Azuma",
+      "given": "Ronald T."
+    }
+  ],
+  "year": 1997,
+  "type": "article",
+  "venue": "Presence: Teleoperators and Virtual Environments",
+  "doi": "10.1162/pres.1997.6.4.355",
+  "corpus": "first-pass",
+  "lineage": "system",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "bowskillExtendingCapabilitiesHuman1995",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "caudellIntroductionAugmentedVirtual1995",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "drascic1993stereoscopic",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "rollandComparisonOpticalVideo1995",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "reference-list"
+    }
+  ]
+}

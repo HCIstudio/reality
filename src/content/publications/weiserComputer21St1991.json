@@ -1,0 +1,23 @@
+{
+  "title": "The Computer for the 21st Century",
+  "authors": [
+    {
+      "family": "Weiser",
+      "given": "Mark"
+    }
+  ],
+  "year": 1991,
+  "type": "article",
+  "venue": "Scientific American",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "ishiiTangibleBitsSeamless1997",
+      "jacobRealityBasedInteractionFramework2008"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Remixed Reality: Manipulating Space and Time in Augmented Reality",
+  "authors": [
+    {
+      "family": "Lindlbauer",
+      "given": "David"
+    },
+    {
+      "family": "Wilson",
+      "given": "Andy D."
+    }
+  ],
+  "year": 2018,
+  "type": "paper",
+  "venue": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3173574.3173703",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "remixed-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

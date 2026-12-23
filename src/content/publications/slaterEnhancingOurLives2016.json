@@ -1,0 +1,33 @@
+{
+  "title": "Enhancing Our Lives with Immersive Virtual Reality",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    },
+    {
+      "family": "Sanchez-Vives",
+      "given": "Maria V."
+    }
+  ],
+  "year": 2016,
+  "type": "article",
+  "venue": "Frontiers in Robotics and AI",
+  "doi": "10.3389/frobt.2016.00074",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "immersive-virtual-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "immersive-virtual-reality",
+          "publication": "sanchez-vivesPresenceConsciousnessVirtual2005"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

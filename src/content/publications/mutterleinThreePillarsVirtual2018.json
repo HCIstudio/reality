@@ -1,0 +1,29 @@
+{
+  "title": "The Three Pillars of Virtual Reality? Investigating the Roles of Immersion, Presence, and Interactivity",
+  "authors": [
+    {
+      "family": "Mütterlein",
+      "given": "Joschka"
+    }
+  ],
+  "year": 2018,
+  "type": "paper",
+  "venue": "Hawaii International Conference on System Sciences",
+  "doi": "10.24251/HICSS.2018.174",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "immersive-virtual-reality",
+          "publication": "delaney1995"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

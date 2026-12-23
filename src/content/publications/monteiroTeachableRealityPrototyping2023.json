@@ -1,0 +1,44 @@
+{
+  "title": "Teachable Reality: Prototyping Tangible Augmented Reality with Everyday Objects by Leveraging Interactive Machine Teaching",
+  "authors": [
+    {
+      "family": "Monteiro",
+      "given": "Kyzyl"
+    },
+    {
+      "family": "Vatsal",
+      "given": "Ritik"
+    },
+    {
+      "family": "Chulpongsatorn",
+      "given": "Neil"
+    },
+    {
+      "family": "Parnami",
+      "given": "Aman"
+    },
+    {
+      "family": "Suzuki",
+      "given": "Ryo"
+    }
+  ],
+  "year": 2023,
+  "type": "paper",
+  "venue": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3544548.3581449",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "teachable-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "tangible-augmented-reality"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

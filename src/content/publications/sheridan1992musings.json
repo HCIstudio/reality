@@ -1,0 +1,23 @@
+{
+  "title": "Musings on Telepresence and Virtual Presence",
+  "authors": [
+    {
+      "family": "Sheridan",
+      "given": "Thomas B"
+    }
+  ],
+  "year": 1992,
+  "type": "article",
+  "venue": "Presence Teleoperators Virtual Environ.",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "milgramTaxonomyMixedReality1994",
+      "steuerDefiningVirtualReality1992"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

@@ -1,29 +1,4 @@
 {
   "term": "Artificial Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "kruegerVIDEOPLACEanArtificialReality1985",
-      "sourceLabel": "Krueger et al. (1985)",
-      "title": "VIDEOPLACE–-an Artificial Reality",
-      "doi": "10.1145/317456.317463",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    },
-    {
-      "source": "shermanIntroductionVirtualReality2019",
-      "sourceLabel": "Sherman and Craig (2019)",
-      "title": "Introduction to Virtual Reality",
-      "doi": "10.1016/B978-0-12-800965-9.00001-5",
-      "tags": [
-        "adopted"
-      ],
-      "parents": [
-        "artificial-reality"
-      ]
-    }
-  ],
-  "letter": "A"
+  "abbreviation": null
 }

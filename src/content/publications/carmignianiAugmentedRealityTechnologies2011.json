@@ -1,0 +1,78 @@
+{
+  "title": "Augmented Reality Technologies, Systems and Applications",
+  "authors": [
+    {
+      "family": "Carmigniani",
+      "given": "Julie"
+    },
+    {
+      "family": "Furht",
+      "given": "Borko"
+    },
+    {
+      "family": "Anisetti",
+      "given": "Marco"
+    },
+    {
+      "family": "Ceravolo",
+      "given": "Paolo"
+    },
+    {
+      "family": "Damiani",
+      "given": "Ernesto"
+    },
+    {
+      "family": "Ivkovic",
+      "given": "Misa"
+    }
+  ],
+  "year": 2011,
+  "type": "article",
+  "venue": "Multimedia Tools and Applications",
+  "doi": "10.1007/s11042-010-0660-6",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaRecentAdvancesAugmented2001"
+        }
+      ]
+    },
+    {
+      "term": "sar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "sar",
+          "publication": "bimberSpatialAugmentedReality2005"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "bimberSpatialAugmentedReality2005",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    }
+  ]
+}

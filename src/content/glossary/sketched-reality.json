@@ -1,19 +1,4 @@
 {
   "term": "Sketched Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "kaimotoSketchedRealitySketching2022",
-      "sourceLabel": "Kaimoto et al. (2022)",
-      "title": "Sketched Reality: Sketching Bi-Directional Interactions Between Virtual and Physical Worlds with AR and Actuated Tangible UI",
-      "doi": "10.1145/3526113.3545626",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "tangible-augmented-reality"
-      ]
-    }
-  ],
-  "letter": "S"
+  "abbreviation": null
 }

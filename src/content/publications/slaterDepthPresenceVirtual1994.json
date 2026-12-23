@@ -1,0 +1,37 @@
+{
+  "title": "Depth of Presence in Virtual Environments",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    },
+    {
+      "family": "Usoh",
+      "given": "Martin"
+    },
+    {
+      "family": "Steed",
+      "given": "Anthony"
+    }
+  ],
+  "year": 1994,
+  "type": "article",
+  "venue": "Presence: Teleoperators and Virtual Environments",
+  "doi": "10.1162/pres.1994.3.2.130",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "steuerDefiningVirtualReality1992"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

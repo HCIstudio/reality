@@ -1,17 +1,4 @@
 {
   "term": "Cyberspace",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "shermanIntroductionVirtualReality2019",
-      "sourceLabel": "Sherman and Craig (2019)",
-      "title": "Introduction to Virtual Reality",
-      "doi": "10.1016/B978-0-12-800965-9.00001-5",
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "C"
+  "abbreviation": null
 }

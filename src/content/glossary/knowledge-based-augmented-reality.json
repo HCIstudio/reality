@@ -1,19 +1,4 @@
 {
   "term": "Knowledge-based Augmented Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "feinerKnowledgebasedAugmentedReality1993",
-      "sourceLabel": "Feiner et al. (1993)",
-      "title": "Knowledge-Based Augmented Reality",
-      "doi": "10.1145/159544.159587",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "ar"
-      ]
-    }
-  ],
-  "letter": "K"
+  "abbreviation": null
 }

@@ -1,0 +1,27 @@
+{
+  "title": "Extending the Capabilities of the Human Visual System: An Introduction to Enhanced Reality",
+  "authors": [
+    {
+      "family": "Bowskill",
+      "given": "Jerry"
+    },
+    {
+      "family": "Downie",
+      "given": "John"
+    }
+  ],
+  "year": 1995,
+  "type": "article",
+  "venue": "SIGGRAPH Comput. Graph.",
+  "doi": "10.1145/204362.204378",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "azumaSurveyAugmentedReality1997"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

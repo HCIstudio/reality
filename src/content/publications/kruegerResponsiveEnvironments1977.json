@@ -1,0 +1,23 @@
+{
+  "title": "Responsive Environments",
+  "authors": [
+    {
+      "family": "Krueger",
+      "given": "Myron W."
+    }
+  ],
+  "year": 1977,
+  "type": "paper",
+  "venue": "Proceedings of the June 13-16, 1977, National Computer Conference",
+  "doi": "10.1145/1499402.1499476",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "shermanUnderstandingVirtualReality2003"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

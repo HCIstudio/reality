@@ -1,0 +1,50 @@
+{
+  "title": "A Scientometric Survey of Virtual, Augmented, and Mixed Reality",
+  "authors": [
+    {
+      "family": "Skarbez",
+      "given": "Richard"
+    }
+  ],
+  "year": 2026,
+  "type": "article",
+  "venue": "Virtual Reality",
+  "doi": "10.1007/s10055-026-01446-8",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Virtual Reality"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "A Metaverse: Taxonomy, Components, Applications, and Open Challenges",
+  "authors": [
+    {
+      "family": "Park",
+      "given": "Sang-Min"
+    },
+    {
+      "family": "Kim",
+      "given": "Young-Gab"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "IEEE access",
+  "doi": "10.1109/ACCESS.2021.3140175",
+  "corpus": "first-pass",
+  "lineage": "metaverse",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        },
+        {
+          "term": "metaverse"
+        }
+      ]
+    },
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "smartMetaverseRoadmapOverview2007",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

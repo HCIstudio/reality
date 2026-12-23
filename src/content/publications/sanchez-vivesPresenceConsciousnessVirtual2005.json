@@ -1,0 +1,40 @@
+{
+  "title": "From Presence to Consciousness through Virtual Reality",
+  "authors": [
+    {
+      "family": "Sanchez-Vives",
+      "given": "Maria V."
+    },
+    {
+      "family": "Slater",
+      "given": "Mel"
+    }
+  ],
+  "year": 2005,
+  "type": "article",
+  "venue": "Nature Reviews Neuroscience",
+  "doi": "10.1038/nrn1651",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "immersive-virtual-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "steuerDefiningVirtualReality1992"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

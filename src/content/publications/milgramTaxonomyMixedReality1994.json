@@ -1,0 +1,74 @@
+{
+  "title": "Taxonomy of Mixed Reality Visual Displays",
+  "authors": [
+    {
+      "family": "Milgram",
+      "given": "Paul"
+    },
+    {
+      "family": "Kishino",
+      "given": "Fumio"
+    }
+  ],
+  "year": 1994,
+  "type": "article",
+  "venue": "IEICE Transactions on Information and Systems",
+  "corpus": "first-pass",
+  "lineage": "system",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "naimark1991elements",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

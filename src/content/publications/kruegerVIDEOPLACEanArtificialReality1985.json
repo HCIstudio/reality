@@ -1,0 +1,35 @@
+{
+  "title": "VIDEOPLACE—an Artificial Reality",
+  "authors": [
+    {
+      "family": "Krueger",
+      "given": "Myron W."
+    },
+    {
+      "family": "Gionfriddo",
+      "given": "Thomas"
+    },
+    {
+      "family": "Hinrichsen",
+      "given": "Katrin"
+    }
+  ],
+  "year": 1985,
+  "type": "paper",
+  "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems - CHI '85",
+  "doi": "10.1145/317456.317463",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "artificial-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": [],
+      "alsoIn": [
+        "kruegerArtificialRealityII1991"
+      ]
+    }
+  ],
+  "cites": []
+}

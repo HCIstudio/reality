@@ -1,0 +1,59 @@
+{
+  "title": "Knowledge-Based Augmented Reality",
+  "authors": [
+    {
+      "family": "Feiner",
+      "given": "Steven"
+    },
+    {
+      "family": "Macintyre",
+      "given": "Blair"
+    },
+    {
+      "family": "Seligmann",
+      "given": "Dorée"
+    }
+  ],
+  "year": 1993,
+  "type": "article",
+  "venue": "Commun. ACM",
+  "doi": "10.1145/159544.159587",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "azumaSurveyAugmentedReality1997",
+      "ishiiTangibleBitsSeamless1997",
+      "billinghurstSurveyAugmentedReality2015",
+      "milgramTaxonomyMixedReality1994"
+    ]
+  },
+  "definitions": [
+    {
+      "term": "knowledge-based-augmented-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "feinerAnnotatingRealWorld1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Designing Blended Reality Space: Conceptual Foundations and Applications",
+  "authors": [
+    {
+      "family": "Hoshi",
+      "given": "Kei"
+    },
+    {
+      "family": "Öhberg",
+      "given": "Fredrik"
+    },
+    {
+      "family": "Nyberg",
+      "given": "Annakarin"
+    }
+  ],
+  "year": 2011,
+  "type": "paper",
+  "venue": "Proceedings of HCI 2011 The 25th BCS Conference on Human Computer Interaction",
+  "doi": "10.14236/ewic/HCI2011.50",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "blended-reality-space",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

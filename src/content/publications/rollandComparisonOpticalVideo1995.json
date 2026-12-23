@@ -1,0 +1,31 @@
+{
+  "title": "Comparison of Optical and Video See-through, Head-Mounted Displays",
+  "authors": [
+    {
+      "family": "Rolland",
+      "given": "Jannick P."
+    },
+    {
+      "family": "Holloway",
+      "given": "Richard L."
+    },
+    {
+      "family": "Fuchs",
+      "given": "Henry"
+    }
+  ],
+  "year": 1995,
+  "type": "paper",
+  "venue": "Telemanipulator and Telepresence Technologies",
+  "doi": "10.1117/12.197322",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "azumaSurveyAugmentedReality1997"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

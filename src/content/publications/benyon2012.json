@@ -1,0 +1,32 @@
+{
+  "title": "Presence in Blended Spaces",
+  "authors": [
+    {
+      "family": "Benyon",
+      "given": "David"
+    }
+  ],
+  "year": 2012,
+  "type": "article",
+  "venue": "Interacting with Computers",
+  "doi": "10.1016/j.intcom.2012.04.005",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "blended-spaces",
+      "relations": [
+        "adapted",
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        },
+        {
+          "term": "blended-reality-space"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

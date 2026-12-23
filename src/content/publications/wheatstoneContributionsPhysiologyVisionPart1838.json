@@ -1,0 +1,23 @@
+{
+  "title": "Contributions to the Physiology of Vision.–Part the First. On Some Remarkable, and Hitherto Unobserved, Phenomena of Binocular Vision",
+  "authors": [
+    {
+      "family": "Wheatstone",
+      "given": "Charles"
+    }
+  ],
+  "year": 1838,
+  "type": "article",
+  "venue": "Philosophical Transactions of the Royal Society of London",
+  "doi": "10.1098/rstl.1838.0019",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "naimark1991elements"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

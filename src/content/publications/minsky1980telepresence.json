@@ -1,0 +1,21 @@
+{
+  "title": "Telepresence",
+  "authors": [
+    {
+      "family": "Minsky",
+      "given": "Marvin"
+    }
+  ],
+  "year": 1980,
+  "type": "article",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "steuerDefiningVirtualReality1992"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

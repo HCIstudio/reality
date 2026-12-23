@@ -1,0 +1,36 @@
+{
+  "title": "Audio Augmented Reality: A Systematic Review of Technologies, Applications, and Future Research Directions",
+  "authors": [
+    {
+      "family": "Yang",
+      "given": "Jing"
+    },
+    {
+      "family": "Barde",
+      "given": "Amit"
+    },
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "Journal of the Audio Engineering Society",
+  "doi": "10.17743/jaes.2022.0048",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "aar",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

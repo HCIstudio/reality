@@ -1,0 +1,53 @@
+{
+  "title": "Using Extended Reality to Study the Experience of Presence",
+  "authors": [
+    {
+      "family": "Suzuki",
+      "given": "Keisuke"
+    },
+    {
+      "family": "Mariola",
+      "given": "Alberto"
+    },
+    {
+      "family": "Schwartzman",
+      "given": "David J."
+    },
+    {
+      "family": "Seth",
+      "given": "Anil K."
+    }
+  ],
+  "year": 2023,
+  "type": "chapter",
+  "venue": "Virtual Reality in Behavioral Neuroscience: New Insights and Methods",
+  "doi": "10.1007/7854_2022_401",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "substitutional-reality"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "substitutional-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

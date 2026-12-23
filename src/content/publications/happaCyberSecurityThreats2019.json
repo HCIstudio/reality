@@ -1,0 +1,37 @@
+{
+  "title": "Cyber Security Threats and Challenges in Collaborative Mixed-Reality",
+  "authors": [
+    {
+      "family": "Happa",
+      "given": "Jassim"
+    },
+    {
+      "family": "Glencross",
+      "given": "Mashhuda"
+    },
+    {
+      "family": "Steed",
+      "given": "Anthony"
+    }
+  ],
+  "year": 2019,
+  "type": "article",
+  "venue": "Frontiers in ICT",
+  "doi": "10.3389/fict.2019.00005",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "collaborative-mixed-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "collaborative-mixed-reality",
+          "publication": "billinghurst1999"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

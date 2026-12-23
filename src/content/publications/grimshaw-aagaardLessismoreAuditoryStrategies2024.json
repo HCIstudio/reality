@@ -1,0 +1,49 @@
+{
+  "title": "Less-Is-More: Auditory Strategies for Reduced Reality",
+  "authors": [
+    {
+      "family": "Grimshaw-Aagaard",
+      "given": "Mark"
+    },
+    {
+      "family": "Walther-Hansen",
+      "given": "Mads"
+    }
+  ],
+  "year": 2024,
+  "type": "article",
+  "venue": "Personal and Ubiquitous Computing",
+  "doi": "10.1007/s00779-024-01808-6",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "reduced-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

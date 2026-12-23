@@ -1,0 +1,40 @@
+{
+  "title": "Towards Pervasive Augmented Reality: Context-Awareness in Augmented Reality",
+  "authors": [
+    {
+      "family": "Grubert",
+      "given": "Jens"
+    },
+    {
+      "family": "Langlotz",
+      "given": "Tobias"
+    },
+    {
+      "family": "Zollmann",
+      "given": "Stefanie"
+    },
+    {
+      "family": "Regenbrecht",
+      "given": "Holger"
+    }
+  ],
+  "year": 2017,
+  "type": "article",
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "doi": "10.1109/TVCG.2016.2543720",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "pervasive-augmented-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

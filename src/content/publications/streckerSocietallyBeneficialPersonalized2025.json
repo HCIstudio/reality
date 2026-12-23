@@ -1,0 +1,42 @@
+{
+  "title": "Towards Societally Beneficial Personalized Realities: A Conceptual Foundation for Responsible Ubiquitous Personalization Systems",
+  "authors": [
+    {
+      "family": "Strecker",
+      "given": "Jannis"
+    },
+    {
+      "family": "Mayer",
+      "given": "Simon"
+    },
+    {
+      "family": "Bektaş",
+      "given": "Kenan"
+    }
+  ],
+  "year": 2025,
+  "type": "paper",
+  "venue": "Proceedings of the 2025 ACM Designing Interactive Systems Conference",
+  "doi": "10.1145/3715336.3735709",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "personalized-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "physical-reality"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

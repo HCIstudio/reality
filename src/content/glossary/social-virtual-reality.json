@@ -1,19 +1,4 @@
 {
   "term": "Social Virtual Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "curtis1994",
-      "sourceLabel": "Curtis and Nichols (1994)",
-      "title": "MUDs Grow up: Social Virtual Reality in the Real World",
-      "doi": "10.1109/CMPCON.1994.282924",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "vr"
-      ]
-    }
-  ],
-  "letter": "S"
+  "abbreviation": null
 }

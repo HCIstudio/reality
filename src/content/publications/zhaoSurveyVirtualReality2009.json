@@ -1,0 +1,24 @@
+{
+  "title": "A Survey on Virtual Reality",
+  "authors": [
+    {
+      "family": "Zhao",
+      "given": "QinPing"
+    }
+  ],
+  "year": 2009,
+  "type": "article",
+  "venue": "Science in China Series F: Information Sciences",
+  "doi": "10.1007/s11432-009-0066-0",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

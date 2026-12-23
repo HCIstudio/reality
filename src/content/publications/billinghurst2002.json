@@ -1,0 +1,31 @@
+{
+  "title": "Collaborative Augmented Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Kato",
+      "given": "Hirokazu"
+    }
+  ],
+  "year": 2002,
+  "type": "article",
+  "venue": "Communications of the ACM",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "collaborative-augmented-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

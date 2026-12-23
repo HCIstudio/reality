@@ -2,30 +2,48 @@
 import Base from "../layouts/Base.astro";
 import PageHeader from "../components/PageHeader.astro";
 import PageNav from "../components/PageNav.astro";
-import { issues } from "../consts";
+import LiteratureMap from "../components/LiteratureMap.astro";
+import { loadPublications } from "../data/publications";
+import { href, issues, repo } from "../consts";
+
+const { publications } = await loadPublications();
+const review = publications.filter((p) => ["first-pass", "second-pass", "glossary"].includes(p.data.corpus ?? ""));
+const background = publications.filter((p) => p.data.corpus === "background");
+const added = publications.filter((p) => p.data.addedAfterPaper);
 ---
 <Base title="Literature map" description="An interactive citation map of the publications in our literature review on ‘reality’ terminology.">
-  <PageHeader title="The publications in our review" status="planned">
+  <PageHeader title="The publications in our review" status="in-progress">
     <p>
-      The 127 publications of our literature review as a citation network. Follow how definitions were adopted,
-      adapted, and contested over time.
+      The {review.length} publications of our literature review and {background.length} further works we cite,
+      grouped around our paper by the lineages it traces. Regroup and recolor them as you like, and select one to see
+      what it defines.
     </p>
   </PageHeader>
+  <div class="wide map">
+    <LiteratureMap />
+  </div>
   <div class="prose section">
-    <div class="placeholder">
-      <p>Coming soon</p>
-      <ul>
-        <li>Nodes are publications, edges are citations between them.</li>
-        <li>Size, color, or position can encode year of publication, citation count, and venue.</li>
-        <li>Filters for the terms and abbreviations each publication defines.</li>
-        <li>Selecting a node shows its definitions and links into the glossary.</li>
-        <li>A list view with the same filters, for keyboard and screen reader use.</li>
-      </ul>
-    </div>
+    <h2>About the data</h2>
     <p>
-      The map is meant to grow after publication. If you know a publication that defines or discusses a ‘reality’
-      term and is missing, <a href={issues.newWork}>suggest it on GitHub</a>.
+      The citations among the 58 works discussed in the paper were each checked against the reference list or the text of
+      the citing work. They are a lower bound, since some are certainly still missing. For the other publications we have
+      so far recorded only where one definition builds on another.
+    </p>
+    <p>
+      The map and the <a href={href("glossary/")}>glossary</a> are built from the same source, one file per publication.
+      You can <a href={href("literature.json")}>download everything as JSON</a> or
+      browse <a href={`${repo}/tree/main/src/content/publications`}>the files on GitHub</a>, and reuse them under CC BY 4.0.
+    </p>
+    <p>
+      The map is meant to grow. If a publication that defines or discusses a ‘reality’ term is
+      missing, <a href={issues.newWork}>suggest it on GitHub</a>. Works added after the paper are marked with an
+      asterisk (*){added.length > 0 && <>, currently {added.length}</>}.
     </p>
   </div>
   <PageNav current="literature/" />
 </Base>
+
+<style>
+  .map { max-width: 84rem; padding-top: 2rem; }
+  h2 { margin-bottom: 1rem; }
+</style>

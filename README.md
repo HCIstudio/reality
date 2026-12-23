@@ -18,19 +18,81 @@ The glossary and the literature map are meant to stay up to date. Please use the
 
 Pull requests are welcome too. Every pull request is built by the [check workflow](.github/workflows/check.yml), which validates new entries against the content schemas.
 
+## The data
+
+Every publication on the literature map is one JSON file in [`src/content/publications/`](src/content/publications/). The map and the glossary are both built from these files. The website also offers [everything as a single JSON file](https://hcistudio.github.io/reality/literature.json). You are welcome to reuse the data under [CC BY 4.0](LICENSE-CONTENT).
+
+```jsonc
+{
+  "title": "Recent Advances in Augmented Reality",
+  "authors": [{ "family": "Azuma", "given": "R." }],
+  "year": 2001,
+  "type": "article",            // article, paper, chapter, book, report, other
+  "venue": "IEEE Computer Graphics and Applications",
+  "doi": "10.1109/38.963459",   // or "url" if there is no DOI
+
+  // Role in the review of the paper. Leave these out for new publications.
+  "corpus": "second-pass",      // first-pass, second-pass, glossary, background
+  "lineage": "system",          // historical, experience, system, consolidation, examination, metaverse, new-terms
+  "foundThrough": { "method": "backward-citation", "from": ["billinghurstSurveyAugmentedReality2015"] },
+
+  // The terms it defines, how, and which earlier definition it builds on.
+  "definitions": [
+    {
+      "term": "ar",             // file name in src/content/glossary/
+      "relations": ["adapted"], // independent, adapted, adopted, related, specialized, other
+      "buildsOn": [{ "term": "ar", "publication": "azumaSurveyAugmentedReality1997" }]
+    }
+  ],
+
+  // The publications on the map that it cites, and how we know.
+  "cites": [{ "publication": "azumaSurveyAugmentedReality1997", "evidence": "reference-list" }]
+}
+```
+
+`evidence` is one of:
+
+| Value | Meaning |
+|---|---|
+| `reference-list` | Found in the reference list the publisher deposited, and checked for the paper |
+| `checked-in-pdf` | Looked up in the publication itself |
+| `discussed-in-text` | Discussed in the text of the publication, but missing from its references |
+| `crossref` | Added automatically from Crossref, matched by DOI or exact title |
+
+The 162 citations among the 58 works discussed in the paper were checked one by one. They are a lower bound: some citations are certainly still missing.
+
+### Adding a publication
+
+1. Create `src/content/publications/<id>.json`. The id is up to you, for example `lastnameFirstWords2027` (letters, digits, and hyphens).
+2. Fill in the fields above and set `"addedAfterPaper": true`. The website then marks the publication with an asterisk, because it is not part of the published paper. Leave out `corpus`, `lineage`, and `foundThrough`.
+3. If it defines a term that is not in the glossary yet, add `src/content/glossary/<term>.json` with `"term"`, `"abbreviation"` (or `null`), and `"addedAfterPaper": true`.
+4. If other publications on the map cite it, add it to their `cites`.
+
+Do the same to add a definition to a publication that is already there, with `"addedAfterPaper": true` on that definition. The build stops with an explanation when an entry is incomplete or points to something that does not exist.
+
+### Updating citations
+
+```bash
+npm run data:citations            # add citation counts and missing citations from Crossref
+npm run data:citations -- --dry   # only show what would change
+```
+
+The script never changes or removes citations that are already recorded.
+
 ## How the site is built
 
-The site uses [Astro](https://astro.build), a static site generator. Every page is plain HTML; JavaScript is only loaded where a page needs it (the hero animation, glossary search, and later the term finder and the literature map). Styling is plain CSS in [`src/styles/global.css`](src/styles/global.css).
+The site uses [Astro](https://astro.build), a static site generator. Every page is plain HTML; JavaScript is only loaded where a page needs it (the hero animation, the glossary search, the literature map, and later the term finder). Styling is plain CSS in [`src/styles/global.css`](src/styles/global.css).
 
 ```
 src/pages/               one file per page; framework.mdx is Markdown with components
 src/pages/glossary/      glossary index and one generated page per term
-src/content/glossary/    one JSON file per glossary term
-src/content/publications/  one YAML file per publication (literature map)
+src/content/publications/  one JSON file per publication, the source of the map and the glossary
+src/content/glossary/    one JSON file per term with its name and abbreviation
 src/content.config.ts    schemas for both collections
 src/consts.ts            links and paper metadata (authors, DOI, BibTeX)
-src/data/                hero words, recommendations, outline of the framework
-scripts/                 extraction from the paper's LaTeX source
+src/data/                loads and checks the data; hero words, recommendations, outline of the framework
+src/scripts/             the interactive literature map
+scripts/                 import from the paper's LaTeX source, citation update
 ```
 
 ### Editing text
@@ -39,15 +101,15 @@ scripts/                 extraction from the paper's LaTeX source
 - **Overview page:** [`src/pages/index.astro`](src/pages/index.astro).
 - **Paper metadata, authors, DOI, BibTeX:** [`src/consts.ts`](src/consts.ts).
 
-### Updating the glossary from the paper source
+### Importing from the paper source
 
-The terms from the paper are generated from the LaTeX source:
+The entries from the paper are generated from its LaTeX source and a CSV file with the checked citations:
 
 ```bash
-python3 scripts/extract-glossary.py path/to/chapters/99_Glossary.tex path/to/references.bib
+npm run data:paper -- path/to/latex-folder path/to/citations.csv
 ```
 
-The script replaces all generated entries and keeps entries with `"addedAfterPaper": true`. Terms suggested after publication are added as new files with that flag.
+The import overwrites what comes from the paper. It keeps everything marked `"addedAfterPaper": true`, citations from Crossref, citation counts, and DOIs added by hand. After the paper is published, edit the JSON files directly instead.
 
 ### Running locally
 

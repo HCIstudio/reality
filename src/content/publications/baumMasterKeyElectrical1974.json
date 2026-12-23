@@ -1,0 +1,22 @@
+{
+  "title": "The Master Key; an Electrical Fairy Tale Founded upon the Mysteries of Electricity and the Optimism of Its Devotees",
+  "authors": [
+    {
+      "family": "Baum",
+      "given": "L. Frank"
+    }
+  ],
+  "year": 1901,
+  "type": "book",
+  "venue": "Hyperion Press",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "rauschnabelWhatXRFramework2022"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

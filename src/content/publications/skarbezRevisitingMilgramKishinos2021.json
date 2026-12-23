@@ -1,0 +1,98 @@
+{
+  "title": "Revisiting Milgram and Kishino's Reality-Virtuality Continuum",
+  "authors": [
+    {
+      "family": "Skarbez",
+      "given": "Richard"
+    },
+    {
+      "family": "Smith",
+      "given": "Missie"
+    },
+    {
+      "family": "Whitton",
+      "given": "Mary C."
+    }
+  ],
+  "year": 2021,
+  "type": "article",
+  "venue": "Frontiers in Virtual Reality",
+  "doi": "10.3389/frvir.2021.647997",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "rauschnabelWhatXRFramework2022",
+      "dwivediMetaverseHypeMultidisciplinary2022"
+    ]
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "slater2003note",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

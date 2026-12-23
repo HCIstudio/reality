@@ -1,0 +1,53 @@
+{
+  "title": "Reality-Based Interaction: A Framework for Post-WIMP Interfaces",
+  "authors": [
+    {
+      "family": "Jacob",
+      "given": "Robert J.K."
+    },
+    {
+      "family": "Shaer",
+      "given": "Orit"
+    },
+    {
+      "family": "Girouard",
+      "given": "Audrey"
+    },
+    {
+      "family": "Hirshfield",
+      "given": "Leanne M."
+    },
+    {
+      "family": "Horn",
+      "given": "Michael S."
+    },
+    {
+      "family": "Solovey",
+      "given": "Erin Treacy"
+    },
+    {
+      "family": "Zigelbaum",
+      "given": "Jamie"
+    }
+  ],
+  "year": 2008,
+  "type": "paper",
+  "venue": "Conference on Human Factors in Computing Systems - Proceedings",
+  "doi": "10.1145/1357054.1357089",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Spatial Augmented Reality on Person: Exploring the Most Personal Medium",
+  "authors": [
+    {
+      "family": "Johnson",
+      "given": "Adrian S."
+    },
+    {
+      "family": "Sun",
+      "given": "Yu"
+    }
+  ],
+  "year": 2013,
+  "type": "chapter",
+  "venue": "Virtual Augmented and Mixed Reality. Designing and Developing Augmented and Virtual Environments",
+  "doi": "10.1007/978-3-642-39405-8_20",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "sar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "sar",
+          "publication": "carmignianiAugmentedRealityTechnologies2011"
+        }
+      ]
+    },
+    {
+      "term": "sarp",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "sar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

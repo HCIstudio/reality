@@ -1,0 +1,28 @@
+{
+  "title": "Dual Reality: Merging the Real and Virtual",
+  "authors": [
+    {
+      "family": "Lifton",
+      "given": "Joshua"
+    },
+    {
+      "family": "Paradiso",
+      "given": "Joseph A."
+    }
+  ],
+  "year": 2010,
+  "type": "chapter",
+  "venue": "Facets of Virtual Environments",
+  "doi": "10.1007/978-3-642-11743-5_2",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "dual-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

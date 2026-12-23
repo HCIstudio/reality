@@ -1,0 +1,27 @@
+{
+  "title": "Mudding: Social Phenomena in Text-Based Virtual Realities",
+  "authors": [
+    {
+      "family": "Curtis",
+      "given": "Pavel"
+    }
+  ],
+  "year": 2014,
+  "type": "chapter",
+  "venue": "Culture of the Internet",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "text-based-virtual-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

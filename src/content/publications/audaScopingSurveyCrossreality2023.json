@@ -1,0 +1,73 @@
+{
+  "title": "A Scoping Survey on Cross-Reality Systems",
+  "authors": [
+    {
+      "family": "Auda",
+      "given": "Jonas"
+    },
+    {
+      "family": "Gruenefeld",
+      "given": "Uwe"
+    },
+    {
+      "family": "Faltaous",
+      "given": "Sarah"
+    },
+    {
+      "family": "Mayer",
+      "given": "Sven"
+    },
+    {
+      "family": "Schneegass",
+      "given": "Stefan"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "ACM Comput. Surv.",
+  "doi": "10.1145/3616536",
+  "corpus": "second-pass",
+  "lineage": "new-terms",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Cross Reality"
+  },
+  "definitions": [
+    {
+      "term": "actuality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "cross-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "actuality"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "A Head-Mounted Three Dimensional Display",
+  "authors": [
+    {
+      "family": "Sutherland",
+      "given": "Ivan E."
+    }
+  ],
+  "year": 1968,
+  "type": "paper",
+  "venue": "Proceedings of the December 9-11, 1968, Fall Joint Computer Conference, Part I",
+  "doi": "10.1145/1476589.1476686",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "billinghurstSurveyAugmentedReality2015",
+      "shermanUnderstandingVirtualReality2003"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Introduction to Augmented and Virtual Reality",
+  "authors": [
+    {
+      "family": "Caudell",
+      "given": "Thomas P."
+    }
+  ],
+  "year": 1995,
+  "type": "paper",
+  "venue": "Telemanipulator and Telepresence Technologies",
+  "doi": "10.1117/12.197320",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "azumaSurveyAugmentedReality1997"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

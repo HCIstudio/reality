@@ -1,0 +1,37 @@
+{
+  "title": "Mixed Reality: A Survey",
+  "authors": [
+    {
+      "family": "Costanza",
+      "given": "Enrico"
+    },
+    {
+      "family": "Kunz",
+      "given": "Andreas"
+    },
+    {
+      "family": "Fjeld",
+      "given": "Morten"
+    }
+  ],
+  "year": 2009,
+  "type": "chapter",
+  "venue": "Human Machine Interaction",
+  "doi": "10.1007/978-3-642-00437-7_3",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "mr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

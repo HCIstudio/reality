@@ -1,19 +1,4 @@
 {
   "term": "Ad-Blocked Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "katinsAdBlockedRealityEvaluating2025",
-      "sourceLabel": "Katins et al. (2025)",
-      "title": "Ad-Blocked Reality: Evaluating User Perceptions of Content Blocking Concepts Using Extended Reality",
-      "doi": "10.1145/3706598.3713230",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "dr"
-      ]
-    }
-  ],
-  "letter": "A"
+  "abbreviation": null
 }

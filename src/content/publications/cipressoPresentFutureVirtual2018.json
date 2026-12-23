@@ -1,0 +1,74 @@
+{
+  "title": "The Past, Present, and Future of Virtual and Augmented Reality Research: A Network and Cluster Analysis of the Literature",
+  "authors": [
+    {
+      "family": "Cipresso",
+      "given": "Pietro"
+    },
+    {
+      "family": "Giglioli",
+      "given": "Irene Alice Chicchi"
+    },
+    {
+      "family": "Raya",
+      "given": "Mariano Alcañiz"
+    },
+    {
+      "family": "Riva",
+      "given": "Giuseppe"
+    }
+  ],
+  "year": 2018,
+  "type": "article",
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2018.02086",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaRecentAdvancesAugmented2001"
+        }
+      ]
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "suhStateImmersiveTechnology2018"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    }
+  ]
+}

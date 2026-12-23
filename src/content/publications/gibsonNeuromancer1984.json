@@ -1,0 +1,24 @@
+{
+  "title": "Neuromancer",
+  "authors": [
+    {
+      "family": "Gibson",
+      "given": "William"
+    }
+  ],
+  "year": 1984,
+  "type": "book",
+  "venue": "Ace Books",
+  "corpus": "second-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "steuerDefiningVirtualReality1992",
+      "shermanUnderstandingVirtualReality2003",
+      "smartMetaverseRoadmapOverview2007"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

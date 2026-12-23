@@ -1,0 +1,91 @@
+{
+  "title": "CAVE2: A Hybrid Reality Environment for Immersive Simulation and Information Analysis",
+  "authors": [
+    {
+      "family": "Febretti",
+      "given": "Alessandro"
+    },
+    {
+      "family": "Nishimoto",
+      "given": "Arthur"
+    },
+    {
+      "family": "Thigpen",
+      "given": "Terrance"
+    },
+    {
+      "family": "Talandis",
+      "given": "Jonas"
+    },
+    {
+      "family": "Long",
+      "given": "Lance"
+    },
+    {
+      "family": "Pirtle",
+      "given": "J. D."
+    },
+    {
+      "family": "Peterka",
+      "given": "Tom"
+    },
+    {
+      "family": "Verlo",
+      "given": "Alan"
+    },
+    {
+      "family": "Brown",
+      "given": "Maxine"
+    },
+    {
+      "family": "Plepys",
+      "given": "Dana"
+    },
+    {
+      "family": "Sandin",
+      "given": "Dan"
+    },
+    {
+      "family": "Renambot",
+      "given": "Luc"
+    },
+    {
+      "family": "Johnson",
+      "given": "Andrew"
+    },
+    {
+      "family": "Leigh",
+      "given": "Jason"
+    }
+  ],
+  "year": 2013,
+  "type": "paper",
+  "venue": "IS&T/SPIE Electronic Imaging",
+  "doi": "10.1117/12.2005484",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "cave2",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "hre"
+        }
+      ]
+    },
+    {
+      "term": "hre",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "cave"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

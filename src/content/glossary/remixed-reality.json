@@ -1,19 +1,4 @@
 {
   "term": "Remixed Reality",
-  "abbreviation": "RR",
-  "definitions": [
-    {
-      "source": "lindlbauerRemixedRealityManipulating2018",
-      "sourceLabel": "Lindlbauer and Wilson (2018)",
-      "title": "Remixed Reality: Manipulating Space and Time in Augmented Reality",
-      "doi": "10.1145/3173574.3173703",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "mr"
-      ]
-    }
-  ],
-  "letter": "R"
+  "abbreviation": "RR"
 }

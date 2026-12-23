@@ -1,32 +1,4 @@
 {
   "term": "Hyper-Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "HyperReality",
-      "sourceLabel": "Matsuda (2019)",
-      "title": "Hyper-Reality",
-      "doi": null,
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "ar",
-        "vr"
-      ]
-    },
-    {
-      "source": "goepelHYPERREALITY",
-      "sourceLabel": "Goepel et al. (2023)",
-      "title": "TOWARDS HYPER-REALITY",
-      "doi": null,
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "hr"
-      ]
-    }
-  ],
-  "letter": "H"
+  "abbreviation": null
 }

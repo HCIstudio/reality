@@ -1,0 +1,28 @@
+{
+  "title": "Nomadic Virtual Reality: Exploring New Interaction Concepts for Mobile Virtual Reality Head-Mounted Displays",
+  "authors": [
+    {
+      "family": "Gugenheimer",
+      "given": "Jan"
+    }
+  ],
+  "year": 2016,
+  "type": "paper",
+  "venue": "Proceedings of the 29th Annual Symposium on User Interface Software and Technology",
+  "doi": "10.1145/2984751.2984783",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "nomadic-virtual-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

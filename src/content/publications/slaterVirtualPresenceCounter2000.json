@@ -1,0 +1,20 @@
+{
+  "title": "A Virtual Presence Counter",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    },
+    {
+      "family": "Steed",
+      "given": "Anthony"
+    }
+  ],
+  "year": 2000,
+  "type": "article",
+  "venue": "Presence: Teleoperators and Virtual Environments",
+  "doi": "10.1162/105474600566925",
+  "corpus": "background",
+  "definitions": [],
+  "cites": []
+}

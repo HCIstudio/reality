@@ -1,0 +1,35 @@
+{
+  "title": "Tangible Augmented Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Kato",
+      "given": "Hirokazu"
+    },
+    {
+      "family": "Poupyrev",
+      "given": "Ivan"
+    }
+  ],
+  "year": 2008,
+  "type": "article",
+  "venue": "Acm siggraph asia",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "tangible-augmented-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

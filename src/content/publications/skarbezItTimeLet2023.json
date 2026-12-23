@@ -1,0 +1,38 @@
+{
+  "title": "It Is Time to Let Go of 'Virtual Reality'",
+  "authors": [
+    {
+      "family": "Skarbez",
+      "given": "Rick"
+    },
+    {
+      "family": "Smith",
+      "given": "Missie"
+    },
+    {
+      "family": "Whitton",
+      "given": "Mary"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "Communications of the ACM",
+  "doi": "10.1145/3590959",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "Virtual Reality"
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list"
+    }
+  ]
+}

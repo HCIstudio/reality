@@ -1,0 +1,95 @@
+{
+  "title": "Augmented Reality: A Class of Displays on the Reality-Virtuality Continuum",
+  "authors": [
+    {
+      "family": "Milgram",
+      "given": "Paul"
+    },
+    {
+      "family": "Takemura",
+      "given": "Haruo"
+    },
+    {
+      "family": "Utsumi",
+      "given": "Akira"
+    },
+    {
+      "family": "Kishino",
+      "given": "Fumio"
+    }
+  ],
+  "year": 1994,
+  "type": "paper",
+  "venue": "Proceedings of SPIE - The International Society for Optical Engineering",
+  "corpus": "first-pass",
+  "lineage": "system",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    },
+    {
+      "term": "av",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr",
+          "publication": "milgramTaxonomyMixedReality1994"
+        }
+      ]
+    },
+    {
+      "term": "unmediated-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

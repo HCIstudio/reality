@@ -1,19 +1,4 @@
 {
   "term": "Annexing Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "hettiarachchiAnnexingRealityEnabling2016",
-      "sourceLabel": "Hettiarachchi and Wigdor (2016)",
-      "title": "Annexing Reality: Enabling Opportunistic Use of Everyday Objects as Tangible Proxies in Augmented Reality",
-      "doi": "10.1145/2858036.2858134",
-      "tags": [
-        "related"
-      ],
-      "parents": [
-        "substitutional-reality"
-      ]
-    }
-  ],
-  "letter": "A"
+  "abbreviation": null
 }

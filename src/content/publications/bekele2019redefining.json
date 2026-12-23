@@ -1,0 +1,48 @@
+{
+  "title": "Redefining Mixed Reality: User-Reality-Virtuality and Virtual Heritage Perspectives",
+  "authors": [
+    {
+      "family": "Bekele",
+      "given": "Mafkereseb Kassahun"
+    },
+    {
+      "family": "Champion",
+      "given": "Erik"
+    }
+  ],
+  "year": 2019,
+  "type": "paper",
+  "venue": "Intelligent & Informed—Proceedings of the 24th CAADRIA Conference",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "av",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "mr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "vr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

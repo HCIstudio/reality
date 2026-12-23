@@ -1,0 +1,48 @@
+{
+  "title": "Ad-Blocked Reality: Evaluating User Perceptions of Content Blocking Concepts Using Extended Reality",
+  "authors": [
+    {
+      "family": "Katins",
+      "given": "Christopher"
+    },
+    {
+      "family": "Strecker",
+      "given": "Jannis"
+    },
+    {
+      "family": "Hinrichs",
+      "given": "Jan"
+    },
+    {
+      "family": "Knierim",
+      "given": "Pascal"
+    },
+    {
+      "family": "Pfleging",
+      "given": "Bastian"
+    },
+    {
+      "family": "Kosch",
+      "given": "Thomas"
+    }
+  ],
+  "year": 2025,
+  "type": "paper",
+  "venue": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3706598.3713230",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "ad-blocked-reality",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

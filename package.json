@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "data:glossary": "python3 scripts/extract-glossary.py"
+    "data:paper": "python3 scripts/import-paper.py",
+    "data:citations": "node scripts/update-citations.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.2.0",
@@ -21,6 +22,16 @@
     "@fontsource/instrument-serif": "^5.3.1",
     "@fontsource/playfair-display": "^5.3.1",
     "@fontsource/space-grotesk": "^5.3.1",
-    "astro": "^7.5.2"
+    "astro": "^7.5.2",
+    "d3-drag": "^3.0.1",
+    "d3-force": "^3.0.1",
+    "d3-selection": "^3.0.1",
+    "d3-zoom": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/d3-drag": "^3.0.7",
+    "@types/d3-force": "^3.0.10",
+    "@types/d3-selection": "^3.0.14",
+    "@types/d3-zoom": "^3.0.9"
   }
 }

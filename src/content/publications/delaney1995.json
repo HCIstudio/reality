@@ -1,0 +1,27 @@
+{
+  "title": "Immersive Virtual Reality Technology",
+  "authors": [
+    {
+      "family": "Delaney",
+      "given": "Ben"
+    },
+    {
+      "family": "Biocca",
+      "given": "F"
+    }
+  ],
+  "year": 1995,
+  "type": "article",
+  "venue": "Communication in the age of virtual reality",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "immersive-virtual-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

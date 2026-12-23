@@ -1,0 +1,29 @@
+{
+  "title": "Synthetic Experience: A Proposed Taxonomy",
+  "authors": [
+    {
+      "family": "Robinett",
+      "given": "Warren"
+    }
+  ],
+  "year": 1992,
+  "type": "article",
+  "venue": "Presence: Teleoperators & Virtual Environments",
+  "doi": "10.1162/pres.1992.1.2.229",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "milgramTaxonomyMixedReality1994",
+      "azumaSurveyAugmentedReality1997"
+    ]
+  },
+  "definitions": [],
+  "cites": [
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

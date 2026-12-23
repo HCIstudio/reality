@@ -1,0 +1,40 @@
+{
+  "title": "ShareVR: Enabling Co-Located Experiences for Virtual Reality between HMD and Non-HMD Users",
+  "authors": [
+    {
+      "family": "Gugenheimer",
+      "given": "Jan"
+    },
+    {
+      "family": "Stemasov",
+      "given": "Evgeny"
+    },
+    {
+      "family": "Frommel",
+      "given": "Julian"
+    },
+    {
+      "family": "Rukzio",
+      "given": "Enrico"
+    }
+  ],
+  "year": 2017,
+  "type": "paper",
+  "venue": "Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3025453.3025683",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "sharevr",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

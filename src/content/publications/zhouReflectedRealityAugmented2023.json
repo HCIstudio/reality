@@ -1,0 +1,44 @@
+{
+  "title": "Reflected Reality: Augmented Reality through the Mirror",
+  "authors": [
+    {
+      "family": "Zhou",
+      "given": "Qiushi"
+    },
+    {
+      "family": "Syiem",
+      "given": "Brandon Victor"
+    },
+    {
+      "family": "Li",
+      "given": "Beier"
+    },
+    {
+      "family": "Goncalves",
+      "given": "Jorge"
+    },
+    {
+      "family": "Velloso",
+      "given": "Eduardo"
+    }
+  ],
+  "year": 2023,
+  "type": "article",
+  "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+  "doi": "10.1145/3631431",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "reflected-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

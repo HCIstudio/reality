@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { loadGlossary, doiUrl, termLabel } from "../../data/glossary";
+import { loadGlossary, termLabel } from "../../data/glossary";
 import { href, issues } from "../../consts";
 import HeaderPhoto from "../../components/HeaderPhoto.astro";
 
@@ -27,12 +27,12 @@ const { data } = term;
     <h2>Definitions</h2>
     <ol class="defs">
       {data.definitions.map((d) => {
-        const url = doiUrl(d.doi);
         const builtOn = d.parents.filter((p) => p !== term.id && byId.has(p)).map((p) => byId.get(p)!);
         return (
           <li>
             <p class="src">
-              {url ? <a href={url}>{d.sourceLabel ?? "Source"}</a> : <span>{d.sourceLabel ?? "Source to be added"}</span>}
+              {d.url ? <a href={d.url}>{d.sourceLabel}</a> : <span>{d.sourceLabel}</span>}
+              {d.addedAfterPaper && <span class="badge">Not in the paper</span>}
               <span class="tags">
                 {d.tags.map((tag) => <span class={`pill pill-${tag}`}>{tag}</span>)}
                 {builtOn.map((t) => (
@@ -41,11 +41,19 @@ const { data } = term;
                 ))}
               </span>
             </p>
-            {d.title && <p class="small muted title">{d.title}</p>}
+            {d.title && (
+              <p class="small muted title">
+                {d.title}. <a href={href(`literature/#${d.source}`)}>Show on the map</a>
+              </p>
+            )}
           </li>
         );
       })}
     </ol>
+
+    {data.definitions.filter((d) => d.source).length > 1 && (
+      <p class="small"><a href={href(`literature/?term=${term.id}`)}>Show all sources of this term on the literature map</a></p>
+    )}
 
     {(parents.get(term.id)!.length > 0 || children.get(term.id)!.length > 0) && (
       <>

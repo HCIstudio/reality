@@ -1,19 +1,4 @@
 {
   "term": "Blended Reality Space",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "hoshiDesigningBlendedReality2011",
-      "sourceLabel": "Hoshi et al. (2011)",
-      "title": "Designing Blended Reality Space: Conceptual Foundations and Applications",
-      "doi": "10.14236/ewic/HCI2011.50",
-      "tags": [
-        "specialized"
-      ],
-      "parents": [
-        "mr"
-      ]
-    }
-  ],
-  "letter": "B"
+  "abbreviation": null
 }

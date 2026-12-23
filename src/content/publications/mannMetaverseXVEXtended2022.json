@@ -1,0 +1,40 @@
+{
+  "title": "Beyond the Metaverse: XV (eXtended Meta/Uni/Verse)",
+  "authors": [
+    {
+      "family": "Mann",
+      "given": "Steve"
+    },
+    {
+      "family": "Yuan",
+      "given": "Yu"
+    },
+    {
+      "family": "Furness",
+      "given": "Tom"
+    },
+    {
+      "family": "Paradiso",
+      "given": "Joseph"
+    },
+    {
+      "family": "Coughlin",
+      "given": "Thomas"
+    }
+  ],
+  "year": 2022,
+  "type": "other",
+  "venue": "arXiv",
+  "doi": "10.48550/ARXIV.2212.07960",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "metaverse",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

@@ -1,21 +1,4 @@
 {
   "term": "Blended Spaces",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "benyon2012",
-      "sourceLabel": "Benyon (2012)",
-      "title": "Presence in Blended Spaces",
-      "doi": "10.1016/j.intcom.2012.04.005",
-      "tags": [
-        "adapted",
-        "related"
-      ],
-      "parents": [
-        "mr",
-        "blended-reality-space"
-      ]
-    }
-  ],
-  "letter": "B"
+  "abbreviation": null
 }

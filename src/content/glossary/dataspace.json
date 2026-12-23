@@ -1,19 +1,4 @@
 {
   "term": "Dataspace",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "cavallo2019",
-      "sourceLabel": "Cavallo et al. (2019)",
-      "title": "Dataspace: A Reconfigurable Hybrid Reality Environment for Collaborative Information Analysis",
-      "doi": "10.1109/VR.2019.8797733",
-      "tags": [
-        "adapted"
-      ],
-      "parents": [
-        "cave2"
-      ]
-    }
-  ],
-  "letter": "D"
+  "abbreviation": null
 }

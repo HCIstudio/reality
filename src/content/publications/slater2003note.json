@@ -1,0 +1,22 @@
+{
+  "title": "A Note on Presence Terminology",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    }
+  ],
+  "year": 2003,
+  "type": "article",
+  "venue": "Presence connect",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "bowmanVirtualRealityHow2007"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

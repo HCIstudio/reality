@@ -1,0 +1,57 @@
+{
+  "title": "A Framework for Immersive Virtual Environments (FIVE): Speculations on the Role of Presence in Virtual Environments",
+  "authors": [
+    {
+      "family": "Slater",
+      "given": "Mel"
+    },
+    {
+      "family": "Wilbur",
+      "given": "Sylvia"
+    }
+  ],
+  "year": 1997,
+  "type": "article",
+  "venue": "Presence: Teleoperators and Virtual Environments",
+  "doi": "10.1162/pres.1997.6.6.603",
+  "corpus": "second-pass",
+  "lineage": "experience",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "slater2003note"
+    ]
+  },
+  "definitions": [
+    {
+      "term": "vr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vr",
+          "publication": "steuerDefiningVirtualReality1992"
+        },
+        {
+          "term": "vr",
+          "publication": "slaterDepthPresenceVirtual1994"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "A Survey of Augmented Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Clark",
+      "given": "Adrian"
+    },
+    {
+      "family": "Lee",
+      "given": "Gun"
+    }
+  ],
+  "year": 2015,
+  "type": "article",
+  "venue": "Foundations and Trends in Human-Computer Interaction",
+  "doi": "10.1561/1100000049",
+  "corpus": "first-pass",
+  "lineage": "consolidation",
+  "foundThrough": {
+    "method": "scopus-query"
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaSurveyAugmentedReality1997"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "bimberSpatialAugmentedReality2005",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mannMediatedReality1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "rollandComparisonOpticalVideo1995",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "smartMetaverseRoadmapOverview2007",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Towards Understanding Diminished Reality",
+  "authors": [
+    {
+      "family": "Cheng",
+      "given": "Yi Fei"
+    },
+    {
+      "family": "Yin",
+      "given": "Hang"
+    },
+    {
+      "family": "Yan",
+      "given": "Yukang"
+    },
+    {
+      "family": "Gugenheimer",
+      "given": "Jan"
+    },
+    {
+      "family": "Lindlbauer",
+      "given": "David"
+    }
+  ],
+  "year": 2022,
+  "type": "paper",
+  "venue": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/3491102.3517452",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "dr",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

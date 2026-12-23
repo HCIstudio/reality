@@ -1,0 +1,35 @@
+{
+  "title": "Go Boldly!",
+  "authors": [
+    {
+      "family": "Farshid",
+      "given": "Mana"
+    },
+    {
+      "family": "Paschen",
+      "given": "Jeannette"
+    },
+    {
+      "family": "Eriksson",
+      "given": "Theresa"
+    },
+    {
+      "family": "Kietzmann",
+      "given": "Jan"
+    }
+  ],
+  "year": 2018,
+  "type": "article",
+  "venue": "Business Horizons",
+  "doi": "10.1016/j.bushor.2018.05.009",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "rauschnabelWhatXRFramework2022"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

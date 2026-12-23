@@ -1,17 +1,4 @@
 {
   "term": "Unmediated Reality",
-  "abbreviation": null,
-  "definitions": [
-    {
-      "source": "milgramAugmentedRealityClass1994",
-      "sourceLabel": "Milgram et al. (1994)",
-      "title": "Augmented Reality: A Class of Displays on the Reality-Virtuality Continuum",
-      "doi": null,
-      "tags": [
-        "independent"
-      ],
-      "parents": []
-    }
-  ],
-  "letter": "U"
+  "abbreviation": null
 }

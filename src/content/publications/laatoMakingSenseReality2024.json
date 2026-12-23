@@ -1,0 +1,88 @@
+{
+  "title": "Making Sense of Reality: A Mapping of Terminology Related to Virtual Reality, Augmented Reality, Mixed Reality, XR and the Metaverse",
+  "authors": [
+    {
+      "family": "Laato",
+      "given": "Samuli"
+    },
+    {
+      "family": "Xi",
+      "given": "Nannan"
+    },
+    {
+      "family": "Spors",
+      "given": "Velvet"
+    },
+    {
+      "family": "Thibault",
+      "given": "Mattia"
+    },
+    {
+      "family": "Hamari",
+      "given": "Juho"
+    }
+  ],
+  "year": 2024,
+  "type": "paper",
+  "venue": "Hawaii International Conference on System Sciences",
+  "doi": "10.24251/HICSS.2024.793",
+  "corpus": "second-pass",
+  "lineage": "examination",
+  "foundThrough": {
+    "method": "term-search",
+    "query": "* Reality"
+  },
+  "definitions": [
+    {
+      "term": "assisted-reality",
+      "relations": [
+        "other"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "digital-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    },
+    {
+      "term": "hybrid-reality",
+      "relations": [
+        "adopted"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": [
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "mystakidisMetaverse2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "zikerCrossRealityXR2021",
+      "evidence": "reference-list"
+    }
+  ]
+}

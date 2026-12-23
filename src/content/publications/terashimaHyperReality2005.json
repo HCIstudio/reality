@@ -1,0 +1,46 @@
+{
+  "title": "HyperReality",
+  "authors": [
+    {
+      "family": "Terashima",
+      "given": "Nobuyoshi"
+    },
+    {
+      "family": "Tiffin",
+      "given": "John"
+    }
+  ],
+  "year": 2005,
+  "type": "book",
+  "venue": "Routledge",
+  "doi": "10.4324/9780203996638",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "hr",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "physical-reality"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    },
+    {
+      "term": "hw",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "vw"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

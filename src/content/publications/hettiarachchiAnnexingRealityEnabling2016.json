@@ -1,0 +1,33 @@
+{
+  "title": "Annexing Reality: Enabling Opportunistic Use of Everyday Objects as Tangible Proxies in Augmented Reality",
+  "authors": [
+    {
+      "family": "Hettiarachchi",
+      "given": "Anuruddha"
+    },
+    {
+      "family": "Wigdor",
+      "given": "Daniel"
+    }
+  ],
+  "year": 2016,
+  "type": "paper",
+  "venue": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+  "doi": "10.1145/2858036.2858134",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "annexing-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "substitutional-reality",
+          "publication": "simeoneSubstitutionalRealityUsing2015"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

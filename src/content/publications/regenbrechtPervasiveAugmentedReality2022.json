@@ -1,0 +1,43 @@
+{
+  "title": "Pervasive Augmented Reality—Technology and Ethics",
+  "authors": [
+    {
+      "family": "Regenbrecht",
+      "given": "Holger"
+    },
+    {
+      "family": "Zwanenburg",
+      "given": "Sander"
+    },
+    {
+      "family": "Langlotz",
+      "given": "Tobias"
+    }
+  ],
+  "year": 2022,
+  "type": "article",
+  "venue": "IEEE Pervasive Computing",
+  "doi": "10.1109/MPRV.2022.3152993",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "cmr",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        }
+      ]
+    },
+    {
+      "term": "pervasive-augmented-reality",
+      "relations": [
+        "independent"
+      ],
+      "buildsOn": []
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,58 @@
+{
+  "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+  "authors": [
+    {
+      "family": "Cai",
+      "given": "Kunlin"
+    },
+    {
+      "family": "Zhang",
+      "given": "Jinghuai"
+    },
+    {
+      "family": "Li",
+      "given": "Ying"
+    },
+    {
+      "family": "Wang",
+      "given": "Zhiyuan"
+    },
+    {
+      "family": "Chen",
+      "given": "Xun"
+    },
+    {
+      "family": "Li",
+      "given": "Tianshi"
+    },
+    {
+      "family": "Tian",
+      "given": "Yuan"
+    }
+  ],
+  "year": 2025,
+  "type": "other",
+  "venue": "arXiv",
+  "doi": "10.48550/arXiv.2509.06368",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "extended-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar"
+        },
+        {
+          "term": "mr"
+        },
+        {
+          "term": "vr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

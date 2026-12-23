@@ -1,0 +1,30 @@
+{
+  "title": "Annotating the Real World with Knowledge-Based Graphics on a See-through Head-Mounted Display",
+  "authors": [
+    {
+      "family": "Feiner",
+      "given": "Steven"
+    },
+    {
+      "family": "MacIntyre",
+      "given": "Blair"
+    },
+    {
+      "family": "Seligmann",
+      "given": "Dorée"
+    }
+  ],
+  "year": 1992,
+  "type": "paper",
+  "venue": "Proceedings of the Conference on Graphics Interface '92",
+  "corpus": "second-pass",
+  "lineage": "historical",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "feinerKnowledgebasedAugmentedReality1993"
+    ]
+  },
+  "definitions": [],
+  "cites": []
+}

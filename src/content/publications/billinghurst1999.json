@@ -1,0 +1,31 @@
+{
+  "title": "Collaborative Mixed Reality",
+  "authors": [
+    {
+      "family": "Billinghurst",
+      "given": "Mark"
+    },
+    {
+      "family": "Kato",
+      "given": "Hirokazu"
+    }
+  ],
+  "year": 1999,
+  "type": "article",
+  "venue": "Proceedings of the First International Symposium on Mixed Reality",
+  "corpus": "glossary",
+  "definitions": [
+    {
+      "term": "collaborative-mixed-reality",
+      "relations": [
+        "specialized"
+      ],
+      "buildsOn": [
+        {
+          "term": "mr"
+        }
+      ]
+    }
+  ],
+  "cites": []
+}

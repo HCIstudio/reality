@@ -1,0 +1,91 @@
+{
+  "title": "Recent Advances in Augmented Reality",
+  "authors": [
+    {
+      "family": "Azuma",
+      "given": "R."
+    },
+    {
+      "family": "Baillot",
+      "given": "Y."
+    },
+    {
+      "family": "Behringer",
+      "given": "R."
+    },
+    {
+      "family": "Feiner",
+      "given": "S."
+    },
+    {
+      "family": "Julier",
+      "given": "S."
+    },
+    {
+      "family": "MacIntyre",
+      "given": "B."
+    }
+  ],
+  "year": 2001,
+  "type": "article",
+  "venue": "IEEE Computer Graphics and Applications",
+  "doi": "10.1109/38.963459",
+  "corpus": "second-pass",
+  "lineage": "system",
+  "foundThrough": {
+    "method": "backward-citation",
+    "from": [
+      "billinghurstSurveyAugmentedReality2015",
+      "cipressoPresentFutureVirtual2018",
+      "carmignianiAugmentedRealityTechnologies2011",
+      "rauschnabelWhatXRFramework2022"
+    ]
+  },
+  "definitions": [
+    {
+      "term": "ar",
+      "relations": [
+        "adapted"
+      ],
+      "buildsOn": [
+        {
+          "term": "ar",
+          "publication": "azumaSurveyAugmentedReality1997"
+        }
+      ]
+    },
+    {
+      "term": "mediated-reality",
+      "relations": [
+        "related"
+      ],
+      "buildsOn": [
+        {
+          "term": "dr"
+        }
+      ]
+    }
+  ],
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "brooksWhatsRealVirtual1999",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "reference-list"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "reference-list"
+    }
+  ]
+}
