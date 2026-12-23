@@ -46,5 +46,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "suhStateImmersiveTechnology2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 222,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

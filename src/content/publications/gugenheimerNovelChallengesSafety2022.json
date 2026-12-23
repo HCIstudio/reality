@@ -62,5 +62,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "gugenheimer2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2020",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 56,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -44,5 +44,39 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "grimshaw-aagaardLessismoreAuditoryStrategies2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hong2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "rauschnabelWhatXRFramework2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 22,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -9,6 +9,7 @@
   "year": 1991,
   "type": "article",
   "venue": "Scientific American",
+  "doi": "10.1038/scientificamerican0991-94",
   "corpus": "second-pass",
   "lineage": "historical",
   "foundThrough": {
@@ -19,5 +20,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 11392,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

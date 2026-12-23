@@ -32,5 +32,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "jacobRealityBasedInteractionFramework2008",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 17,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

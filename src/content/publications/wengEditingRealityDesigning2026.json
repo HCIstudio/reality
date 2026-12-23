@@ -52,5 +52,31 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "regenbrechtMixedVoxelReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "simeoneSubstitutionalRealityUsing2015",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 4,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

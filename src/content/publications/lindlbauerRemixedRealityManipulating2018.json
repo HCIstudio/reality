@@ -28,5 +28,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "billinghurstSurveyAugmentedReality2015",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 182,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -49,5 +49,27 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "bowmanVirtualRealityHow2007",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 31,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

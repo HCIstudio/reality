@@ -28,5 +28,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "curtisMuddingSocialPhenomena2014",
+      "evidence": "crossref"
+    }
+  ],
+  "citationCount": {
+    "count": 125,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

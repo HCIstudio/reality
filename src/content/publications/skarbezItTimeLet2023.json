@@ -34,5 +34,10 @@
       "publication": "skarbezRevisitingMilgramKishinos2021",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 15,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

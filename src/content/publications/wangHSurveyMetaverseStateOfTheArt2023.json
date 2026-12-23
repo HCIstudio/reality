@@ -48,5 +48,23 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mystakidisMetaverse2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "parkMetaverseTaxonomyComponents2022",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 1425,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

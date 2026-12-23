@@ -46,6 +46,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
       "publication": "steuerDefiningVirtualReality1992",
       "evidence": "reference-list"
     },
@@ -53,5 +57,10 @@
       "publication": "zeltzerAutonomyInteractionPresence1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 4367,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

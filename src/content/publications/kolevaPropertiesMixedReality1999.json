@@ -45,5 +45,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 35,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -35,5 +35,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "costanza2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 77,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -9,10 +9,16 @@
   "year": 2015,
   "type": "book",
   "venue": "Edinburgh University Press",
+  "doi": "10.1515/9780748692903",
   "corpus": "background",
   "definitions": [],
   "cites": [],
   "topics": [
     "philosophy"
-  ]
+  ],
+  "citationCount": {
+    "count": 322,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

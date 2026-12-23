@@ -13,6 +13,7 @@
   "year": 1995,
   "type": "article",
   "venue": "Communication in the age of virtual reality",
+  "openalex": "W1592262301",
   "corpus": "glossary",
   "definitions": [
     {
@@ -23,5 +24,10 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 498,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

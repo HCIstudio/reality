@@ -41,8 +41,20 @@
   ],
   "cites": [
     {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
       "publication": "billinghurstSurveyAugmentedReality2015",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "kolevaPropertiesMixedReality1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
@@ -51,6 +63,15 @@
     {
       "publication": "milgramTaxonomyMixedReality1994",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "regenbrechtMixedVoxelReality2017",
+      "evidence": "openalex"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 1143,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

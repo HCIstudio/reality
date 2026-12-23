@@ -54,5 +54,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 52,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -38,5 +38,31 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "starnerAugmentedRealityWearable1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 70,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

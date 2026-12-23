@@ -43,8 +43,17 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    },
+    {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 0,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

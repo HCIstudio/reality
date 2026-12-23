@@ -40,5 +40,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "bimberSpatialAugmentedReality2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 13,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

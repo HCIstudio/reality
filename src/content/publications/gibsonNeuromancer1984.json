@@ -9,6 +9,7 @@
   "year": 1984,
   "type": "book",
   "venue": "Ace Books",
+  "openalex": "W2261489811",
   "corpus": "second-pass",
   "lineage": "consolidation",
   "foundThrough": {
@@ -20,5 +21,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 288,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

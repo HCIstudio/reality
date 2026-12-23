@@ -233,7 +233,7 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   :root[data-theme="dark"] .literature-map .petals ellipse { opacity: 0.14; }
   .literature-map .petal-label { font: 600 var(--petal-size, 13px) var(--font-sans); fill: var(--text-muted); }
   .literature-map .petals.compact .petal-label { display: none; }
-  .literature-map .edge { fill: none; stroke: var(--edge); stroke-width: 1px; stroke-opacity: 0.2; transition: stroke-opacity 0.15s; }
+  .literature-map .edge { fill: none; stroke: var(--edge); stroke-width: 1px; stroke-opacity: 0.14; transition: stroke-opacity 0.15s; }
   .literature-map .edge.builds { stroke: var(--line-strong); stroke-opacity: 0.9; stroke-dasharray: 4 3; }
   .literature-map .edge.self { stroke: var(--line-strong); stroke-opacity: 0.16; }
   .literature-map .edge.hub { stroke: var(--line-strong); stroke-opacity: 0.45; }
@@ -246,6 +246,7 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   .literature-map .node .dot { stroke: var(--surface); stroke-width: 1.5px; }
   .literature-map .node:hover .hit, .literature-map .node.selected .hit { fill: none; stroke: var(--text); stroke-width: 1.5px; pointer-events: all; }
   .literature-map .node.dim { opacity: 0.15; }
+  .literature-map .node.unknown .dot { fill-opacity: 0.15; stroke: var(--text-muted); stroke-dasharray: 2 2; }
   .literature-map .node.self .dot { fill: var(--brand-button); }
   .literature-map .node.hub .dot { fill: var(--text); }
   .literature-map .added-ring { fill: none; stroke: var(--text-muted); stroke-dasharray: 2 2; }

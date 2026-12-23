@@ -33,5 +33,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "costanza2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "parveau3iVClassNewClassification2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 530,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

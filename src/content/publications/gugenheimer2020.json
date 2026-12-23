@@ -49,5 +49,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 37,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

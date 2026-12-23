@@ -37,5 +37,39 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "audaScopingSurveyCrossreality2023",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "laatoMakingSenseReality2024",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "skarbezRevisitingMilgramKishinos2021",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 14,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

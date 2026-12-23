@@ -42,5 +42,10 @@
       "publication": "slater2003note",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 1908,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

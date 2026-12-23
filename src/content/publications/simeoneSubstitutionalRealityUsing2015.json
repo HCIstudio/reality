@@ -35,5 +35,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "kanadeVirtualizedRealityConstructingJan-March1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suzukiSubstitutionalRealitySystem2012",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 459,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -31,5 +31,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "kruegerResponsiveEnvironments1977",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 350,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

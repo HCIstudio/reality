@@ -20,6 +20,7 @@ const publications = defineCollection({
     venue: z.string().optional(),
     doi: z.string().startsWith("10.").optional(),
     url: z.string().optional(),
+    openalex: z.string().regex(/^W\d+$/).optional(), // OpenAlex id, only needed for works without a DOI
     // How the publication relates to the paper's review.
     corpus: z.enum(["this-paper", "first-pass", "second-pass", "glossary", "background"]).optional(),
     lineage: z
@@ -54,7 +55,7 @@ const publications = defineCollection({
       .array(
         z.strictObject({
           publication: id,
-          evidence: z.enum(["reference-list", "checked-in-pdf", "discussed-in-text", "crossref"]),
+          evidence: z.enum(["reference-list", "checked-in-pdf", "discussed-in-text", "openalex", "crossref"]),
           note: z.string().optional(),
           chapters: z.array(z.string()).optional(), // this paper only: where it cites the work
           yardBuildsOnIt: z.boolean().optional(), // this paper only: compared with YARD in the appendix
@@ -62,6 +63,8 @@ const publications = defineCollection({
         })
       )
       .default([]),
+    // Checked and found to be wrong, so that the citation update does not add them again.
+    doesNotCite: z.array(id).optional(),
     citationCount: z.strictObject({ count: z.number().int(), source: z.string(), date }).optional(),
   }),
 });

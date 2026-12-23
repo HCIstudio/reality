@@ -9,6 +9,7 @@
   "year": 1992,
   "type": "article",
   "venue": "Presence Teleoperators Virtual Environ.",
+  "doi": "10.1162/pres.1992.1.1.120",
   "corpus": "second-pass",
   "lineage": "experience",
   "foundThrough": {
@@ -19,5 +20,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 1748,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -54,5 +54,10 @@
       "publication": "weiserComputer21St1991",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 508,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

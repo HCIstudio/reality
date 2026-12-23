@@ -61,8 +61,17 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
       "publication": "robinett1992synthetic",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 315,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

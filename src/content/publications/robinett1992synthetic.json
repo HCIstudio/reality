@@ -25,5 +25,10 @@
       "publication": "zeltzerAutonomyInteractionPresence1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 103,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

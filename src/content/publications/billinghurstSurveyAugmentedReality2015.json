@@ -98,5 +98,10 @@
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 2173,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -57,6 +57,7 @@ Every publication on the literature map is one JSON file in [`src/content/public
 | `reference-list` | Found in the reference list the publisher deposited, and checked for the paper |
 | `checked-in-pdf` | Looked up in the publication itself |
 | `discussed-in-text` | Discussed in the text of the publication, but missing from its references |
+| `openalex` | Added automatically from the references OpenAlex resolved |
 | `crossref` | Added automatically from Crossref, matched by DOI or exact title |
 
 The 162 citations among the 58 works discussed in the paper were checked one by one. They are a lower bound: some citations are certainly still missing.
@@ -73,11 +74,11 @@ Do the same to add a definition to a publication that is already there, with `"a
 ### Updating citations
 
 ```bash
-npm run data:citations            # add citation counts and missing citations from Crossref
+npm run data:citations            # add citation counts and missing citations from OpenAlex and Crossref
 npm run data:citations -- --dry   # only show what would change
 ```
 
-The script never changes or removes citations that are already recorded.
+The script never changes or removes citations that are already recorded. If it adds a wrong one, delete it and list the publication in `"doesNotCite"` of the citing work, so that it does not come back. Works without a DOI are looked up by their `"openalex"` id (such as `"W1593163947"`), if they have one.
 
 ## How the site is built
 
@@ -109,7 +110,7 @@ The entries from the paper are generated from its LaTeX source and a CSV file wi
 npm run data:paper -- path/to/latex-folder path/to/citations.csv
 ```
 
-The import overwrites what comes from the paper. It keeps everything marked `"addedAfterPaper": true`, citations from Crossref, citation counts, and DOIs added by hand. After the paper is published, edit the JSON files directly instead.
+The import overwrites what comes from the paper. It keeps everything marked `"addedAfterPaper": true`, citations from OpenAlex and Crossref, citation counts, and DOIs and OpenAlex ids added by hand. After the paper is published, edit the JSON files directly instead.
 
 ### Running locally
 

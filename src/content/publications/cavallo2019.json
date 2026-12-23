@@ -40,5 +40,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "febrettiCAVE2HybridReality2013",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 105,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

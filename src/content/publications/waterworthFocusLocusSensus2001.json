@@ -16,5 +16,15 @@
   "doi": "10.1089/109493101300117893",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 183,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -33,5 +33,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 130,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

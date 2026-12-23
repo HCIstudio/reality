@@ -24,5 +24,10 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 23,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -28,5 +28,31 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 319,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

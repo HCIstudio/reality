@@ -36,5 +36,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "billinghurst2002",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "bowmanVirtualRealityHow2007",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 385,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

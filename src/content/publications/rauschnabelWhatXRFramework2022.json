@@ -135,12 +135,20 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
       "publication": "milgramAugmentedRealityClass1994",
       "evidence": "reference-list"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "mutterleinThreePillarsVirtual2018",
+      "evidence": "openalex"
     },
     {
       "publication": "sheridan1992musings",
@@ -151,6 +159,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "openalex"
+    },
+    {
       "publication": "speicherWhatMixedReality2019",
       "evidence": "reference-list"
     },
@@ -158,5 +170,10 @@
       "publication": "steuerDefiningVirtualReality1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 1378,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

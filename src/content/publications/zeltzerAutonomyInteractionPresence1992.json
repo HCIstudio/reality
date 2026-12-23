@@ -19,5 +19,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 542,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -20,5 +20,19 @@
   "doi": "10.1186/s41074-017-0028-1",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 215,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

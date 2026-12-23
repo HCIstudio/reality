@@ -13,6 +13,7 @@
   "year": 1994,
   "type": "article",
   "venue": "IEICE Transactions on Information and Systems",
+  "openalex": "W1593163947",
   "corpus": "first-pass",
   "lineage": "system",
   "foundThrough": {
@@ -70,5 +71,10 @@
       "publication": "zeltzerAutonomyInteractionPresence1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 9433,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

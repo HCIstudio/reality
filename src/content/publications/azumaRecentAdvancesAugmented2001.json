@@ -72,6 +72,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
       "publication": "brooksWhatsRealVirtual1999",
       "evidence": "reference-list"
     },
@@ -87,5 +91,10 @@
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 5561,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -36,5 +36,31 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "dionisio3DVirtualWorlds2013",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "ratcliffeExtendedRealityXR2021",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 7,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

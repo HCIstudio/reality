@@ -45,5 +45,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "grubert2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 292,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

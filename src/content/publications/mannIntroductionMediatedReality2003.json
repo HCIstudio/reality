@@ -16,5 +16,10 @@
   "doi": "10.1207/S15327590IJHC1502_1",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 35,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -17,6 +17,7 @@
   "year": 2008,
   "type": "article",
   "venue": "Acm siggraph asia",
+  "doi": "10.1145/1508044.1508051",
   "corpus": "glossary",
   "definitions": [
     {
@@ -31,5 +32,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "weiserComputer21St1991",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 171,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

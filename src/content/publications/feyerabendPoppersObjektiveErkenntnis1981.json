@@ -15,5 +15,10 @@
   "cites": [],
   "topics": [
     "philosophy"
-  ]
+  ],
+  "citationCount": {
+    "count": 1,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

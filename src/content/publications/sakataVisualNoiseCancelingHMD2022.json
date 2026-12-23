@@ -31,5 +31,15 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 5,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -217,7 +217,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
         if (mode === "author" && its.length < 2) continue;
         const hub = nodeFor(`${mode}:${key}`, () => ({
           kind: "hub", hub: key, r: 4,
-          label: mode === "author" ? key : data.terms[key].name.length > 32 && data.terms[key].short || data.terms[key].name,
+          label: mode === "author" ? key : data.terms[key].name.length > 32 && data.terms[key].short.length > 1 ? data.terms[key].short : data.terms[key].name,
         }));
         hub.r = 3 + 1.5 * Math.sqrt(its.length);
         hubs.push(hub);
@@ -256,7 +256,8 @@ export function literatureMap(root: HTMLElement, data: MapData) {
       placeLabels();
     }
     const shown = list.length;
-    status.textContent = `${shown} of ${data.works.length - 1} publications`;
+    const unknown = sizeBy.value === "overall" ? list.filter((n) => n.work!.citations === null).length : 0;
+    status.textContent = `${shown} of ${data.works.length - 1} publications${unknown ? `, ${unknown} without a citation count (hollow)` : ""}`;
     drawLegend();
   }
 
@@ -283,6 +284,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
     const colors = new Map(categories().map((c) => [c.id, c.color]));
     for (const n of nodes) {
       const g = svg("g", { class: `node ${n.kind}`, "data-id": n.id });
+      if (n.kind === "work" && sizeBy.value === "overall" && n.work!.citations === null) g.classList.add("unknown");
       n.el = layers.nodes.appendChild(g);
       g.append(svg("circle", { r: Math.max(n.r + 3, 12), class: "hit" }));
       if (n.kind === "work") {
@@ -538,6 +540,7 @@ export function literatureMap(root: HTMLElement, data: MapData) {
     }
     parts.push(html("h3", "Citations"));
     if (w.citations !== null) parts.push(html("p", `Cited ${w.citations.toLocaleString("en-US")} times overall${w.citationsNote ? ` (${w.citationsNote})` : ""}`));
+    else if (w.id !== data.self) parts.push(html("p", "No overall citation count available", "muted"));
     const list = html("div", "", "lists");
     if (citedBy.get(id)!.length) list.append(workList("Cited on this map by", citedBy.get(id)!));
     if (cites.get(id)!.length) list.append(workList(w.id === data.self ? "Cites" : "Cites on this map", cites.get(id)!));

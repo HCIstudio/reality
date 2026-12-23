@@ -44,5 +44,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "mannMetaverseXVEXtended2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 37,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

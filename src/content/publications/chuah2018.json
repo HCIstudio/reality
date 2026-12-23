@@ -37,5 +37,23 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "suhStateImmersiveTechnology2018",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 178,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

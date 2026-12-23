@@ -29,5 +29,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 3230,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

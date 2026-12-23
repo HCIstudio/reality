@@ -12,5 +12,35 @@
   "doi": "10.1098/rstb.2009.0138",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "brooksWhatsRealVirtual1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 3720,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

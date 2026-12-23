@@ -30,8 +30,20 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "kruegerVIDEOPLACEanArtificialReality1985",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "crossref"
+    },
+    {
       "publication": "milgramAugmentedRealityClass1994",
       "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "openalex"
     },
     {
       "publication": "speicherWhatMixedReality2019",
@@ -41,5 +53,10 @@
       "publication": "stephensonSnowCrash1992",
       "evidence": "checked-in-pdf"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 3043,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

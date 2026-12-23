@@ -13,10 +13,16 @@
   "year": 1919,
   "type": "book",
   "venue": "F. Meiner",
+  "doi": "10.1515/9783112332047",
   "corpus": "background",
   "definitions": [],
   "cites": [],
   "topics": [
     "philosophy"
-  ]
+  ],
+  "citationCount": {
+    "count": 40,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

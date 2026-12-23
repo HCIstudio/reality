@@ -20,6 +20,7 @@
   ],
   "year": 2023,
   "type": "article",
+  "doi": "10.52842/conf.caadria.2023.1.383",
   "corpus": "glossary",
   "definitions": [
     {
@@ -34,5 +35,10 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 6,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

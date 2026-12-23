@@ -24,5 +24,19 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 78,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

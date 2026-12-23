@@ -251,8 +251,17 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "wangHSurveyMetaverseStateOfTheArt2023",
+      "evidence": "openalex"
+    },
+    {
       "publication": "wangSurveyMetaverseFundamentals2023",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 4102,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

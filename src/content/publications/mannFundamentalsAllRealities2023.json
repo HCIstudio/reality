@@ -58,5 +58,31 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "paradisoGuestEditorsIntroduction2009",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "robinett1992synthetic",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 25,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

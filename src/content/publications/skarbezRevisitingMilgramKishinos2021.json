@@ -71,6 +71,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "kolevaPropertiesMixedReality1999",
+      "evidence": "openalex"
+    },
+    {
       "publication": "mannAllRealityVirtual2018",
       "evidence": "reference-list"
     },
@@ -87,6 +91,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    },
+    {
       "publication": "speicherWhatMixedReality2019",
       "evidence": "reference-list"
     },
@@ -94,5 +102,10 @@
       "publication": "steuerDefiningVirtualReality1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 693,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

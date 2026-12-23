@@ -12,5 +12,23 @@
   "doi": "10.1109/CT.1997.617676",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "zeltzerAutonomyInteractionPresence1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 116,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

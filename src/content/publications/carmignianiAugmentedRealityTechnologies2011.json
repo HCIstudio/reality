@@ -74,5 +74,10 @@
       "publication": "milgramTaxonomyMixedReality1994",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 2218,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

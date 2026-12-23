@@ -9,10 +9,16 @@
   "year": 1969,
   "type": "book",
   "venue": "East-West Center Press",
+  "doi": "10.1515/9780824841690",
   "corpus": "background",
   "definitions": [],
   "cites": [],
   "topics": [
     "philosophy"
-  ]
+  ],
+  "citationCount": {
+    "count": 220,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

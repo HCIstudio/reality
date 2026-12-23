@@ -28,5 +28,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "hoshiDesigningBlendedReality2011",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 109,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

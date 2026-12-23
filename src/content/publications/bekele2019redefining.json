@@ -13,6 +13,7 @@
   "year": 2019,
   "type": "paper",
   "venue": "Intelligent & Informed—Proceedings of the 24th CAADRIA Conference",
+  "doi": "10.52842/conf.caadria.2019.2.675",
   "corpus": "glossary",
   "definitions": [
     {
@@ -44,5 +45,39 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "azumaSurveyAugmentedReality1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "carmignianiAugmentedRealityTechnologies2011",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 42,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

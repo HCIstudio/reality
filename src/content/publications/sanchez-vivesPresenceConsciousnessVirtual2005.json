@@ -36,5 +36,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterVirtualPresenceCounter2000",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 2371,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

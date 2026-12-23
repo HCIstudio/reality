@@ -36,5 +36,27 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "lindlbauerRemixedRealityManipulating2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mann2002mediated",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "mannAllRealityVirtual2018",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 120,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

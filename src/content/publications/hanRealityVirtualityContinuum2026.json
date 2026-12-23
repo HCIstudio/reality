@@ -35,12 +35,20 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "bekele2019redefining",
+      "evidence": "openalex"
+    },
+    {
       "publication": "feinerKnowledgebasedAugmentedReality1993",
       "evidence": "reference-list"
     },
     {
       "publication": "mann2002mediated",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "mannEXtendedMetauniomniVerseXV2024",
+      "evidence": "openalex"
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
@@ -67,6 +75,10 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
+    },
+    {
       "publication": "speicherWhatMixedReality2019",
       "evidence": "reference-list"
     },
@@ -78,5 +90,10 @@
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 10,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

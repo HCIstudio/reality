@@ -45,5 +45,10 @@
       "buildsOn": []
     }
   ],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 156,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

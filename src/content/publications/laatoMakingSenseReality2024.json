@@ -57,12 +57,24 @@
   ],
   "cites": [
     {
+      "publication": "benyon2012",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "mannFundamentalsAllRealities2023",
+      "evidence": "openalex"
+    },
+    {
       "publication": "milgramAugmentedRealityClass1994",
       "evidence": "reference-list"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
     },
     {
       "publication": "mystakidisMetaverse2022",
@@ -84,5 +96,10 @@
       "publication": "zikerCrossRealityXR2021",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 38,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

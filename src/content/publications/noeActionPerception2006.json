@@ -9,10 +9,16 @@
   "year": 2006,
   "type": "book",
   "venue": "MIT Press",
+  "openalex": "W1632686212",
   "corpus": "background",
   "definitions": [],
   "cites": [],
   "topics": [
     "philosophy"
-  ]
+  ],
+  "citationCount": {
+    "count": 608,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -25,5 +25,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "delaney1995",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 344,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

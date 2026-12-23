@@ -45,5 +45,23 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slater2003note",
+      "evidence": "crossref"
+    }
+  ],
+  "citationCount": {
+    "count": 7,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

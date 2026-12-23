@@ -37,5 +37,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "cheng2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "moriSurveyDiminishedReality2017",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "regenbrechtPervasiveAugmentedReality2022",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "sakataVisualNoiseCancelingHMD2022",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 21,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -75,5 +75,10 @@
       "publication": "mannAllRealityVirtual2018",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 119,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

@@ -16,5 +16,10 @@
   "doi": "10.2478/disp-2019-0004",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 85,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

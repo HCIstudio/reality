@@ -33,5 +33,31 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "billinghurst1999",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "madaryRecommendationsGoodScientific2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 75,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

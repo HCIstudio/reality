@@ -16,5 +16,23 @@
   "doi": "10.1162/105474600566925",
   "corpus": "background",
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "sheridan1992musings",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterDepthPresenceVirtual1994",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterFrameworkImmersiveVirtual1997",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 926,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

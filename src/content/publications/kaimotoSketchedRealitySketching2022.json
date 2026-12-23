@@ -52,5 +52,19 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "cavallo2019",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "gugenheimer2017",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 64,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

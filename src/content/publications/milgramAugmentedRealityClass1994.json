@@ -21,6 +21,7 @@
   "year": 1994,
   "type": "paper",
   "venue": "Proceedings of SPIE - The International Society for Optical Engineering",
+  "doi": "10.1117/12.197321",
   "corpus": "first-pass",
   "lineage": "system",
   "foundThrough": {
@@ -91,5 +92,10 @@
       "publication": "zeltzerAutonomyInteractionPresence1992",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 4021,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

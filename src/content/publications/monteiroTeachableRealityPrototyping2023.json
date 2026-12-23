@@ -40,5 +40,27 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "billinghurst2008",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "hettiarachchiAnnexingRealityEnabling2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "ishiiTangibleBitsSeamless1997",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "kaimotoSketchedRealitySketching2022",
+      "evidence": "openalex"
+    }
+  ],
+  "citationCount": {
+    "count": 87,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

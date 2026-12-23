@@ -63,12 +63,33 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "kruegerVIDEOPLACEanArtificialReality1985",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "lombardHeartItAll2006",
+      "evidence": "openalex"
+    },
+    {
       "publication": "milgramTaxonomyMixedReality1994",
       "evidence": "reference-list"
+    },
+    {
+      "publication": "slaterEnhancingOurLives2016",
+      "evidence": "openalex"
+    },
+    {
+      "publication": "slaterPlaceIllusionPlausibility2009",
+      "evidence": "openalex"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
-  ]
+  ],
+  "citationCount": {
+    "count": 1606,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }

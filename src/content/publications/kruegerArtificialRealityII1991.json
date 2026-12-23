@@ -9,7 +9,13 @@
   "year": 1991,
   "type": "book",
   "venue": "Addison-Wesley",
+  "openalex": "W137024741",
   "corpus": "glossary",
   "definitions": [],
-  "cites": []
+  "cites": [],
+  "citationCount": {
+    "count": 140,
+    "source": "OpenAlex",
+    "date": "2026-12-23"
+  }
 }
