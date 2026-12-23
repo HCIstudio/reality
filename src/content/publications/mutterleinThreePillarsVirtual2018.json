@@ -29,15 +29,15 @@
   "cites": [
     {
       "publication": "delaney1995",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "slaterFrameworkImmersiveVirtual1997",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "steuerDefiningVirtualReality1992",
-      "evidence": "openalex"
+      "evidence": "checked-in-pdf"
     }
   ],
   "citationCount": {

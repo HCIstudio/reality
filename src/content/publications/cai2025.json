@@ -55,5 +55,22 @@
       ]
     }
   ],
-  "cites": []
+  "cites": [
+    {
+      "publication": "deguzmanSecurityPrivacyApproaches2020",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "gugenheimerNovelChallengesSafety2022",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "plopskiEyeExtendedReality2023",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "speicherWhatMixedReality2019",
+      "evidence": "checked-in-pdf"
+    }
+  ]
 }
