@@ -44,19 +44,19 @@
   "cites": [
     {
       "publication": "billinghurst2008",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "hettiarachchiAnnexingRealityEnabling2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "ishiiTangibleBitsSeamless1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "kaimotoSketchedRealitySketching2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

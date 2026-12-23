@@ -83,19 +83,19 @@
     },
     {
       "publication": "sheridan1992musings",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterVirtualPresenceCounter2000",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "steuerDefiningVirtualReality1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "zeltzerAutonomyInteractionPresence1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -52,20 +52,24 @@
   ],
   "cites": [
     {
+      "publication": "HyperReality",
+      "evidence": "crossref"
+    },
+    {
       "publication": "lindlbauerRemixedRealityManipulating2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "madaryRecommendationsGoodScientific2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "speicherWhatMixedReality2019",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

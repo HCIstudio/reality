@@ -32,11 +32,11 @@
   "cites": [
     {
       "publication": "azumaRecentAdvancesAugmented2001",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "ishiiTangibleBitsSeamless1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

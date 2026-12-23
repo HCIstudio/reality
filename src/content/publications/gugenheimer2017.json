@@ -40,19 +40,19 @@
   "cites": [
     {
       "publication": "billinghurst2002",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "bowmanVirtualRealityHow2007",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "gugenheimer2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterDepthPresenceVirtual1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -33,15 +33,15 @@
   "cites": [
     {
       "publication": "ishiiTangibleBitsSeamless1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "simeoneSubstitutionalRealityUsing2015",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

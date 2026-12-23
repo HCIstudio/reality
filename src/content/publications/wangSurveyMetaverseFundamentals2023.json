@@ -76,11 +76,10 @@
     {
       "publication": "parkMetaverseTaxonomyComponents2022",
       "evidence": "reference-list"
-    },
-    {
-      "publication": "wangHSurveyMetaverseStateOfTheArt2023",
-      "evidence": "openalex"
     }
+  ],
+  "doesNotCite": [
+    "wangHSurveyMetaverseStateOfTheArt2023"
   ],
   "citationCount": {
     "count": 2008,

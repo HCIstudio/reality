@@ -41,64 +41,72 @@
   ],
   "cites": [
     {
+      "publication": "HyperReality",
+      "evidence": "crossref"
+    },
+    {
       "publication": "chalmersRealityVirtualWorlds2023",
       "evidence": "crossref"
     },
     {
       "publication": "deguzmanSecurityPrivacyApproaches2020",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "grubert2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "gugenheimer2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "lindlbauerRemixedRealityManipulating2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mcdonnell2019",
-      "evidence": "openalex"
+      "evidence": "crossref"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "rauschnabelWhatXRFramework2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "regenbrechtPervasiveAugmentedReality2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "simeoneSubstitutionalRealityUsing2015",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "skarbezItTimeLet2023",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "skarbezRevisitingMilgramKishinos2021",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "speicherWhatMixedReality2019",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "weiserComputer21St1991",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "yangAudioAugmentedReality2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "doesNotCite": [

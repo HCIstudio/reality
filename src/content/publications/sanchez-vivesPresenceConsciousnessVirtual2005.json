@@ -39,21 +39,24 @@
   ],
   "cites": [
     {
-      "publication": "sheridan1992musings",
-      "evidence": "openalex"
+      "publication": "cruz-neira1993",
+      "evidence": "crossref"
     },
     {
-      "publication": "slaterDepthPresenceVirtual1994",
-      "evidence": "openalex"
+      "publication": "sheridan1992musings",
+      "evidence": "crossref"
     },
     {
       "publication": "slaterFrameworkImmersiveVirtual1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterVirtualPresenceCounter2000",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
+  ],
+  "doesNotCite": [
+    "slaterDepthPresenceVirtual1994"
   ],
   "citationCount": {
     "count": 2371,

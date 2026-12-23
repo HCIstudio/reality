@@ -41,11 +41,11 @@
   "cites": [
     {
       "publication": "audaScopingSurveyCrossreality2023",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "laatoMakingSenseReality2024",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mann2002mediated",
@@ -53,19 +53,19 @@
     },
     {
       "publication": "mannAllRealityVirtual2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "moriSurveyDiminishedReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "skarbezRevisitingMilgramKishinos2021",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

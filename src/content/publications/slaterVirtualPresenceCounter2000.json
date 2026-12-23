@@ -19,15 +19,15 @@
   "cites": [
     {
       "publication": "sheridan1992musings",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterDepthPresenceVirtual1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterFrameworkImmersiveVirtual1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -36,27 +36,31 @@
   "cites": [
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
+    },
+    {
+      "publication": "billinghurstSurveyAugmentedReality2015",
+      "evidence": "crossref"
     },
     {
       "publication": "caudellAugmentedRealityApplication1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "feinerKnowledgebasedAugmentedReality1993",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "kruegerResponsiveEnvironments1977",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mannIntroductionMediatedReality2003",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

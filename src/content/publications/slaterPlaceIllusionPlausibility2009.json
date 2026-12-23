@@ -15,7 +15,7 @@
   "cites": [
     {
       "publication": "brooksWhatsRealVirtual1999",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "cruz-neira1993",
@@ -31,23 +31,23 @@
     },
     {
       "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sheridan1992musings",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterDepthPresenceVirtual1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterFrameworkImmersiveVirtual1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterVirtualPresenceCounter2000",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

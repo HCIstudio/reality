@@ -62,7 +62,7 @@
   "cites": [
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mann2002mediated",
@@ -70,15 +70,15 @@
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "paradisoGuestEditorsIntroduction2009",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "robinett1992synthetic",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

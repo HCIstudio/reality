@@ -41,19 +41,19 @@
   "cites": [
     {
       "publication": "cheng2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "moriSurveyDiminishedReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "regenbrechtPervasiveAugmentedReality2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sakataVisualNoiseCancelingHMD2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

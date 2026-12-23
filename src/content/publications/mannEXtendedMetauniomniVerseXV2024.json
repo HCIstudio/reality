@@ -47,13 +47,12 @@
   ],
   "cites": [
     {
-      "publication": "mannMetaverseXVEXtended2022",
-      "evidence": "openalex"
-    },
-    {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
+  ],
+  "doesNotCite": [
+    "mannMetaverseXVEXtended2022"
   ],
   "citationCount": {
     "count": 37,

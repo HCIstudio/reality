@@ -49,7 +49,7 @@
   "cites": [
     {
       "publication": "cheng2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "merleau-pontyPhenomenologyPerception2012",
@@ -61,7 +61,7 @@
     },
     {
       "publication": "moriSurveyDiminishedReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slater2003note",

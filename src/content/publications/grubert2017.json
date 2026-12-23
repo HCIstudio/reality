@@ -40,27 +40,27 @@
   "cites": [
     {
       "publication": "azumaRecentAdvancesAugmented2001",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "billinghurstSurveyAugmentedReality2015",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "caudellAugmentedRealityApplication1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "starnerAugmentedRealityWearable1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

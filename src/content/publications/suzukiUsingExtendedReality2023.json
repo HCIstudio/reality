@@ -53,19 +53,27 @@
   "cites": [
     {
       "publication": "bowmanVirtualRealityHow2007",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "lombardHeartItAll2006",
       "evidence": "crossref"
     },
     {
+      "publication": "noeActionPerception2006",
+      "evidence": "crossref"
+    },
+    {
       "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
-      "evidence": "openalex"
+      "evidence": "crossref"
+    },
+    {
+      "publication": "steuerDefiningVirtualReality1992",
+      "evidence": "crossref"
     },
     {
       "publication": "suzukiSubstitutionalRealitySystem2012",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

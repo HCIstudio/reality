@@ -40,7 +40,7 @@
   "cites": [
     {
       "publication": "lindlbauerRemixedRealityManipulating2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mann2002mediated",
@@ -48,11 +48,11 @@
     },
     {
       "publication": "mannAllRealityVirtual2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "moriSurveyDiminishedReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

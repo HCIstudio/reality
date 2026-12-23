@@ -37,23 +37,23 @@
   "cites": [
     {
       "publication": "billinghurst1999",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "deguzmanSecurityPrivacyApproaches2020",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "madaryRecommendationsGoodScientific2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "steuerDefiningVirtualReality1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

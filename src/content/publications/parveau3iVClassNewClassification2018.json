@@ -42,23 +42,23 @@
   "cites": [
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "billinghurst1999",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "starnerAugmentedRealityWearable1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

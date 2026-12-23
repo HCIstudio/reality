@@ -32,15 +32,19 @@
   "cites": [
     {
       "publication": "billinghurstSurveyAugmentedReality2015",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "hettiarachchiAnnexingRealityEnabling2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
+    },
+    {
+      "publication": "liftonDualRealityMerging2010",
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

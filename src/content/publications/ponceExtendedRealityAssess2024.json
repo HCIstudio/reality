@@ -36,36 +36,35 @@
   "cites": [
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
-    },
-    {
-      "publication": "kolevaPropertiesMixedReality1999",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mannAllRealityVirtual2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "parveau3iVClassNewClassification2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "skarbezRevisitingMilgramKishinos2021",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterDepthPresenceVirtual1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "speicherWhatMixedReality2019",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
+  ],
+  "doesNotCite": [
+    "kolevaPropertiesMixedReality1999"
   ],
   "citationCount": {
     "count": 10,

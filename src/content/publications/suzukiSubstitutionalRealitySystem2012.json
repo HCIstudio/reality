@@ -39,15 +39,15 @@
   "cites": [
     {
       "publication": "costanza2009",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sanchez-vivesPresenceConsciousnessVirtual2005",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterPlaceIllusionPlausibility2009",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

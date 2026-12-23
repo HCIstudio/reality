@@ -32,15 +32,15 @@
   "cites": [
     {
       "publication": "hoshiDesigningBlendedReality2011",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "lombardHeartItAll2006",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -66,11 +66,11 @@
   "cites": [
     {
       "publication": "gugenheimer2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "gugenheimer2020",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

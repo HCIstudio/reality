@@ -52,15 +52,15 @@
   "cites": [
     {
       "publication": "dionisio3DVirtualWorlds2013",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "mystakidisMetaverse2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "parkMetaverseTaxonomyComponents2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

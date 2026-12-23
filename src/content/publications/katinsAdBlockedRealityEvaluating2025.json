@@ -48,31 +48,31 @@
   "cites": [
     {
       "publication": "cheng2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "grimshaw-aagaardLessismoreAuditoryStrategies2024",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "hong2024",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "moriSurveyDiminishedReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "rauschnabelWhatXRFramework2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "skarbezRevisitingMilgramKishinos2021",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

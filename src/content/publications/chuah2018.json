@@ -41,15 +41,15 @@
   "cites": [
     {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterVirtualPresenceCounter2000",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "suhStateImmersiveTechnology2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

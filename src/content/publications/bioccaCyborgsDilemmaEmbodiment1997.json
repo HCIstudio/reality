@@ -19,7 +19,7 @@
     },
     {
       "publication": "lombardHeartItAll2006",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "minsky1980telepresence",
@@ -27,7 +27,7 @@
     },
     {
       "publication": "sheridan1992musings",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "steuerDefiningVirtualReality1992",
@@ -36,7 +36,7 @@
     },
     {
       "publication": "zeltzerAutonomyInteractionPresence1992",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

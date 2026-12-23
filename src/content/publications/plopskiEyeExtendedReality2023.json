@@ -49,15 +49,15 @@
   "cites": [
     {
       "publication": "grubert2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramAugmentedRealityClass1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -56,23 +56,23 @@
   "cites": [
     {
       "publication": "cheng2022",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "hettiarachchiAnnexingRealityEnabling2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "lindlbauerRemixedRealityManipulating2018",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "regenbrechtMixedVoxelReality2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "simeoneSubstitutionalRealityUsing2015",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

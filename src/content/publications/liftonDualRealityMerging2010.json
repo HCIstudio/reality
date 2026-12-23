@@ -28,11 +28,11 @@
   "cites": [
     {
       "publication": "feinerKnowledgebasedAugmentedReality1993",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

@@ -37,19 +37,19 @@
   "cites": [
     {
       "publication": "azumaRecentAdvancesAugmented2001",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "feinerKnowledgebasedAugmentedReality1993",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

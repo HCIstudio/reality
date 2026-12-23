@@ -33,15 +33,15 @@
   "cites": [
     {
       "publication": "azumaSurveyAugmentedReality1997",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "suzukiSubstitutionalRealitySystem2012",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

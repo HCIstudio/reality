@@ -59,16 +59,20 @@
       "evidence": "reference-list"
     },
     {
+      "publication": "bioccaCyborgsDilemmaEmbodiment1997",
+      "evidence": "crossref"
+    },
+    {
       "publication": "carmignianiAugmentedRealityTechnologies2011",
       "evidence": "reference-list"
     },
     {
       "publication": "kruegerVIDEOPLACEanArtificialReality1985",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "lombardHeartItAll2006",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
@@ -76,11 +80,11 @@
     },
     {
       "publication": "slaterEnhancingOurLives2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "slaterPlaceIllusionPlausibility2009",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "sutherlandHeadmountedThreeDimensional1968",

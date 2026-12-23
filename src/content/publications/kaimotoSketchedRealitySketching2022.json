@@ -56,11 +56,11 @@
   "cites": [
     {
       "publication": "cavallo2019",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "gugenheimer2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {

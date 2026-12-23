@@ -43,15 +43,15 @@
   "cites": [
     {
       "publication": "brooksWhatsRealVirtual1999",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "grubert2017",
-      "evidence": "openalex"
+      "evidence": "crossref"
     },
     {
       "publication": "madaryRecommendationsGoodScientific2016",
-      "evidence": "openalex"
+      "evidence": "crossref"
     }
   ],
   "citationCount": {
