@@ -12,7 +12,7 @@ const background = publications.filter((p) => p.data.corpus === "background");
 const added = publications.filter((p) => p.data.addedAfterPaper);
 ---
 <Base title="Literature map" description="An interactive citation map of the publications in our literature review on ‘reality’ terminology.">
-  <PageHeader title="The publications in our review" status="in-progress">
+  <PageHeader title="The publications in our review">
     <p>
       The {review.length} publications of our literature review and {background.length} further works we cite,
       grouped around our paper by the section they belong to. Regroup and recolor them as you like, and select one to see
@@ -26,8 +26,9 @@ const added = publications.filter((p) => p.data.addedAfterPaper);
     <h2>About the data</h2>
     <p>
       The citations among the 58 works discussed in the paper were checked against the reference list or the text of the
-      citing work. All others, and the overall citation counts, come from <a href="https://openalex.org">OpenAlex</a> and <a href="https://www.crossref.org">Crossref</a>. Both cover books and older works poorly, so some citations are
-      missing.
+      citing work. All others come from the reference lists that publishers share through <a href="https://www.crossref.org">Crossref</a>, or
+      from the works themselves. We could not read the reference lists of some books, so some citations are missing. The
+      overall citation counts come from <a href="https://openalex.org">OpenAlex</a>.
     </p>
     <p>
       The sections are those of the literature review in the paper. It discusses the 58 works and a few of the glossary
