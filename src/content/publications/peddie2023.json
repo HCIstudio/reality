@@ -25,7 +25,20 @@
       ]
     }
   ],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "milgramAugmentedRealityClass1994",
+      "evidence": "crossref"
+    },
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "crossref"
+    }
+  ],
   "citationCount": {
     "count": 23,
     "source": "OpenAlex",
