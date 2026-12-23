@@ -3,36 +3,51 @@ import Base from "../layouts/Base.astro";
 import PageHeader from "../components/PageHeader.astro";
 import PageNav from "../components/PageNav.astro";
 import LiteratureMap from "../components/LiteratureMap.astro";
-import { loadPublications } from "../data/publications";
+import { loadPublications, thisPaper } from "../data/publications";
+import PaperLinks from "../components/PaperLinks.astro";
 import { href, issues, repo } from "../consts";
 
 const { publications } = await loadPublications();
-const review = publications.filter((p) => ["first-pass", "second-pass", "glossary"].includes(p.data.corpus ?? ""));
-const background = publications.filter((p) => p.data.corpus === "background");
+const works = publications.filter((p) => p.id !== thisPaper);
 const added = publications.filter((p) => p.data.addedAfterPaper);
+
+const sections = [
+  ["Historical framing", "the ideas and devices that came first, from the stereoscope to early Augmented Reality systems."],
+  ["Defining by experience", "works that describe what a person perceives, through telepresence, immersion, and presence."],
+  ["Defining by system", "works that describe the technology, such as the Reality-Virtuality Continuum."],
+  ["Consolidation and drift", "surveys and textbooks that pass these definitions on, and other meanings that ‘reality’ took on along the way."],
+  ["The field examines itself", "works since about 2018 that question and reorganize the terminology."],
+  ["The Metaverse", "works on the idea of a persistent, shared virtual world."],
+  ["New terms", "the many further ‘reality’ terms that continue to be coined."],
+];
 ---
-<Base title="Literature map" description="An interactive citation map of the publications in our literature review on ‘reality’ terminology.">
-  <PageHeader title="The publications in our review">
+<Base title="The map of ‘reality’ definitions" description={`Explore the world of ‘reality’ definitions: an interactive map of ${works.length} publications on Virtual, Augmented, Mixed, and many other realities.`}>
+  <PageHeader title="The map of ‘reality’ definitions">
     <p>
-      The {review.length} publications of our literature review and {background.length} further works we cite,
-      grouped around our paper by the section they belong to. Regroup and recolor them as you like, and select one to see
-      what it defines.
+      Virtual, Augmented, Mixed, Extended: what do these realities mean, and where do the terms come from? Explore the
+      world of ‘reality’ definitions through {works.length} publications and the connections between them.
     </p>
   </PageHeader>
   <div class="wide map">
     <LiteratureMap />
   </div>
   <div class="prose section">
+    <h2>The sections of the paper</h2>
+    <p>The map follows the literature review in our paper, which tells the history of these terms in seven sections:</p>
+    <ul>
+      {sections.map(([name, text]) => <li><strong>{name}:</strong> {text}</li>)}
+    </ul>
+    <p>Philosophy and further background are works that the paper cites outside of the literature review.</p>
+    <aside class="card paper-box" aria-labelledby="read-paper">
+      <h3 id="read-paper">Read the paper</h3>
+      <PaperLinks />
+    </aside>
     <h2>About the data</h2>
     <p>
       The citations among the 58 works discussed in the paper were checked against the reference list or the text of the
       citing work. All others come from the reference lists that publishers share through <a href="https://www.crossref.org">Crossref</a>, or
       from the works themselves. We could not read the reference lists of some books, so some citations are missing. The
       overall citation counts come from <a href="https://openalex.org">OpenAlex</a>.
-    </p>
-    <p>
-      The sections are those of the literature review in the paper. It discusses the 58 works and a few of the glossary
-      sources there. We sorted the other glossary sources into the same sections for this website.
     </p>
     <p>
       The map and the <a href={href("glossary/")}>glossary</a> are built from the same source, one file per publication.
@@ -51,4 +66,8 @@ const added = publications.filter((p) => p.data.addedAfterPaper);
 <style>
   .map { max-width: 84rem; padding-top: 2rem; }
   h2 { margin-bottom: 1rem; }
+  ul { padding-left: 1.25rem; margin: 0 0 1em; }
+  li { margin: 0.35rem 0; }
+  .paper-box { margin: 2rem 0 3rem; }
+  .paper-box :global(.paper) { margin-top: 0.5rem; padding-top: 0; border-top: 0; }
 </style>

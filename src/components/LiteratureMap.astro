@@ -97,6 +97,34 @@ const data: MapData = {
 const hasCounts = works.some((w) => w.citations !== null);
 const countOf = (role: string) => works.filter((w) => w.role === role).length;
 const hasAdded = works.some((w) => w.added);
+/** Tooltips of the checkboxes. */
+const roleTips: Record<(typeof roles)[number]["id"], string> = {
+  "first-pass": "Works that define or analyze the terminology, chosen from the 500 most cited results of our Scopus search.",
+  "second-pass": "Works found by following the references of the first pass and by searching for further ‘reality’ terms. The paper discusses them alongside the first pass.",
+  background: "Works that the paper cites but that are not part of the literature review, for example on philosophy.",
+  glossary: "Works from the second pass that define a ‘reality’ term. They contribute to the glossary but were less central to the review.",
+  added: `Works added to this website after the paper.${hasAdded ? "" : " There are none yet."}`,
+};
+const toggles = [
+  { id: "self", label: "Our paper in the middle", on: true, tip: "Shows “What Is Reality?” with a line to every work it cites." },
+  { id: "cites", label: "Citations", on: true, tip: "A line connects two works when one cites the other. Select a work to see which one cites which." },
+  { id: "builds", label: "Definitions that build on each other", on: false, tip: "A dashed line connects two works when a definition in one builds on a definition in the other, for example by adopting or adapting it." },
+];
+
+/** Rows of the list below the map. */
+const rows = publications.filter((p) => p.id !== thisPaper).map((p) => {
+  const w = works.find((x) => x.id === p.id)!;
+  const section = groups.findIndex((g) => g.id === w.group);
+  return {
+    w, section, name: authorYear(p).replace(/ \(\d+\)$/, ""),
+    terms: [...new Set(w.definitions.map((d) => d.term))],
+    citedBy: data.cites.filter(([a, b]) => b === p.id && a !== thisPaper).length,
+  };
+});
+const columns = [
+  { key: "name", label: "Publication" }, { key: "year", label: "Year" }, { key: "section", label: "Section" },
+  { key: "terms", label: "Terms defined" }, { key: "cited", label: "Cited on this map by" },
+];
 const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some((d) => d.term === t.id)).length > 1);
 ---
 <div class="literature-map" data-literature-map>
@@ -140,14 +168,20 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
     <legend>Show</legend>
     {roles.map((r) => (
       <label class:list={{ empty: !countOf(r.id) }}>
-        <input type="checkbox" data-role={r.id} checked disabled={!countOf(r.id)} autocomplete="off" /> {r.label} <span class="number">{countOf(r.id)}</span>
+        <input type="checkbox" data-role={r.id} checked disabled={!countOf(r.id)} autocomplete="off" aria-describedby={`about-${r.id}`} />
+        <span class="name">{r.label}</span> <span class="number">{countOf(r.id)}</span>
+        <span class="about" role="tooltip" id={`about-${r.id}`}>{roleTips[r.id]}</span>
       </label>
     ))}
   </fieldset>
   <div class="controls checks">
-    <label><input type="checkbox" data-toggle="self" checked autocomplete="off" /> Our paper in the middle</label>
-    <label><input type="checkbox" data-toggle="cites" checked autocomplete="off" /> Citations</label>
-    <label><input type="checkbox" data-toggle="builds" autocomplete="off" /> Definitions that build on each other</label>
+    {toggles.map((t) => (
+      <label>
+        <input type="checkbox" data-toggle={t.id} checked={t.on} autocomplete="off" aria-describedby={`about-${t.id}`} />
+        <span class="name">{t.label}</span>
+        <span class="about" role="tooltip" id={`about-${t.id}`}>{t.tip}</span>
+      </label>
+    ))}
     <button type="button" class="link" data-reset>Reset</button>
     <span class="count" data-status role="status"></span>
   </div>
@@ -174,23 +208,49 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   <script type="application/json" data-json set:html={JSON.stringify(data).replace(/</g, "\\u003c")} />
 </div>
 
-<details class="all">
-  <summary>All publications as a list</summary>
+<details class="all" data-list>
+  <summary>List of all publications</summary>
+  <div class="filters" data-filters hidden>
+    <label class="find">Find <input type="search" data-filter="text" placeholder="Title or author" autocomplete="off" /></label>
+    <label>Section
+      <select data-filter="section" autocomplete="off">
+        <option value="">All sections</option>
+        {groups.map((g, i) => rows.some((r) => r.section === i) && <option value={i}>{g.label}</option>)}
+      </select>
+    </label>
+    <label>Part of the paper
+      <select data-filter="role" autocomplete="off">
+        <option value="">All parts</option>
+        {roles.map((r) => countOf(r.id) > 0 && <option value={r.id}>{r.label}</option>)}
+      </select>
+    </label>
+    <label>Defines
+      <select data-filter="term" autocomplete="off">
+        <option value="">Any or no term</option>
+        {terms.map((t) => rows.some((r) => r.terms.includes(t.id)) && <option value={t.id}>{termLabel(t)}</option>)}
+      </select>
+    </label>
+    <button type="button" data-filter-reset>Reset</button>
+  </div>
+  <p class="shown" data-shown role="status">{rows.length} of {rows.length} publications</p>
   <div class="scroll">
     <table>
-      <thead><tr><th>Publication</th><th>Group</th><th>Terms defined</th><th>Cited on this map by</th></tr></thead>
+      <thead>
+        <tr>{columns.map((c) => <th scope="col" data-sort={c.key} aria-sort={c.key === "year" ? "ascending" : undefined}>{c.label}</th>)}</tr>
+      </thead>
       <tbody>
-        {publications.filter((p) => p.id !== thisPaper).map((p) => {
-          const w = works.find((x) => x.id === p.id)!;
-          return (
-            <tr>
-              <td><a href={`#${p.id}`}>{authorYear(p)}{w.added && "*"}</a><br /><span class="muted">{p.data.title}</span></td>
-              <td>{groups.find((g) => g.id === w.group)!.label}</td>
-              <td>{w.definitions.map((d, i) => <>{i > 0 && ", "}<a href={href(`glossary/${d.term}/`)}>{data.terms[d.term].name}</a></>)}</td>
-              <td>{data.cites.filter(([a, b]) => b === p.id && a !== thisPaper).length}</td>
-            </tr>
-          );
-        })}
+        {rows.map(({ w, section, name, terms, citedBy }) => (
+          <tr
+            data-name={name} data-year={w.year} data-section={section} data-role={w.role}
+            data-terms={terms.join(" ")} data-cited={citedBy} data-text={`${w.title} ${w.authors} ${w.year}`}
+          >
+            <td><a href={`#${w.id}`}>{name}{w.added && "*"}</a><br /><span class="muted">{w.title}</span></td>
+            <td>{w.year}</td>
+            <td>{groups[section].label}</td>
+            <td>{terms.map((t, i) => <>{i > 0 && ", "}<a href={href(`glossary/${t}/`)}>{data.terms[t].name}</a></>)}</td>
+            <td>{citedBy}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
@@ -198,8 +258,10 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
 
 <script>
   import { literatureMap } from "../scripts/literature-map";
+  import { publicationList } from "../scripts/publication-list";
   for (const root of document.querySelectorAll<HTMLElement>("[data-literature-map]"))
     literatureMap(root, JSON.parse(root.querySelector("[data-json]")!.textContent!));
+  for (const root of document.querySelectorAll<HTMLElement>("[data-list]")) publicationList(root);
 </script>
 
 <style is:global>
@@ -234,6 +296,14 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
   .literature-map .checks { align-items: center; }
   .literature-map .checks > label { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--text); }
   .literature-map .checks input { accent-color: var(--brand-strong); }
+  .literature-map .checks > label { position: relative; }
+  .literature-map .checks .name { text-decoration: underline dotted var(--line-strong); text-underline-offset: 0.3em; }
+  .literature-map .about {
+    position: absolute; z-index: 5; top: calc(100% + 0.4rem); left: 0; width: max-content; max-width: 19rem; padding: 0.5rem 0.7rem;
+    border-radius: 5px; background: var(--surface); border: 1px solid var(--border-strong); box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+    color: var(--text); font-size: 0.8rem; line-height: 1.4; pointer-events: none; visibility: hidden; opacity: 0; transition: opacity 0.15s;
+  }
+  .literature-map .checks > label:hover .about, .literature-map .checks > label:has(:focus-visible) .about { visibility: visible; opacity: 1; transition-delay: 0.2s; }
   .literature-map .roles { border: 0; padding: 0; margin-inline: 0; min-width: 0; }
   .literature-map .roles legend { float: left; padding: 0; color: var(--text-muted); }
   .literature-map .roles .number { color: var(--text-muted); font-variant-numeric: tabular-nums; }
@@ -302,6 +372,9 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
     .literature-map .details { inset: auto 0 0 0; width: 100%; max-height: 62%; border-radius: var(--radius) var(--radius) 0 0; }
     .literature-map .controls:not(.checks) > label { flex: 1 1 9rem; }
     .literature-map .controls select { width: 100%; }
+    .literature-map .checks { position: relative; }
+    .literature-map .checks > label { position: static; }
+    .literature-map .about { max-width: 100%; }
   }
 
   .literature-map .legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; margin-top: 0.75rem; }
@@ -315,7 +388,21 @@ const definedTerms = terms.filter((t) => works.filter((w) => w.definitions.some(
 
   .all { margin-top: 1.5rem; }
   .all summary { cursor: pointer; font-weight: 600; }
+  .all .filters { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: end; margin-top: 1rem; font-size: 0.85rem; }
+  .all .filters label { display: grid; gap: 0.2rem; color: var(--text-muted); }
+  .all .filters .find { flex: 1 1 12rem; }
+  .all .filters input, .all .filters select {
+    font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border-strong);
+    border-radius: 5px; padding: 0.4rem 0.6rem; height: 2.3rem; width: 100%;
+  }
+  .all .filters select { max-width: 15rem; }
+  .all .filters button { font: inherit; height: 2.3rem; padding: 0; background: none; border: 0; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.3em; cursor: pointer; }
+  .all .shown { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--text-muted); }
   .all .scroll { overflow-x: auto; }
+  .all th button { font: inherit; text-align: left; padding: 0; background: none; border: 0; color: inherit; cursor: pointer; }
+  .all th button::after { content: "↕"; margin-left: 0.35rem; color: var(--text-faint); font-weight: 400; }
+  .all th[aria-sort="ascending"] button::after { content: "↑"; color: var(--text); }
+  .all th[aria-sort="descending"] button::after { content: "↓"; color: var(--text); }
   .all table { width: 100%; min-width: 40rem; border-collapse: collapse; font-size: 0.85rem; margin-top: 0.75rem; }
   .all th, .all td { text-align: left; vertical-align: top; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--border); }
   .all td:last-child { font-variant-numeric: tabular-nums; }
