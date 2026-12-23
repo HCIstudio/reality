@@ -9,6 +9,7 @@ import { references } from "../data/references";
 import { heroWords } from "../data/hero-words";
 import { loadGlossary } from "../data/glossary";
 import { href, paper } from "../consts";
+import HeaderPhoto from "../components/HeaderPhoto.astro";
 
 const { terms } = await loadGlossary();
 const definitions = terms.reduce((n, t) => n + t.data.definitions.length, 0);
@@ -22,7 +23,7 @@ const features = [
   },
   {
     title: "Term finder",
-    text: "Describe your system or experience and see which term fits, and which answers decide it.",
+    text: "Describe your system or experience and see which term fits and which answers decide it.",
     path: "finder/",
     status: "planned",
   },
@@ -34,7 +35,7 @@ const features = [
   },
   {
     title: "Literature map",
-    text: "The citation network behind the definitions, filterable by year, citations, and terms.",
+    text: "The citation network of the reviewed publications, with filters for year, citations, and terms.",
     path: "literature/",
     status: "planned",
   },
@@ -44,7 +45,8 @@ const features = [
   title={paper.shortTitle}
   description="Companion website to the CHI 2027 paper “What Is Reality?”: a survey of 127 publications on ‘reality’ terminology, a working understanding of ‘reality’ for HCI, and the YARD framework."
 >
-  <section class="hero" data-hero>
+  <section class="hero photo-bg" data-hero>
+    <HeaderPhoto />
     <TermCloud />
     <div class="wide hero-content" data-hero-content>
       <div class="panel">
@@ -99,13 +101,12 @@ const features = [
 
   <section class="section" aria-labelledby="about">
     <div class="prose abstract">
-      <h2 id="about">What is this about?</h2>
+      <h2 id="about">About the paper</h2>
       <p>
-        Picture someone new to HCI who sets out to describe their work. The first question is already awkward: is it
-        Augmented, Mixed, Extended, Mediated, Cross, Diminished, or Hybrid Reality? A metaverse? Or something that needs
-        a new name altogether? The literature offers dozens of such terms, defines the popular ones in ways that
-        contradict each other, and includes prominent papers that argue for dropping some of
-        them <Cite k={["skarbez2023", "rauschnabel2022"]} />.
+        Someone new to HCI who sets out to describe their work faces an awkward first question: is it Augmented, Mixed,
+        Extended, Mediated, Cross, Diminished, or Hybrid Reality, a metaverse, or something that needs a new name
+        altogether? The literature offers dozens of such terms and defines the popular ones in ways that contradict each
+        other, while prominent papers argue for dropping some of them <Cite k={["skarbez2023", "rauschnabel2022"]} />.
       </p>
       <p>
         Milgram and Kishino’s Reality-Virtuality Continuum <Cite k="milgram1994" /> is more than thirty years old,
@@ -113,20 +114,20 @@ const features = [
         Reality means <Cite k="speicher2019" />, mapping competing vocabularies <Cite k="laato2024" />, and coining
         new terms such as Mediated Reality <Cite k="mann2003" />, Cross Reality <Cite k="auda2023" />, or the
         metaverse <Cite k="mystakidis2022" />. Each of these contributions makes sense on its own. Together, they make
-        related work hard to find, compare, and build on. Underdefined words weaken reproducibility, complicate peer
-        review and teaching, and make it harder to talk with the public <Cite k="hornbaek2017" />. And as these
-        technologies come to shape perception, memory, and shared experience, what counts as real becomes more than a
-        question of labels.
+        related work hard to find, compare, and build on. Underdefined words weaken reproducibility and complicate peer
+        review and teaching. They also make it harder to talk with the public <Cite k="hornbaek2017" />. As these
+        technologies come to mediate perception, memory, and shared social experience, an explicit account of what is
+        ‘real’ may become an epistemic and even an ethical concern for HCI.
       </p>
       <p>
-        We argue that this is not only a naming problem but a conceptual one. Almost every one of these terms puts an
-        adjective in front of the same noun, yet the field has rarely said what ‘reality’ means. In practice, HCI often
-        treats ‘real’ as a synonym for ‘physical’. That is a philosophical position, not a neutral fact, and it sits
-        uneasily with the experiences it describes. Ivan Sutherland wrote of his first head-mounted display in 1968 that
+        We argue that the naming problem is also a conceptual one. Almost every one of these terms puts an adjective in
+        front of the same noun, and the meaning of that noun, ‘reality’, has rarely been spelled out. In practice, HCI
+        often treats ‘real’ as a synonym for ‘physical’. This equation is itself a philosophical position, although it
+        is rarely stated as one, and it sits uneasily with the experiences these terms describe. Ivan Sutherland wrote of his first head-mounted display in 1968 that
         “the three dimensional illusion was real” <Cite k="sutherland1968" />.
       </p>
       <p>
-        So we start with the noun. We reviewed 127 publications and traced the lineages behind today’s terms. Many
+        We therefore start with the noun: we reviewed 127 publications and traced the lineages of today’s terms. Many
         conflicts arise because some definitions describe systems while others describe experiences, and because ‘real’
         is assumed to mean ‘physical’. We then turn to realist philosophy, from Popper <Cite k="popper1984" /> to
         Gabriel <Cite k="gabriel2015" />, to derive a working understanding of ‘reality’ for HCI. On that basis, YARD
@@ -135,7 +136,7 @@ const features = [
       </p>
       <p>
         We do not claim to settle which term is right. Each author knows best which terms suit their work. We hope to
-        make that choice easier, and its meaning clearer to everyone who reads it.
+        make that choice easier and its meaning clearer to everyone who reads it.
       </p>
       <p class="readon"><a class="btn btn-primary" href={href("framework/")}>Read more about the framework</a></p>
 
@@ -157,12 +158,18 @@ const features = [
   .hero {
     position: relative; isolation: isolate; overflow: hidden;
     min-height: min(46rem, 92vh); display: flex; align-items: center;
-    background: var(--bg); border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    /* The terms on the photo use the light tag colors; the panel keeps the page colors. */
+    --c1: #dd9f7b; --c2: #c97f9d; --c3: #8cd0fb; --c4: #7bb4af; --c5: #9399f7; --c6: #a3a29e;
   }
+  /* The photo at 40% opacity on black, under a 50% black overlay, so that the terms stand out. */
+  .hero { background: #000; }
+  .hero :global(.photo-bg-image) { opacity: 0.4; }
+  .hero::before { background: rgb(0 0 0 / 0.5); }
   /* Frosted panel: the text stays readable while the cloud remains visible behind it. */
   .panel {
     width: min(100%, 50rem); margin-inline: auto; text-align: center;
-    background: color-mix(in srgb, var(--surface) 68%, transparent);
+    background: color-mix(in srgb, var(--surface) 95%, transparent);
     -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
     border: 1px solid color-mix(in srgb, var(--border) 70%, transparent); border-radius: 1.25rem;
     padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3.5vw, 2.25rem);
@@ -200,7 +207,7 @@ const features = [
 
   .open-cloud {
     display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; padding: 0.3rem 0.8rem;
-    border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
+    border-radius: 5px; border: 1px solid var(--border); background: var(--surface);
     font: inherit; font-size: 0.85rem; color: var(--text-muted); cursor: pointer;
   }
   .open-cloud:hover { color: var(--text); border-color: var(--border-strong); }
@@ -208,7 +215,7 @@ const features = [
   .close-cloud { position: absolute; z-index: 2; top: 1.25rem; right: 1.25rem; width: 2.5rem; height: 2.5rem; }
   .cloud-hint {
     position: absolute; z-index: 2; left: 1.25rem; top: 1.25rem;
-    margin: 0; padding: 0.35rem 0.9rem; border-radius: 999px; background: var(--bg-veil); color: var(--text-muted);
+    margin: 0; padding: 0.35rem 0.9rem; border-radius: 5px; background: var(--bg-veil); color: var(--text-muted);
     width: max-content; max-width: calc(100% - 6rem);
   }
   .cloud-hint { transition: opacity 1s ease; }

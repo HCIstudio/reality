@@ -15,14 +15,13 @@ const searchText = (t: (typeof terms)[number]) =>
     .toLowerCase();
 ---
 <Base title="Glossary" description="A searchable glossary of the ‘reality’ terms found in our literature review, with their sources and the links between them.">
-  <PageHeader eyebrow="Glossary" title="‘Reality’ terms, and where they come from" status="in-progress">
+  <PageHeader title="‘Reality’ terms and their sources" status="in-progress">
     <p>
       All {terms.length} terms from the glossary of our paper, with the {definitions} definitions we collected.
       Each entry links to the terms it builds on and to those that build on it.
     </p>
     <p class="small">
-      Quoted definitions with page numbers are coming soon. Missing a term or a definition?
-      <a href={issues.newTerm}>Suggest it on GitHub</a>.
+      Quoted definitions with page numbers are coming soon. <a href={issues.newTerm}>Suggest a missing term or definition on GitHub</a>.
     </p>
   </PageHeader>
 
@@ -60,14 +59,14 @@ const searchText = (t: (typeof terms)[number]) =>
   .search { position: sticky; top: 3.5rem; z-index: 10; background: var(--bg-veil); padding: 1.5rem 0 0.75rem; }
   @media (max-width: 47.99rem) { .search { top: 5.25rem; } }
   input {
-    width: 100%; font: inherit; padding: 0.75rem 1.25rem; border-radius: 999px;
+    width: 100%; font: inherit; padding: 0.75rem 1.25rem; border-radius: 5px;
     border: 1px solid var(--border-strong); background: var(--surface);
   }
   input:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
   #count { margin: 0.5rem 0 0 0.25rem; }
-  .letter h2 { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 400; color: var(--text-faint); border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; margin-top: 2rem; }
+  .letter h2 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 700; color: var(--heading); border-bottom: 2px solid var(--line); padding-bottom: 0.3rem; margin-top: 2.5rem; }
   .letter ul { list-style: none; margin: 0; padding: 0; }
-  .letter li { padding: 0.7rem 0; border-bottom: 1px solid var(--subtle); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
+  .letter li { padding: 0.7rem 0; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
   .term { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; color: var(--text); text-decoration: none; }
   .term:hover { color: var(--brand-strong); text-decoration: underline; }
   .abbr { font-family: var(--font-sans); font-size: 0.85rem; font-weight: 400; color: var(--text-faint); }

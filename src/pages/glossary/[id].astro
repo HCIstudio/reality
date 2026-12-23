@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { loadGlossary, doiUrl, termLabel } from "../../data/glossary";
 import { href, issues } from "../../consts";
+import HeaderPhoto from "../../components/HeaderPhoto.astro";
 
 export async function getStaticPaths() {
   const { terms } = await loadGlossary();
@@ -11,12 +12,11 @@ export async function getStaticPaths() {
 const { byId, parents, children } = await loadGlossary();
 const term = byId.get(Astro.params.id!)!;
 const { data } = term;
-const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 ---
 <Base title={termLabel(term)} description={`${termLabel(term)}: ${data.definitions.length} definitions from the literature, with sources and related terms.`}>
-  <section class="band head">
+  <section class="band head photo-bg photo-header">
+    <HeaderPhoto />
     <div class="prose">
-      <p class="eyebrow"><a href={href("glossary/")}>Glossary</a></p>
       <h1>{data.term}</h1>
       {data.abbreviation && <p class="abbr">{data.abbreviation}</p>}
       {data.addedAfterPaper && <p class="small muted">Added after the publication of the paper.</p>}
@@ -28,18 +28,20 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
     <ol class="defs">
       {data.definitions.map((d) => {
         const url = doiUrl(d.doi);
+        const builtOn = d.parents.filter((p) => p !== term.id && byId.has(p)).map((p) => byId.get(p)!);
         return (
           <li>
             <p class="src">
               {url ? <a href={url}>{d.sourceLabel ?? "Source"}</a> : <span>{d.sourceLabel ?? "Source to be added"}</span>}
-              {d.tags.map((tag) => <span class="badge">{cap(tag)}</span>)}
+              <span class="tags">
+                {d.tags.map((tag) => <span class={`pill pill-${tag}`}>{tag}</span>)}
+                {builtOn.map((t) => (
+                  <a class="pill pill-parent" href={href(`glossary/${t.id}/`)} title={`Builds on ${t.data.term}`}
+                    aria-label={`Builds on ${t.data.term}`}>→ {t.data.abbreviation ?? t.data.term}</a>
+                ))}
+              </span>
             </p>
             {d.title && <p class="small muted title">{d.title}</p>}
-            {d.parents.filter((p) => p !== term.id && byId.has(p)).length > 0 && (
-              <p class="small">Builds on {d.parents.filter((p) => p !== term.id && byId.has(p)).map((p, i, a) => (
-                <><a href={href(`glossary/${p}/`)}>{byId.get(p)!.data.term}</a>{i < a.length - 1 ? ", " : ""}</>
-              ))}</p>
-            )}
           </li>
         );
       })}
@@ -62,22 +64,20 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
     )}
 
     <p class="small muted" style="margin-top:3rem">
-      Know another definition of this term? <a href={issues.newTerm}>Suggest it</a>. Found an error?
-      <a href={issues.correction}>Report it</a>.
+      <a href={issues.newTerm}>Suggest another definition</a> of this term or <a href={issues.correction}>report an error</a>.
     </p>
   </div>
 </Base>
 
 <style>
   .head { border-top: 0; padding-block: clamp(2.5rem, 6vw, 4rem); }
-  .head .eyebrow a { color: inherit; text-decoration: none; }
-  .head .eyebrow a:hover { text-decoration: underline; }
-  h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); margin-top: 0.5rem; }
+  h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3rem); }
   .abbr { font-size: 1.1rem; color: var(--text-muted); margin-top: 0.5rem; }
   h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
   h2:first-child { margin-top: 0; }
   .defs { list-style: none; padding: 0; margin: 0; }
   .defs > li { padding: 1rem 0; border-top: 1px solid var(--border); }
   .src { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0; font-weight: 600; }
+  .tags { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; margin-left: auto; }
   .title { margin: 0.25rem 0; }
 </style>

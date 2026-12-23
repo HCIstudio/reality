@@ -1,0 +1,9 @@
+---
+// Background photo of the page headers and the hero, resized and converted by
+// Astro at build time. Place it as the first child of an element with the
+// .photo-bg class (global.css), which adds the dark overlay.
+// Photo by Igor Saikin on Unsplash.
+import { Image } from "astro:assets";
+import photo from "../assets/igor-saikin-iMbpebx13IY-unsplash.jpg";
+---
+<Image src={photo} alt="" aria-hidden="true" class="photo-bg-image" widths={[960, 1440, 1920, 2400]} sizes="100vw" loading="eager" />
