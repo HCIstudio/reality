@@ -20,8 +20,16 @@
   "definitions": [],
   "cites": [
     {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "gibsonNeuromancer1984",
       "evidence": "discussed-in-text"
+    },
+    {
+      "publication": "rollandComparisonOpticalVideo1995",
+      "evidence": "checked-in-pdf"
     },
     {
       "publication": "stephensonSnowCrash1992",

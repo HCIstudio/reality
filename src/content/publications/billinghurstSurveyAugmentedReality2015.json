@@ -47,11 +47,6 @@
       "evidence": "reference-list"
     },
     {
-      "publication": "bimberSpatialAugmentedReality2005",
-      "evidence": "checked-in-pdf",
-      "note": "Cites the authors' SIGGRAPH 2006 course, not the book itself."
-    },
-    {
       "publication": "carmignianiAugmentedRealityTechnologies2011",
       "evidence": "reference-list"
     },
@@ -99,6 +94,9 @@
       "publication": "sutherlandHeadmountedThreeDimensional1968",
       "evidence": "reference-list"
     }
+  ],
+  "doesNotCite": [
+    "bimberSpatialAugmentedReality2005"
   ],
   "citationCount": {
     "count": 2173,
