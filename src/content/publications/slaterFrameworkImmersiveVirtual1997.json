@@ -16,12 +16,6 @@
   "doi": "10.1162/pres.1997.6.6.603",
   "corpus": "second-pass",
   "lineage": "experience",
-  "foundThrough": {
-    "method": "backward-citation",
-    "from": [
-      "slaterPlaceIllusionPlausibility2009"
-    ]
-  },
   "definitions": [
     {
       "term": "vr",
