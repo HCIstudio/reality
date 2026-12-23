@@ -27,7 +27,12 @@
     ]
   },
   "definitions": [],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ],
   "citationCount": {
     "count": 42,
     "source": "OpenAlex",

@@ -47,6 +47,7 @@ CHAPTERS = {
 EVIDENCE = [  # text in the CSV -> value in the data
     ("discussed in the text", "discussed-in-text"),
     ("author checked the PDF", "checked-in-pdf"),
+    ("reference list read in the PDF", "checked-in-pdf"),
     ("checked in the PDF", "checked-in-pdf"),
     ("deposited reference list", "reference-list"),
     ("raw-string scan", "reference-list"),

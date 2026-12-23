@@ -16,5 +16,14 @@
     "query": "Mediated Reality"
   },
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "feinerKnowledgebasedAugmentedReality1993",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "sutherlandHeadmountedThreeDimensional1968",
+      "evidence": "checked-in-pdf"
+    }
+  ]
 }

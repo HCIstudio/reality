@@ -27,7 +27,12 @@
     ]
   },
   "definitions": [],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "checked-in-pdf"
+    }
+  ],
   "citationCount": {
     "count": 199,
     "source": "OpenAlex",

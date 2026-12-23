@@ -29,7 +29,12 @@
       "buildsOn": []
     }
   ],
-  "cites": [],
+  "cites": [
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "discussed-in-text"
+    }
+  ],
   "citationCount": {
     "count": 89,
     "source": "OpenAlex",

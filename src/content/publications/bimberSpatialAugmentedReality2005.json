@@ -33,6 +33,10 @@
   ],
   "cites": [
     {
+      "publication": "azumaRecentAdvancesAugmented2001",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "azumaSurveyAugmentedReality1997",
       "evidence": "checked-in-pdf"
     },
@@ -42,6 +46,10 @@
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "rollandComparisonOpticalVideo1995",
       "evidence": "checked-in-pdf"
     },
     {

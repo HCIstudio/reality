@@ -22,6 +22,14 @@
   "definitions": [],
   "cites": [
     {
+      "publication": "caudellAugmentedRealityApplication1992",
+      "evidence": "checked-in-pdf"
+    },
+    {
+      "publication": "naimark1991elements",
+      "evidence": "checked-in-pdf"
+    },
+    {
       "publication": "zeltzerAutonomyInteractionPresence1992",
       "evidence": "reference-list"
     }

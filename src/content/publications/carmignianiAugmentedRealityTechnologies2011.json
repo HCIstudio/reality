@@ -68,7 +68,8 @@
     },
     {
       "publication": "bimberSpatialAugmentedReality2005",
-      "evidence": "checked-in-pdf"
+      "evidence": "checked-in-pdf",
+      "note": "Cites the authors' SIGGRAPH 2007 course “Spatial Augmented Reality”, not the book itself."
     },
     {
       "publication": "milgramTaxonomyMixedReality1994",

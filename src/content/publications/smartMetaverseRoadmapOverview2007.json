@@ -27,5 +27,10 @@
     ]
   },
   "definitions": [],
-  "cites": []
+  "cites": [
+    {
+      "publication": "stephensonSnowCrash1992",
+      "evidence": "discussed-in-text"
+    }
+  ]
 }

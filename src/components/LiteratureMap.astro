@@ -39,7 +39,7 @@ function inThePaper(p: Publication) {
   const place = lineage ? ` Discussed under “${groups.find((g) => g.id === lineage)!.label}”.` : "";
   if (corpus === "first-pass") return `Among the 500 most cited results of our Scopus search (first pass).${place}`;
   if (f?.method === "backward-citation")
-    return `Found through the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass).${place}`;
+    return `In the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass, backward citation tracking).${place}`;
   if (f?.method === "term-search") return `Found by searching for “${f.query}” (second pass).${place}`;
   if (corpus === "second-pass") return `Part of the second pass of our review.${place}`;
   if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a lineage. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;

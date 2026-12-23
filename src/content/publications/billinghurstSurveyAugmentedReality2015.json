@@ -48,7 +48,8 @@
     },
     {
       "publication": "bimberSpatialAugmentedReality2005",
-      "evidence": "checked-in-pdf"
+      "evidence": "checked-in-pdf",
+      "note": "Cites the authors' SIGGRAPH 2006 course, not the book itself."
     },
     {
       "publication": "carmignianiAugmentedRealityTechnologies2011",
