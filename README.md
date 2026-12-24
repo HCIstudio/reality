@@ -4,7 +4,7 @@
 
 Companion website to the CHI 2027 paper *What Is Reality? Consolidating Definitions and Taxonomies of Augmented, Virtual, and Mixed Reality Experiences in Human-Computer Interaction*.
 
-The site explains the YARD framework (Yet Another Realities Disambiguation), offers a term finder, a searchable glossary of 'reality' terms, and an interactive citation map of the publications in our literature review.
+The site explains the YARD framework (Yet Another Realities Disambiguation), offers a term finder, a searchable glossary of 'reality' terms, and an interactive citation map of the publications behind the paper.
 
 **Live site:** https://hcistudio.github.io/reality/ (later at hcistudio.org/reality)
 

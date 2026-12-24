@@ -48,8 +48,8 @@ function inThePaper(p: Publication) {
     return `In the references of ${list(f.from!.map((id) => authorYear(byId.get(id)!)))} (second pass, backward citation tracking).${place}`;
   if (f?.method === "term-search") return `Found by searching for “${f.query}” (second pass).${place}`;
   if (corpus === "second-pass") return `Part of the second pass of our review.${place}`;
-  if (corpus === "glossary" && namedInNewTerms.includes(p.id)) return `Contributes to the glossary (second pass).${place}`;
-  if (corpus === "glossary") return `Contributes to the glossary (second pass).${lineage ? ` The paper does not assign it to a section. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
+  if (corpus === "glossary" && namedInNewTerms.includes(p.id)) return `Contributes to the glossary.${place}`;
+  if (corpus === "glossary") return `Contributes to the glossary.${lineage ? ` The paper does not assign it to a section. We sorted it under “${groups.find((g) => g.id === lineage)!.label}” for this website.` : ""}`;
   const chapters = (ourCitations.get(p.id)?.chapters ?? []).map((c) => chapterNames[c]).filter(Boolean);
   return `Not part of the review. Cited in the ${list(chapters)}.`;
 }
@@ -102,7 +102,7 @@ const roleTips: Record<(typeof roles)[number]["id"], string> = {
   "first-pass": "Works that define or analyze the terminology, chosen from the 500 most cited results of our Scopus search.",
   "second-pass": "Works found by following the references of the first pass and by searching for further ‘reality’ terms. The paper discusses them alongside the first pass.",
   background: "Works that the paper cites but that are not part of the literature review, for example on philosophy.",
-  glossary: "Works from the second pass that define a ‘reality’ term. They contribute to the glossary but were less central to the review.",
+  glossary: "Works that contribute a ‘reality’ term to the glossary of the paper. They are listed separately from the works of the literature review.",
   added: `Works added to this website after the paper.${hasAdded ? "" : " There are none yet."}`,
 };
 const toggles = [

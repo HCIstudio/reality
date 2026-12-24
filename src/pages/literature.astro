@@ -9,6 +9,7 @@ import { href, issues, repo } from "../consts";
 
 const { publications } = await loadPublications();
 const works = publications.filter((p) => p.id !== thisPaper);
+const count = (...corpora: string[]) => works.filter((p) => corpora.includes(p.data.corpus ?? "")).length;
 const added = publications.filter((p) => p.data.addedAfterPaper);
 
 const sections = [
@@ -37,7 +38,11 @@ const sections = [
     <ul>
       {sections.map(([name, text]) => <li><strong>{name}:</strong> {text}</li>)}
     </ul>
-    <p>Philosophy and further background are works that the paper cites outside of the literature review.</p>
+    <p>
+      The literature review covers {count("first-pass", "second-pass")} of the works on this map. Another {count("glossary")} are
+      sources of our <a href={href("glossary/")}>glossary</a>, and we placed them in the section that fits best. The
+      remaining {count("background")} are cited elsewhere in the paper and appear under philosophy and further background.
+    </p>
     <aside class="card paper-box" aria-labelledby="read-paper">
       <h3 id="read-paper">Read the paper</h3>
       <PaperLinks />
