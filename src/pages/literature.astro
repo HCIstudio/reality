@@ -32,16 +32,17 @@ const sections = [
   <div class="wide map">
     <LiteratureMap />
   </div>
-  <div class="prose section">
+  <div class="prose section text">
     <h2>The sections of the paper</h2>
     <p>The map follows the literature review in our paper, which tells the history of these terms in seven sections:</p>
     <ul>
       {sections.map(([name, text]) => <li><strong>{name}:</strong> {text}</li>)}
     </ul>
     <p>
-      The literature review covers {count("first-pass", "second-pass")} of the works on this map. Another {count("glossary")} are
-      sources of our <a href={href("glossary/")}>glossary</a>, and we placed them in the section that fits best. The
-      remaining {count("background")} are cited elsewhere in the paper and appear under philosophy and further background.
+      The literature review covers {count("first-pass", "second-pass", "glossary")} of the works on this map. The paper
+      discusses {count("first-pass", "second-pass")} of them, and the other {count("glossary")} contribute their terms to
+      the <a href={href("glossary/")}>glossary</a>. We placed those in the section that fits best. The
+      remaining {count("background")} works on the map are cited elsewhere in the paper and appear under philosophy and further background.
     </p>
     <aside class="card paper-box" aria-labelledby="read-paper">
       <h3 id="read-paper">Read the paper</h3>
@@ -71,6 +72,7 @@ const sections = [
 <style>
   .map { max-width: 84rem; padding-top: 2rem; }
   h2 { margin-bottom: 1rem; }
+  .text > p, .text > ul { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
   ul { padding-left: 1.25rem; margin: 0 0 1em; }
   li { margin: 0.35rem 0; }
   .paper-box { margin: 2rem 0 3rem; }
